@@ -292,7 +292,7 @@
   "KNTK": {
     "source": "Yahoo Finance chart API v8 (close, adjclose)",
     "url": "https://query1.finance.yahoo.com/v8/finance/chart/KNTK",
-    "last_capture": "2026-11-11T02:23:02+00:00"
+    "last_capture": "2026-12-01T03:01:00+00:00"
   },
   "KTOS": {
     "source": "Yahoo Finance chart API v8 (close, adjclose)",
@@ -517,7 +517,7 @@
   "SPY": {
     "source": "Yahoo Finance chart API v8 (close, adjclose)",
     "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY",
-    "last_capture": "2026-11-27T03:04:11+00:00"
+    "last_capture": "2026-12-01T03:01:00+00:00"
   },
   "SSB": {
     "source": "Yahoo Finance chart API v8 (close, adjclose)",
