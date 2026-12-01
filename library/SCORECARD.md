@@ -2,9 +2,9 @@
 
 # Scorecard
 
-Every dated call marked against committed prices through 2026-11-25. Returns use the adjusted close, so dividends, splits, and spin-offs do not move them; "vs SPY" is the excess over SPY from the same start date. Most calls are months old against a 3-year rating horizon, so these are interim marks, not verdicts.
+Every dated call marked against committed prices through 2026-11-30. Returns use the adjusted close, so dividends, splits, and spin-offs do not move them; "vs SPY" is the excess over SPY from the same start date. Most calls are months old against a 3-year rating horizon, so these are interim marks, not verdicts.
 
-125 of 151 calls have a mark.
+125 of 152 calls have a mark.
 
 ## By published stance
 
@@ -13,7 +13,7 @@ Every dated call marked against committed prices through 2026-11-25. Returns use
 | Avoid (negative) | 1 | 140 | +6.3% | +3.8% | 1/1 |
 | Own (positive) | 1 | 164 | +70.6% | +70.6% | 1/1 |
 | Pass | 2 | 215 | -17.0% | -21.9% | 0/2 |
-| Watch | 81 | 108 | -1.0% | -0.6% | 36/81 |
+| Watch | 81 | 108 | -0.8% | -0.5% | 37/81 |
 | Watch (negative) | 7 | 171 | +26.1% | +24.4% | 5/7 |
 | Watch (positive) | 20 | 69 | +9.2% | +9.9% | 10/20 |
 | unstated | 13 | 186 | +8.1% | +4.8% | 9/13 |
@@ -24,7 +24,7 @@ Every dated call marked against committed prices through 2026-11-25. Returns use
 |---|---:|---:|---:|---:|---:|
 | Avoid | 22 | 128 | -3.4% | -4.2% | 9/22 |
 | Own | 26 | 152 | +10.5% | +10.1% | 16/26 |
-| Watch | 71 | 99 | +3.1% | +3.6% | 35/71 |
+| Watch | 71 | 99 | +3.3% | +3.8% | 36/71 |
 | — | 6 | 175 | +2.4% | -2.0% | 2/6 |
 
 ## By stated upside to fair value
@@ -32,7 +32,7 @@ Every dated call marked against committed prices through 2026-11-25. Returns use
 | Group | Calls | Median age (days) | Mean return | Mean vs SPY | Beat SPY |
 |---|---:|---:|---:|---:|---:|
 | -10% to 10% | 23 | 99 | -3.4% | -3.4% | 6/23 |
-| 10% to 30% | 26 | 110 | -0.4% | +0.1% | 14/26 |
+| 10% to 30% | 26 | 110 | +0.0% | +0.7% | 15/26 |
 | 30% to 70% | 38 | 99 | +11.5% | +11.7% | 22/38 |
 | 70%+ | 19 | 164 | +8.9% | +8.3% | 12/19 |
 | below -10% | 13 | 131 | -7.6% | -8.1% | 6/13 |
@@ -42,7 +42,7 @@ Calibration context: published 12-month price targets are met at the horizon onl
 
 ## Probability claims
 
-134 claims made, 0 resolved, 0 past their resolve-by date without a resolution.
+140 claims made, 0 resolved, 0 past their resolve-by date without a resolution.
 
 ## Where marks sit in the scenario range
 
@@ -96,6 +96,7 @@ A calibrated set of calls should see marks spread across the bands roughly in li
 | [CG/2026-10-24](CG.md) | Watch (positive) | Own | $38.59 | $58.97 | $41.70 | +8.1% | +9.4% | bear to base |
 | [ESQ/2026-07-24](ESQ.md) | Watch | Avoid | $120.10 | $112.86 | $133.63 | +11.3% | +9.2% | base to bull |
 | [CNM/2026-07-21](CNM.md) | Watch | Watch | $43.37 | $47.86 | $47.44 | +9.4% | +8.9% | base to bull |
+| [KNTK/2026-09-17](KNTK.md) | Watch | Watch | $53.84 | $66.07 | $57.23 | +6.3% | +8.9% | bear to base |
 | [CELH/2026-05-13](CELH.md) | unstated | Avoid | $29.61 | $20.00 | $32.80 | +10.8% | +8.7% | base to bull |
 | [NDSN/2026-08-13](NDSN.md) | Watch | Avoid | $309.99 | $277.00 | $326.08 | +5.2% | +8.5% | bear to base |
 | [CELH/2026-05-24](CELH.md) | Watch (negative) | Own | $30.12 | $50.00 | $32.80 | +8.9% | +7.8% | bear to base |
@@ -134,7 +135,6 @@ A calibrated set of calls should see marks spread across the bands roughly in li
 | [NU/2026-05-24](NU.md) | Watch | Watch | $12.73 | $17.00 | $12.36 | -2.9% | -4.4% | bear to base |
 | [AVGO/2026-09-05](AVGO.md) | Watch (positive) | Watch | $357.90 | $429.00 | $332.58 | -7.1% | -4.7% | bear to base |
 | [BIP/2026-07-31](BIP.md) | Watch | Watch | $41.76 | $60.21 | $39.97 | -4.3% | -4.9% | bear to base |
-| [KNTK/2026-09-17](KNTK.md) | Watch | Watch | $53.84 | $66.07 | $51.09 | -5.1% | -5.2% | bear to base |
 | [AEG/2026-08-03](AEG.md) | Watch | Watch | $9.46 | $10.09 | $8.87 | -6.3% | -5.5% | bear to base |
 | [SKT/2026-07-28](SKT.md) | Watch | Watch | $42.11 | $51.22 | $40.40 | -4.1% | -5.5% | — |
 | [POST/2026-07-13](POST.md) | Watch | Own | $86.70 | $142.00 | $81.83 | -5.6% | -6.0% | below bear |

@@ -61,7 +61,7 @@ Point in time: each month uses the as-traded close and SEC facts filed by the mo
 | [JOBY](JOBY.md) | Aircraft | — | — | 32.2x | 62.1–214.2x | — | — | SIC 37xx, 3 names: 3.4x, 315.1x |
 | [KB](KB.md) | Commercial Banks, NEC | — | — | — | — | — | — | SIC 602x, 3 names: 3.6x, 18.3x |
 | [KNF](KNF.md) | Mining & Quarrying of  Nonmetallic Minerals (No Fuels) | 24.9x | 25.1–29.5x | 1.4x | 1.7–2.0x | 17.4x | 17.6–20.4x | — |
-| [KNTK](KNTK.md) | Natural Gas Transmission | 7.3x | 7.9–305.8x | 3.9x | 4.1–10.2x | 32.2x | 32.8–47.5x | SIC 49xx, 2 names: 3.8x, 16.2x |
+| [KNTK](KNTK.md) | Natural Gas Transmission | 8.1x | 7.9–305.8x | 4.2x | 4.1–10.2x | 34.2x | 32.8–47.5x | SIC 49xx, 2 names: 3.8x, 16.2x |
 | [LOPE](LOPE.md) | Services-Educational Services | 85.8x | 16.8–23.4x | 2.5x | 3.8–5.0x | 9.3x | 14.1–17.4x | — |
 | [MAA](MAA.md) | Real Estate Investment Trusts | 35.6x | 29.0–40.8x | 6.2x | 7.3–9.4x | 106.9x | 116.2–146.9x | SIC 6798, 3 names: 3.5x, 23.7x |
 | [MELI](MELI.md) | Services-Business Services, NEC | 40.0x | 60.8–189.3x | 2.1x | 5.0–15.3x | 28.5x | 39.6–81.7x | SIC 7389, 6 names: 2.2x, 16.5x |
@@ -71,7 +71,7 @@ Point in time: each month uses the as-traded close and SEC facts filed by the mo
 | [NDSN](NDSN.md) | General Industrial Machinery & Equipment, NEC | 32.8x | 25.4–31.4x | 6.6x | 4.5–5.9x | 24.6x | 19.6–24.1x | SIC 35xx, 2 names: 2.6x, 30.8x |
 | [NKE](NKE.md) | Rubber & Plastics Footwear | 18.6x | 25.9–39.8x | 1.2x | 2.6–3.9x | — | — | — |
 | [NOW](NOW.md) | Services-Prepackaged Software | 74.2x | 91.6–420.1x | 7.0x | 12.3–18.1x | 72.0x | 137.8–429.1x | SIC 7372, 10 names: 5.1x, 44.5x |
-| [NRG](NRG.md) | Electric Services | 16.2x | 4.0–23.2x | 1.2x | 0.9–1.7x | 16.1x | 9.4–22.7x | SIC 49xx, 2 names: 5.1x, 7.3x |
+| [NRG](NRG.md) | Electric Services | 16.2x | 4.0–23.2x | 1.2x | 0.9–1.7x | 16.1x | 9.4–22.7x | SIC 49xx, 2 names: 5.2x, 8.1x |
 | [NU](NU.md) | Finance Services | — | 37.0–57.6x | — | 5.6–6.9x | — | — | SIC 61xx, 2 names: 29.5x, 30.8x |
 | [OLLI](OLLI.md) | Retail-Variety Stores | 20.9x | 23.7–34.6x | 2.0x | 2.1–3.1x | 16.7x | 19.6–27.3x | — |
 | [OMC](OMC.md) | Services-Advertising Agencies | 34.7x | 11.7–14.7x | 1.1x | 1.1–1.3x | 17.8x | 7.7–9.5x | SIC 73xx, 22 names: 4.0x, 29.9x |
@@ -108,7 +108,7 @@ Point in time: each month uses the as-traded close and SEC facts filed by the mo
 | [TEAM](TEAM.md) | Services-Prepackaged Software | 429.9x | — | 5.5x | 11.0–28.2x | 128.7x | — | SIC 7372, 10 names: 5.1x, 44.5x |
 | [THG](THG.md) | Fire, Marine & Casualty Insurance | 11.8x | 11.5–21.1x | 1.3x | 0.9–1.1x | 8.6x | 9.9–13.4x | SIC 63xx, 2 names: 0.3x, 41.5x |
 | [TIGR](TIGR.md) | Security Brokers, Dealers & Flotation Companies | — | — | 16.8x | 32.1–61.9x | — | — | SIC 62xx, 5 names: 4.3x, 31.1x |
-| [TLN](TLN.md) | Electric Services | — | — | 6.3x | 6.9–8.9x | 312.9x | 83.0–167.4x | SIC 49xx, 2 names: 2.6x, 11.7x |
+| [TLN](TLN.md) | Electric Services | — | — | 6.3x | 6.9–8.9x | 312.9x | 83.0–167.4x | SIC 49xx, 2 names: 2.7x, 12.2x |
 | [TMDX](TMDX.md) | Electromedical & Electrotherapeutic Apparatus | 25.8x | 22.4–73.8x | 4.0x | 7.4–22.5x | 33.6x | 32.1–61.3x | SIC 384x, 4 names: 2.8x, 62.1x |
 | [TMUS](TMUS.md) | Radiotelephone Communications | 16.0x | 20.5–43.6x | 2.8x | 2.0–3.4x | 13.4x | 16.0–27.2x | — |
 | [TRMD](TRMD.md) | Deep Sea Foreign Transportation of  Freight | 12.1x | 3.6–10.6x | 3.2x | 1.8–2.5x | 12.2x | 5.4–23.5x | SIC 44xx, 2 names: 2.3x, 13.4x |

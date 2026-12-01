@@ -2,7 +2,7 @@
 
 # Calendar
 
-As of 2026-11-25, the last committed price date.
+As of 2026-11-30, the last committed price date.
 
 ## Estimated earnings releases in the next 75 days
 
@@ -10,50 +10,61 @@ Estimated as the same release a year earlier plus 52 weeks, from SEC 8-K Item 2.
 
 | Estimated date | Ticker | Last call | Stance | Days since call |
 |---|---|---|---|---:|
-| 2026-12-01 | [BOX](BOX.md) | 2026-10-30 | Watch | 26 |
-| 2026-12-01 | [GTLB](GTLB.md) | 2026-05-24 | Watch | 185 |
-| 2026-12-02 | [CRM](CRM.md) | 2026-05-25 | Watch (positive) | 184 |
-| 2026-12-08 | [CNM](CNM.md) | 2026-11-11 | Watch | 14 |
-| 2026-12-08 | [OLLI](OLLI.md) | 2026-07-09 | Watch (negative) | 139 |
-| 2026-12-09 | [NDSN](NDSN.md) | 2026-08-13 | Watch | 104 |
-| 2026-12-10 | [AVGO](AVGO.md) | 2026-09-05 | Watch (positive) | 81 |
-| 2026-12-17 | [FDS](FDS.md) | 2026-05-26 | Watch (positive) | 183 |
-| 2026-12-17 | [NKE](NKE.md) | 2026-06-01 | Watch | 177 |
-| 2026-12-18 | [CCL](CCL.md) | 2026-09-10 | Watch (positive) | 76 |
-| 2027-01-06 | [ACI](ACI.md) | 2026-06-21 | Watch (negative) | 157 |
-| 2027-01-06 | [STZ](STZ.md) | 2026-09-12 | Watch | 74 |
-| 2027-01-07 | [PSNL](PSNL.md) | 2026-11-25 | Watch | 0 |
-| 2027-01-07 | [XNCR](XNCR.md) | 2026-11-23 | Watch (negative) | 2 |
-| 2027-01-11 | [IONS](IONS.md) | 2026-11-11 | Avoid (negative) | 14 |
-| 2027-01-13 | [C](C.md) | 2026-06-14 | Watch | 164 |
-| 2027-01-20 | [BANC](BANC.md) | 2026-07-27 | Watch | 121 |
-| 2027-01-20 | [ONB](ONB.md) | 2026-07-16 | Watch | 132 |
-| 2027-01-21 | [ESQ](ESQ.md) | 2026-07-24 | Watch | 124 |
-| 2027-01-21 | [SSB](SSB.md) | 2026-08-10 | Watch | 107 |
-| 2027-01-27 | [NOW](NOW.md) | 2026-05-24 | Watch (positive) | 185 |
-| 2027-01-28 | [CRS](CRS.md) | 2026-11-18 | Watch (positive) | 7 |
-| 2027-01-28 | [GPI](GPI.md) | 2026-07-06 | Watch (positive) | 142 |
-| 2027-01-29 | [HOOD](HOOD.md) | 2026-05-24 | Watch | 185 |
-| 2027-01-29 | [SOFI](SOFI.md) | 2026-05-24 | Watch | 185 |
-| 2027-02-01 | [JOBY](JOBY.md) | 2026-07-20 | Watch | 128 |
-| 2027-02-01 | [PLTR](PLTR.md) | 2026-06-24 | Watch | 154 |
-| 2027-02-02 | [GNW](GNW.md) | 2026-07-15 | Watch | 133 |
-| 2027-02-02 | [PFE](PFE.md) | 2026-11-03 | Watch | 22 |
-| 2027-02-02 | [PYPL](PYPL.md) | 2026-05-24 | Watch (negative) | 185 |
-| 2027-02-03 | [CENTA](CENTA.md) | 2026-06-26 | Watch (positive) | 152 |
-| 2027-02-03 | [ELF](ELF.md) | 2026-06-13 | Watch (positive) | 165 |
-| 2027-02-03 | [MAA](MAA.md) | 2026-09-24 | Watch | 62 |
-| 2027-02-03 | [THG](THG.md) | 2026-06-29 | Watch | 149 |
-| 2027-02-04 | [BE](BE.md) | 2026-07-08 | Watch | 140 |
-| 2027-02-04 | [FCFS](FCFS.md) | 2026-10-28 | Watch (positive) | 28 |
-| 2027-02-04 | [ICE](ICE.md) | 2026-06-30 | Watch | 148 |
-| 2027-02-04 | [IREN](IREN.md) | 2026-11-11 | Watch | 14 |
-| 2027-02-04 | [POST](POST.md) | 2026-07-13 | Watch | 135 |
-| 2027-02-04 | [STEP](STEP.md) | 2026-11-11 | Watch | 14 |
-| 2027-02-04 | [TEAM](TEAM.md) | 2026-11-11 | Watch | 14 |
-| 2027-02-05 | [CG](CG.md) | 2026-11-11 | Watch (negative) | 14 |
-| 2027-02-05 | [CNC](CNC.md) | 2026-11-07 | Watch | 18 |
-| 2027-02-08 | [ACM](ACM.md) | 2026-08-18 | Watch | 99 |
+| 2026-12-01 | [BOX](BOX.md) | 2026-10-30 | Watch | 31 |
+| 2026-12-01 | [GTLB](GTLB.md) | 2026-05-24 | Watch | 190 |
+| 2026-12-02 | [CRM](CRM.md) | 2026-05-25 | Watch (positive) | 189 |
+| 2026-12-08 | [CNM](CNM.md) | 2026-11-11 | Watch | 19 |
+| 2026-12-08 | [OLLI](OLLI.md) | 2026-07-09 | Watch (negative) | 144 |
+| 2026-12-09 | [NDSN](NDSN.md) | 2026-08-13 | Watch | 109 |
+| 2026-12-10 | [AVGO](AVGO.md) | 2026-09-05 | Watch (positive) | 86 |
+| 2026-12-17 | [FDS](FDS.md) | 2026-05-26 | Watch (positive) | 188 |
+| 2026-12-17 | [NKE](NKE.md) | 2026-06-01 | Watch | 182 |
+| 2026-12-18 | [CCL](CCL.md) | 2026-09-10 | Watch (positive) | 81 |
+| 2027-01-06 | [ACI](ACI.md) | 2026-06-21 | Watch (negative) | 162 |
+| 2027-01-06 | [STZ](STZ.md) | 2026-09-12 | Watch | 79 |
+| 2027-01-07 | [PSNL](PSNL.md) | 2026-11-25 | Watch | 5 |
+| 2027-01-07 | [XNCR](XNCR.md) | 2026-11-23 | Watch (negative) | 7 |
+| 2027-01-11 | [IONS](IONS.md) | 2026-11-11 | Avoid (negative) | 19 |
+| 2027-01-13 | [C](C.md) | 2026-06-14 | Watch | 169 |
+| 2027-01-20 | [BANC](BANC.md) | 2026-07-27 | Watch | 126 |
+| 2027-01-20 | [ONB](ONB.md) | 2026-07-16 | Watch | 137 |
+| 2027-01-21 | [ESQ](ESQ.md) | 2026-07-24 | Watch | 129 |
+| 2027-01-21 | [SSB](SSB.md) | 2026-08-10 | Watch | 112 |
+| 2027-01-27 | [NOW](NOW.md) | 2026-05-24 | Watch (positive) | 190 |
+| 2027-01-28 | [CRS](CRS.md) | 2026-11-18 | Watch (positive) | 12 |
+| 2027-01-28 | [GPI](GPI.md) | 2026-07-06 | Watch (positive) | 147 |
+| 2027-01-29 | [HOOD](HOOD.md) | 2026-05-24 | Watch | 190 |
+| 2027-01-29 | [SOFI](SOFI.md) | 2026-05-24 | Watch | 190 |
+| 2027-02-01 | [JOBY](JOBY.md) | 2026-07-20 | Watch | 133 |
+| 2027-02-01 | [PLTR](PLTR.md) | 2026-06-24 | Watch | 159 |
+| 2027-02-02 | [GNW](GNW.md) | 2026-07-15 | Watch | 138 |
+| 2027-02-02 | [PFE](PFE.md) | 2026-11-03 | Watch | 27 |
+| 2027-02-02 | [PYPL](PYPL.md) | 2026-05-24 | Watch (negative) | 190 |
+| 2027-02-03 | [CENTA](CENTA.md) | 2026-06-26 | Watch (positive) | 157 |
+| 2027-02-03 | [ELF](ELF.md) | 2026-06-13 | Watch (positive) | 170 |
+| 2027-02-03 | [MAA](MAA.md) | 2026-09-24 | Watch | 67 |
+| 2027-02-03 | [THG](THG.md) | 2026-06-29 | Watch | 154 |
+| 2027-02-04 | [BE](BE.md) | 2026-07-08 | Watch | 145 |
+| 2027-02-04 | [FCFS](FCFS.md) | 2026-10-28 | Watch (positive) | 33 |
+| 2027-02-04 | [ICE](ICE.md) | 2026-06-30 | Watch | 153 |
+| 2027-02-04 | [IREN](IREN.md) | 2026-11-11 | Watch | 19 |
+| 2027-02-04 | [POST](POST.md) | 2026-07-13 | Watch | 140 |
+| 2027-02-04 | [STEP](STEP.md) | 2026-11-11 | Watch | 19 |
+| 2027-02-04 | [TEAM](TEAM.md) | 2026-11-11 | Watch | 19 |
+| 2027-02-05 | [CG](CG.md) | 2026-11-11 | Watch (negative) | 19 |
+| 2027-02-05 | [CNC](CNC.md) | 2026-11-07 | Watch | 23 |
+| 2027-02-08 | [ACM](ACM.md) | 2026-08-18 | Watch | 104 |
+| 2027-02-09 | [CVS](CVS.md) | 2026-06-19 | Pass | 164 |
+| 2027-02-09 | [FRSH](FRSH.md) | 2026-09-02 | Watch | 89 |
+| 2027-02-09 | [PEGA](PEGA.md) | 2026-06-19 | Watch | 164 |
+| 2027-02-10 | [APP](APP.md) | 2026-08-06 | Watch | 116 |
+| 2027-02-10 | [CXW](CXW.md) | 2026-06-23 | Avoid (negative) | 160 |
+| 2027-02-10 | [QS](QS.md) | 2026-07-17 | Watch | 136 |
+| 2027-02-10 | [TMUS](TMUS.md) | 2026-09-19 | Watch | 72 |
+| 2027-02-10 | [VKTX](VKTX.md) | 2026-09-25 | Watch | 66 |
+| 2027-02-11 | [CART](CART.md) | 2026-05-29 | Watch | 185 |
+| 2027-02-11 | [PPC](PPC.md) | 2026-08-12 | Watch | 110 |
+| 2027-02-11 | [WYNN](WYNN.md) | 2026-11-11 | Watch (negative) | 19 |
 
 ## Calls overtaken by an earnings release
 
@@ -118,4 +129,3 @@ The company has reported since the latest call. These names are due an update no
 | 2026-11-03 | 1 | [FRSH](FRSH.md) | 2026-09-02 |
 | 2026-11-03 | 1 | [TLN](TLN.md) | 2026-09-22 |
 | 2026-11-04 | 1 | [APP](APP.md) | 2026-08-06 |
-| 2026-11-04 | 1 | [KNTK](KNTK.md) | 2026-09-17 |

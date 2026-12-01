@@ -2,7 +2,7 @@
 
 # Coverage library
 
-113 companies, 151 dated calls. Every number comes from `data/`, which is captured once per research run and never re-fetched. Prices are marked through 2026-11-25.
+113 companies, 152 dated calls. Every number comes from `data/`, which is captured once per research run and never re-fetched. Prices are marked through 2026-11-30.
 
 Pages: [Scorecard](SCORECARD.md) · [Calendar](CALENDAR.md) · [Base rates](BASE_RATES.md) · [Multiples](MULTIPLES.md)
 
@@ -76,7 +76,7 @@ Status comes from `data/coverage.csv`: active names get an update after every ea
 | [JOBY](JOBY.md) | Joby Aviation, Inc. | Industrials — Aerospace & Defense — eVTOL | active | 2026-07-20 | 1 | Watch | Avoid | $7.47 | $7.05 | -1.9% | -17.3% | -18.9% |
 | [KB](KB.md) | KB Financial Group Inc. | Financials — Korean bank holding company | active | 2026-11-12 | 1 | Watch (positive) | Watch | $114.75 | $154.74 | +10.5% | — | — |
 | [KNF](KNF.md) | Knife River Corporation | Basic Materials | active | 2026-06-25 | 1 | Watch | Watch | $92.90 | $109.67 | +5.7% | -36.6% | -39.3% |
-| [KNTK](KNTK.md) | Kinetik Holdings Inc. | Energy | active | 2026-09-17 | 1 | Watch | Watch | $53.84 | $66.07 | +7.1% | -5.1% | -5.2% |
+| [KNTK](KNTK.md) | Kinetik Holdings Inc. | Energy | active | 2026-11-30 | 2 | Watch | Watch | $56.38 | $57.55 | +0.7% | — | — |
 | [LOPE](LOPE.md) | Grand Canyon Education, Inc. | Consumer Discretionary | active | 2026-06-18 | 1 | Watch | Watch | $142.46 | $180.00 | +8.1% | -18.2% | -19.9% |
 | [MAA](MAA.md) | Mid-America Apartment Communities, Inc. | Real estate | active | 2026-09-24 | 1 | Watch | Watch | $117.78 | $143.30 | +6.8% | +2.3% | +4.6% |
 | [MELI](MELI.md) | MercadoLibre, Inc. | Latin American e-commerce | active | 2026-05-24 | 2 | Watch | Watch | $1,664 | $1,900 | +4.5% | -10.5% | -11.5% |

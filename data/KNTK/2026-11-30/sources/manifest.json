@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "prices",
+      "kind": "repo",
+      "path": "data/prices/KNTK.csv",
+      "commit": "bcdf4f6f49b5",
+      "sha256": "6c9b05f6d452d955f604d68a6f45a1c835b0d2a7b02642cd90fdd54bf79fb275",
+      "description": "Daily closes captured by capital.prices"
+    },
+    {
+      "id": "sec-facts",
+      "kind": "repo",
+      "path": "data/sec/facts/KNTK.csv",
+      "commit": "bcdf4f6f49b5",
+      "sha256": "fb3109f3f7d929647f705ea241a9244480c8e1c60fc74ca42368fa456211d485",
+      "description": "Point-in-time SEC XBRL facts captured by capital.sec"
+    },
+    {
+      "id": "calendar",
+      "kind": "repo",
+      "path": "data/calendar/earnings.csv",
+      "commit": "bcdf4f6f49b5",
+      "sha256": "138f85917ba15763360be0a409f9c09bc58ae0383e43cd06d49b80a3438f6973",
+      "description": "SEC 8-K Item 2.02 releases and periodic filings"
+    },
+    {
+      "id": "8k-2026-11-30-targa-merger-agreement",
+      "kind": "file",
+      "path": "8k-2026-11-30-targa-merger-agreement.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692787/000119312526481020/d33771d8k.htm",
+      "fetched_at": "2026-12-01T03:03:45+00:00",
+      "sha256": "f8a9e4e4d3742c08d21dcb52bab062305fb2c98f07faf57b29328447b69b5611",
+      "description": "8-K Item 1.01: Agreement and Plan of Merger with Targa Resources (signed 2026-11-29), accession 0001193125-26-481020"
+    },
+    {
+      "id": "8k-2026-11-30-joint-release-ex99-1",
+      "kind": "file",
+      "path": "8k-2026-11-30-joint-release-ex99-1.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692787/000119312526481020/d33771dex991.htm",
+      "fetched_at": "2026-12-01T03:03:45+00:00",
+      "sha256": "3420866fe1c9d40d651d27221635d4849a407ce7042012969d3935da5983b172",
+      "description": "Joint Targa/Kinetik press release announcing the merger, 8-K Exhibit 99.1, 2026-11-30"
+    },
+    {
+      "id": "8k-2026-11-30-merger-agreement-ex2-1-htm",
+      "kind": "file",
+      "path": "8k-2026-11-30-merger-agreement-ex2-1.htm.gz",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692787/000119312526481020/d33771dex21.htm",
+      "fetched_at": "2026-12-01T03:03:45+00:00",
+      "sha256": "3684a8d39f83859de59b3735a11d8e429238abec557b5682d8e6e324acb4d8d7",
+      "description": "Merger agreement, 8-K Exhibit 2.1 (dividend covenant 6.1(b)(i), Parent Stock Price, termination fees), 2026-11-30"
+    },
+    {
+      "id": "425-2026-11-30-targa-call-and-presentation-htm",
+      "kind": "file",
+      "path": "425-2026-11-30-targa-call-and-presentation.htm.gz",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692787/000119312526482244/d188079d425.htm",
+      "fetched_at": "2026-12-01T03:03:45+00:00",
+      "sha256": "eaf7f01ee90065064c7aeaa288f672ba28ddcc17b10b7d2b1e57f9189105ad3d",
+      "description": "Targa Rule 425: employee email, investor presentation and transaction call transcript, 2026-11-30"
+    },
+    {
+      "id": "425-2026-11-30-kinetik-employee-faq",
+      "kind": "file",
+      "path": "425-2026-11-30-kinetik-employee-faq.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692787/000119312526482116/d72386d425.htm",
+      "fetched_at": "2026-12-01T03:03:45+00:00",
+      "sha256": "458e471c6cff06b08c7e7e6581529815c6e66e158ffb26cfff62d73312123707",
+      "description": "Kinetik Rule 425: CEO email and employee FAQ, 2026-11-30"
+    },
+    {
+      "id": "8k-q3-2026-release-ex99-1-htm",
+      "kind": "file",
+      "path": "8k-q3-2026-release-ex99-1.htm.gz",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692787/000169278726000142/kntkex991pressreleaseq32026.htm",
+      "fetched_at": "2026-12-01T03:03:45+00:00",
+      "sha256": "f3586522d533a900b42798a1e67661cb5a7085d8ddcaedca200fc374f7472161",
+      "description": "Q3 2026 earnings release, 8-K Exhibit 99.1, accession 0001692787-26-000142, 2026-11-04"
+    },
+    {
+      "id": "10q-q3-2026-htm",
+      "kind": "file",
+      "path": "10q-q3-2026.htm.gz",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692787/000169278726000146/apa-20260930.htm",
+      "fetched_at": "2026-12-01T03:03:45+00:00",
+      "sha256": "72e26c4a3642f2fc09fa541ec471cf379351c2b77e7f337c43dbdec6aa2f6503",
+      "description": "Form 10-Q for the quarter ended 2026-09-30, accession 0001692787-26-000146, filed 2026-11-05"
+    },
+    {
+      "id": "8k-2026-10-26-et-ngl-settlement",
+      "kind": "file",
+      "path": "8k-2026-10-26-et-ngl-settlement.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692787/000169278726000140/apa-20261023.htm",
+      "fetched_at": "2026-12-01T03:03:45+00:00",
+      "sha256": "365c020e52f395fb02db9ba588928ee06c239931538010129009ee32c6633153",
+      "description": "8-K Item 8.01: Energy Transfer NGL purchase agreement term settled to 2026-12-31, filed 2026-10-26"
+    },
+    {
+      "id": "yahoo-chart-kntk-1mo-2026-11-30",
+      "kind": "file",
+      "path": "yahoo-chart-KNTK-1mo-2026-11-30.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/KNTK?range=1mo&interval=1d",
+      "fetched_at": "2026-12-01T03:03:45+00:00",
+      "sha256": "a62ba19548a16cdd2822f1f77af029c74039edee80f3fa922281c55e8bf7a889",
+      "description": "Yahoo Finance daily closes for KNTK through 2026-11-30"
+    },
+    {
+      "id": "yahoo-chart-trgp-1mo-2026-11-30",
+      "kind": "file",
+      "path": "yahoo-chart-TRGP-1mo-2026-11-30.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/TRGP?range=1mo&interval=1d",
+      "fetched_at": "2026-12-01T03:03:45+00:00",
+      "sha256": "8d666d8e95bf7cce11423ce390561ff21d9bb88fb7622f8c3405c1d92b0ab5a2",
+      "description": "Yahoo Finance daily closes for TRGP through 2026-11-30"
+    },
+    {
+      "id": "stockanalysis-forecast-2026-11-30-html",
+      "kind": "file",
+      "path": "stockanalysis-forecast-2026-11-30.html.gz",
+      "url": "https://stockanalysis.com/stocks/kntk/forecast/",
+      "fetched_at": "2026-12-01T03:04:02+00:00",
+      "sha256": "263167d3233a768eb5db992e2656c9f6db331ea6a012ef415acb6044403fff75",
+      "description": "StockAnalysis forecast page (S&P Global Market Intelligence / TipRanks), last updated 2026-11-30"
+    }
+  ]
+}

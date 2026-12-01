@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "ticker": "KNTK",
+  "exchange": "NYSE",
+  "company": "Kinetik Holdings Inc.",
+  "sector": "Energy / Oil & Gas Midstream",
+  "date": "2026-11-30",
+  "origin": "run",
+  "prior_call": "KNTK/2026-09-17",
+  "research_status": "post_earnings",
+  "research_status_text": "Post-earnings and merger update: Targa Resources agreed on November 29, 2026 to acquire Kinetik for $26.25 cash plus 0.1042 TRGP per share or Opco unit; also covers the Q3 2026 results (reported 2026-11-04)",
+  "stance": "watch",
+  "bias": "neutral",
+  "stance_text": "Watch — unchanged label, but KNTK is now a claim on the Targa merger consideration ($26.25 cash plus 0.1042 TRGP per share), not a standalone midstream business; fair value $57.55 at a probability-weighted closing (45% March 31, 43% September 30, 6% December 31, 2027), 2.1% above $56.38 undiscounted and $56.20 (-0.3%) discounted at 4%",
+  "rating_override_reason": null,
+  "primary_lens": "other",
+  "lens_text": "Merger consideration at closing: $26.25 cash plus 0.1042 TRGP shares, valued at TRGP's price at closing (bear -25%, base unchanged at $289.83, bull +25%, each less $1.25 for every TRGP ex-dividend date before closing), plus the KNTK dividends ($0.81 a quarter) paid before closing; closing dates weighted 45% March 31, 43% September 30 and 6% December 31, 2027 to match the call's claims. A 6% deal break is folded into the bear: 4 points on antitrust at $53.62 ($49.00 standalone + $2.19 after-tax reverse fee per economic share + three dividends to the August 2027 end date) and 2 points otherwise at $49.81. Undiscounted, as other calls are; discounted at 4% the fair value is $56.20",
+  "price": {
+    "value": 56.38,
+    "currency": "USD",
+    "date": "2026-11-30"
+  },
+  "scenarios": {
+    "bear": {
+      "value": 50.74,
+      "weight": 0.295,
+      "basis": "Weight 0.235 closes with TRGP 25% lower at $217.37 before dividend drops: $26.25 + 0.1042 x TRGP + the KNTK dividends before closing, $50.33 averaged over the closing dates; weight 0.04 breaks on antitrust at the August 29, 2027 end date: $49.00 standalone (post-Q3 November 6 close $48.77) + $2.19 ($450M reverse fee after 21% tax over 162.4M economic shares) + three $0.81 dividends = $53.62; weight 0.02 breaks otherwise (vote, MAE) by about March 2027: $49.00 + $0.81 = $49.81. Blended $50.74"
+    },
+    "base": {
+      "value": 57.88,
+      "weight": 0.47,
+      "basis": "Closes with TRGP at its November 30 close of $289.83 less $1.25 per TRGP ex-date before closing: March 31, 2027 (45%) $57.13 with one KNTK dividend, September 30, 2027 (43%) $58.49 with three, December 31, 2027 (6%) $59.17 with four; weighted $57.88. Dividends held at $0.81 though the agreement allows $0.85 in 2027 (section 6.1(b)(i))"
+    },
+    "bull": {
+      "value": 65.43,
+      "weight": 0.235,
+      "basis": "Closes with TRGP 25% higher at $362.29 before dividend drops, same closing-date weights and KNTK dividends: $65.43. TRGP's daily returns over 60 and 120 sessions annualize to about 34%, about 20% over four months and 27% over nine, so +/-25% at 25/50/25 (standard deviation 17.7%) is about one sigma at the weighted closing date"
+    }
+  },
+  "fair_value": {
+    "value": 57.55,
+    "method": "weighted"
+  },
+  "horizon_years": 0.61,
+  "horizon_text": "Value at the merger closing, weighted over closing dates of March 31 (45%), September 30 (43%) and December 31, 2027 (6%), plus the break paths; expected horizon about 0.61 years from the November 30, 2026 price, undiscounted. After closing holders own cash and Targa stock. The rule rating still annualizes over 3 years",
+  "street": {
+    "target_mean": 60.29,
+    "target_median": 60.5,
+    "target_low": 52.0,
+    "target_high": 67.0,
+    "analysts": 14,
+    "rating_text": "Buy (November 2026: 8 Strong Buy, 4 Buy, 2 Hold)",
+    "as_of": "2026-11-30",
+    "source": "StockAnalysis forecast page (S&P Global Market Intelligence / TipRanks), sources/stockanalysis-forecast-2026-11-30.html.gz; most targets predate the deal, but J.P. Morgan (Buy, $62 to $64) and Clear Street (Hold, $57 to $56) acted on November 30, after the announcement"
+  },
+  "deviation_from_street": {
+    "pct": -4.5,
+    "reason": "The Street's $60.29 mean mixes standalone targets set before the November 30 announcement with two set after it (J.P. Morgan $64, Clear Street $56). While the deal stands a holder gets $26.25 plus 0.1042 TRGP plus KNTK dividends, so any value above about $58 is a view that TRGP will rise; our base holds TRGP flat."
+  },
+  "thesis": "KNTK is a merger-arbitrage stub with a large stock component: on November 29, 2026 Targa agreed to pay $26.25 cash plus 0.1042 TRGP shares for each Class A share and Opco unit (about $56.00 at TRGP's November 25 close, $13.3B of enterprise value including about $4.1B of net debt, about 12.1x the high end of Kinetik's 2026 Adjusted EBITDA guidance). Holders with more than 50% of the voting power (release; the 8-K says approximately 50%) have signed support agreements, Targa has committed financing, and closing is expected in Q1 2027 after HSR, the S-4 and the vote. At $56.38 the stock trades at the package ($56.45) less $0.07, so a holder earns $0.81 a quarter until closing and owns about 0.104 TRGP per share. The premium to the $54.70 close before press reports was 2.4%, and the stock fell 5.7% from $59.76 on the announcement, so the market wanted more. The standalone case the September call built ($63.65 base on 10.5x EBITDA in five years) is capped by the deal. Weighted over closing dates and a 6% break, value is $57.55, +2.1% undiscounted and -0.3% discounted at 4%: Watch, bias neutral.",
+  "consensus_view": "The market prices a near-certain closing with little time value: at $56.38 on November 30 KNTK was $0.07 below the package at TRGP's $289.83 close. Against our $57.88 closing value and $52.35 blended break value, the price implies about 27% break odds undiscounted but about 2.6% discounted at 4% a year, so the spread is mostly carry. Analysts' targets ($60.29 mean, $52-67, 14 analysts, Buy) are mostly standalone and predate the deal; J.P. Morgan ($64) and Clear Street ($56) updated on November 30. The November 27 close of $59.76 on press reports, 5.7% above the November 30 close, shows some holders expected a higher price.",
+  "variant_view": "One checkable disagreement: we put break odds at 6% (4 points antitrust, 2 points other), more than twice the roughly 2.6% the price implies after discounting, because Targa already runs about 11.1 Bcf/d of Permian processing, the deal adds about 25%, Kinetik competes directly for Delaware Basin gathering, and Targa need not divest anything. Both numbers are judgments without a cited precedent; the saved sources give no market-share data. Against that, the reverse fee and the dividends a holder collects while waiting make a break cost about $4-8 a share, not $7-8 to the $48.77 low, and KNTK's $0.81 a quarter beats the about $0.39 a quarter a replicating position (0.1042 TRGP plus $26.25 of cash at 4%) earns, which pays for the extra break risk. Checkable through claims terminated-by-20280630 (0.06) and second-request-disclosed (0.30).",
+  "why_opportunity": [
+    "technical"
+  ],
+  "edge": null,
+  "catalysts": [
+    {
+      "event": "Targa files the Form S-4 registration statement with Kinetik's proxy",
+      "timing": "Expected December 2026 to January 2027",
+      "date": "2027-01-15",
+      "kind": "soft",
+      "what_it_proves": "Background of the sale process (whether other bidders appeared after the September Reuters report), the fairness opinions and Kinetik's standalone projections",
+      "value_impact": "None directly; an active auction history lowers the odds of a topping bid"
+    },
+    {
+      "event": "Regular quarterly KNTK dividend declared (Q4 2026 pattern: declared October 13, paid October 30)",
+      "timing": "About January 13, 2027, paid about January 30",
+      "date": "2027-01-30",
+      "kind": "hard",
+      "what_it_proves": "That Kinetik keeps paying through the pendency at $0.81 or up to the $0.85 cap",
+      "value_impact": "$0.81 is in every case; $0.85 adds $0.04"
+    },
+    {
+      "event": "HSR waiting period expires, or the FTC issues a second request",
+      "timing": "About 30 days after the HSR filings, likely January 2027",
+      "date": null,
+      "kind": "soft",
+      "what_it_proves": "Whether antitrust review is routine or extended",
+      "value_impact": "A second request moves closing to the third quarter of 2027 or later; at an unchanged TRGP that adds two KNTK dividends less two TRGP ex-dates ($58.49 for a September 30 close) but raises break odds"
+    },
+    {
+      "event": "Kinetik stockholder meeting and merger closing",
+      "timing": "First quarter of 2027 (both companies); end date August 29, 2027, extendable to May 29, 2028 for antitrust",
+      "date": "2027-03-31",
+      "kind": "hard",
+      "what_it_proves": "Final consideration and the cash/stock proration",
+      "value_impact": "Value becomes $26.25 + 0.1042 x TRGP at closing; coverage ends"
+    }
+  ],
+  "premortem": [
+    {
+      "reason": "The FTC challenges the deal: Targa already runs about 11.1 Bcf/d of Permian processing and Kinetik is a direct competitor for Delaware Basin gathering and processing; Targa, not required to divest, lets the end date pass and pays the $450M fee. KNTK falls back to a standalone price near $49 plus about $2.19 of after-tax fee, and a Targa affiliate's suit over a raw-product purchase agreement, dismissed only on closing, stays open.",
+      "signal": "A second request disclosed in an 8-K or the S-4, an FTC statement, or end-date extension to 2028"
+    },
+    {
+      "reason": "TRGP falls 25% or more before closing on lower NGL prices, Permian volumes or a market sell-off; 53% of the package is TRGP stock at the November 30 price, so the package falls to about $49 and below the break value.",
+      "signal": "TRGP below $243 (package plus one dividend equals the $52.35 blended break value); weak Targa Q4 results or 2027 guidance in February"
+    },
+    {
+      "reason": "Closing slips into late 2027 on a long antitrust review while TRGP drifts lower, so the dividends do not cover the stock loss and the holder carries break risk for most of a year.",
+      "signal": "No HSR clearance by March 2027; an S-4 not declared effective by April 2027"
+    },
+    {
+      "reason": "The September call's standalone value was right and the deal price ($56, 2.4% over the unaffected close) was low; holders lose the upside of KLII, ECCC and the next processing train, and no competing bidder emerges because of the $250M break fee and 50% support agreements.",
+      "signal": "Kinetik's management projections in the S-4 showing standalone value well above $56; shareholder litigation over the price"
+    }
+  ],
+  "kill_criteria": [
+    {
+      "condition": "The merger agreement is terminated, or the end date is extended past August 29, 2027",
+      "check_by": "2027-09-15",
+      "status": "open",
+      "note": "Revalue on standalone fundamentals plus any termination fee"
+    },
+    {
+      "condition": "The FTC or DOJ sues or files a complaint to block the merger, or either company discloses a second request while TRGP closes below $243",
+      "check_by": "2027-09-30",
+      "status": "open",
+      "note": "A bare second request is a revaluation trigger, not a kill: at a flat TRGP a later close adds dividends ($58.49 on September 30)"
+    },
+    {
+      "condition": "TRGP closes below $243 on any day before closing (package plus one dividend below the $52.35 blended break value)",
+      "check_by": "2027-09-30",
+      "status": "open",
+      "note": "Below this the break floor is worth more than the deal; revalue"
+    }
+  ],
+  "claims": [
+    {
+      "id": "closes-by-0331",
+      "claim": "Targa's acquisition of Kinetik closes on or before March 31, 2027.",
+      "probability": 0.45,
+      "resolve_by": "2027-04-15"
+    },
+    {
+      "id": "closes-by-0930",
+      "claim": "Targa's acquisition of Kinetik closes on or before September 30, 2027.",
+      "probability": 0.88,
+      "resolve_by": "2027-10-15"
+    },
+    {
+      "id": "second-request-disclosed",
+      "claim": "Targa or Kinetik discloses (in an SEC filing or release) receipt of an FTC or DOJ second request for the merger before closing or termination.",
+      "probability": 0.3,
+      "resolve_by": "2027-09-30"
+    },
+    {
+      "id": "jan-dividend-081",
+      "claim": "Kinetik declares a regular quarterly dividend of at least $0.81 a Class A share between December 1, 2026 and February 28, 2027.",
+      "probability": 0.92,
+      "resolve_by": "2027-03-15"
+    },
+    {
+      "id": "no-topping-bid",
+      "claim": "No third party publicly announces a competing proposal to acquire Kinetik before closing or termination of the Targa merger.",
+      "probability": 0.95,
+      "resolve_by": "2027-09-30"
+    },
+    {
+      "id": "terminated-by-20280630",
+      "claim": "The Targa-Kinetik merger agreement is terminated before closing, as disclosed in an SEC filing or release, on or before June 30, 2028.",
+      "probability": 0.06,
+      "resolve_by": "2028-07-15"
+    }
+  ],
+  "resolutions": [],
+  "change_my_mind": [
+    "More bullish: a credible view that TRGP is cheap at closing, which would be a TRGP initiation, not a KNTK call; or a competing bid",
+    "More bearish: an FTC or DOJ suit, which raises break odds toward 15% (fair value $57.05, $55.72 discounted at 4%) and lengthens the hold, or TRGP below $243",
+    "Toward Own: none while the deal stands; 15% a year would need a price near $37.84, below the break value"
+  ],
+  "base_rate": null,
+  "update": {
+    "event": "Targa merger agreement (signed 2026-11-29, 8-K and joint release 2026-11-30) and Q3 2026 results (8-K 2026-11-04, 10-Q 2026-11-05)",
+    "event_date": "2026-11-30",
+    "expected": "September call (backfill, Watch, price $53.84): EV / adjusted EBITDA with five-year bear / base / bull values of $18.16 / $63.65 / $109.72, fair value $66.07; named the Reuters report of an early-stage sale exploration as upside optionality, not the base case, and the November 4 Q3 report and 2027 guidance as the next test. No claims or kill criteria",
+    "actual": "Q3: Adjusted EBITDA $278.1M (+15%), DCF $213.7M, dividend coverage 1.61x, record processed gas 1.94 Bcf/d, 2026 Adjusted EBITDA guided to the high end of $1.04-1.10B, capex about 5% below $560M, net debt $3.94B (3.71x). Stock fell from $54.24 to $49.14 over the release. November 29: Targa agreed to acquire Kinetik for $26.25 cash plus 0.1042 TRGP per share or unit ($56.00 at TRGP's November 25 close, $13.3B EV with about $4.1B of net debt), Q1 2027 close, support agreements for more than 50% of the voting power (release; approximately 50% in the 8-K), $450M reverse and $250M company termination fees, dividends up to $0.85 a quarter allowed. KNTK $54.70 on November 25, $59.76 on November 27 on press reports, $56.38 on November 30 (TRGP $289.83, package $56.45)",
+    "thesis_pillars": [
+      {
+        "pillar": "Delaware Basin volume growth fills new processing capacity",
+        "status": "strengthened",
+        "note": "Record 1.94 Bcf/d in Q3, tracking toward 2.2 Bcf/d in Q4; KLII upsized 25% to 380 MMcf/d at the same $260M; 30,000+ acres dedicated since August; but Targa, not KNTK holders, now owns the upside"
+      },
+      {
+        "pillar": "Dividend is covered while growth capital is spent",
+        "status": "intact",
+        "note": "Q3 coverage 1.61x, 9M 1.48x; the agreement permits up to $0.85 a quarter in 2027"
+      },
+      {
+        "pillar": "Leverage falls toward 3.5x",
+        "status": "intact",
+        "note": "Net debt $3.94B, 3.71x LTM Adjusted EBITDA at September 30, from 3.84x at June 30"
+      },
+      {
+        "pillar": "A sale is upside optionality, not the base case",
+        "status": "broken",
+        "note": "The sale happened at $56.00, 2.4% above the November 25 close and 4% above the September call's $53.84, below its $63.65 base; standalone upside is capped"
+      }
+    ],
+    "action": "lower"
+  },
+  "next_review": "2027-02-27",
+  "next_review_trigger": "Kinetik's Q4 2026 report (last year February 26) or the HSR outcome, whichever comes first; earlier on a second request (revalue timing and break odds), an FTC suit, an S-4 filing with sale-process background, or merger closing, after which coverage ends",
+  "artifacts": {
+    "report": {
+      "path": "research/updates/KNTK/2026-11-30.md",
+      "commit": null
+    },
+    "model": {
+      "path": "models/KNTK/2026-11-30.xlsx",
+      "commit": null
+    },
+    "build_script": {
+      "path": "models/_build_KNTK_2026-11-30.py",
+      "commit": null
+    },
+    "projection": {
+      "path": "projections/KNTK.md",
+      "commit": null
+    }
+  },
+  "evidence": {},
+  "notes": [
+    "Scenario values are per KNTK Class A share (and per Opco unit, which gets the same consideration) at closing, not three-year values; the September call's five-year EV/EBITDA tables are withdrawn while the merger stands.",
+    "Holders can elect all cash or all stock; elections are prorated back to the totals of $26.25 and 0.1042 TRGP per share, so the mixed package is the value of every election. The cash election is priced on TRGP's 5-day VWAP ending five trading days before closing, which this call treats as the closing price.",
+    "Economic shares are 162.4M (80.5M Class A and 81.9M Class C / Opco units at September 30). Targa says it will issue about 17.3M shares; 0.1042 x 162.4M is 16.9M, the rest presumably equity awards. Class C shares are cancelled for no consideration because their Opco units are paid.",
+    "Deal value: the release's $13.3B of enterprise value is 12.1x the high end and 12.4x the midpoint of 2026 Adjusted EBITDA guidance; on September 30 net debt ($3.94B) and the November 30 package it is 11.9x the high end. The September initiation's 11.9x was on the midpoint at $53.84.",
+    "Closing dates are weighted 45% March 31, 43% September 30 and 6% December 31, 2027, matching claims closes-by-0331 (0.45) and closes-by-0930 (0.88); before closing a holder collects 1, 3 or 4 KNTK dividends at $0.81 and gives up TRGP's $1.25 quarterly dividend (late January, April, July and October ex-dates in data/prices/TRGP.csv), modeled as a $1.25 drop in TRGP per ex-date.",
+    "Break odds of 6% are a judgment, as are the 30% second-request odds: the saved sources give no Delaware Basin market-share or customer-overlap data. The vote is near-certain (more than 50% of voting power committed per the release; whether the signers hold a majority of the separately voting Class C is not disclosed) and Targa's financing is committed. The $450M reverse fee is paid to Kinetik Holdings Inc. at the end date or on a final order; after 21% tax and spread over economic shares it is $2.19 ($4.42 if kept at the Class A level; that case gives $57.64), and a holder waiting to August 2027 collects three dividends.",
+    "The 8-K says a Targa affiliate is suing Kinetik affiliates over a raw-product purchase agreement and that Targa will seek a stay and dismiss it only if the merger closes. The saved 10-Q's legal proceedings list only the Energy Transfer NGL suits, so this is a different matter or filed after September 30; it is not valued in the break case.",
+    "Discounting: at 4% a year over the 0.61-year expected horizon the fair value is $56.20, 0.3% below the price; undiscounted it is $57.55 (+2.1%). The rule rating (0.7% a year over 3 years) says Watch because the horizon is short, not because the return is poor for its length.",
+    "The prior call (backfilled from the September 17 initiation) made no claims, so none resolve. Since that call KNTK rose 4.7% to $56.38 and paid a $0.81 dividend (October 30), about +6.3% total on adjusted closes, against SPY -2.6%."
+  ],
+  "review": {
+    "reviewer": "agent:reviewing-research",
+    "date": "2026-12-01",
+    "scores": {
+      "evidence": 4,
+      "valuation": 3,
+      "variant_view": 2,
+      "risk": 3,
+      "calibration": 4
+    },
+    "low_score_reasons": [
+      "valuation: The merger-package lens is right and the build script reproduces every published value, but every case closes on March 31, 2027 even though the call puts only 45% on that (closes-by-0331), the antitrust break value counts one $0.81 dividend although the reverse fee is only payable at an end date in August 2027 or later or after a final order, and the +1.0% is undiscounted, so at the call's own 4% rate the fair value ($56.19) is below the $56.38 price.",
+      "variant_view: The call says 'no strong disagreement', and both points it offers (antitrust is the real risk, delay adds dividends) are the standard merger-arbitrage view; its one real difference from the market, 6% break odds against the 2.6% the price implies after discounting, is never stated as the variant.",
+      "risk: The four pre-mortem reasons are distinct and each has a signal, but kill criterion 3 is set at the wrong level (TRGP $220 against the $49.00 standalone price, when the package plus dividend falls below the $51.66 break value at about TRGP $236) and kill criterion 2 treats a second request as a kill even though the variant view says a second request raises the value to $58.62."
+    ],
+    "grade": "B",
+    "counter_case": "By the call's own numbers KNTK is a slightly negative trade, not a neutral one. Discounted at its own 4% for four months, the $56.92 fair value is $56.19, below the $56.38 price, and the call puts break odds at 6%, more than double the 2.6% the price implies. The payoff is lopsided: about $0.88 of gross upside at an unchanged TRGP (the $0.07 spread plus the $0.81 dividend) against about $4.70 lost on a break. The break risk is a horizontal deal that adds 25% to Targa's ~11.1 Bcf/d of Permian processing, and Targa does not have to divest anything. Anyone who wants the 53% TRGP exposure can buy TRGP directly and keep the $0.13 January TRGP dividend; holding it through KNTK only adds deal risk for a $0.07 spread, so the case for selling or avoiding is stronger than for a neutral Watch.",
+    "response": "One round, graded B. Changed: closing dates are now weighted 45% March 31, 43% September 30 and 6% December 31, 2027 to match the claims, with 1, 3 or 4 KNTK dividends; TRGP's $1.25 quarterly dividend comes off the TRGP price at each ex-date before closing; the break is split into antitrust (4 points: $49.00 + $2.19 after-tax fee per economic share + three dividends to the August 2027 end date = $53.62) and other (2 points, $49.81); bear / base / bull are now $50.74 / $57.88 / $65.43 and fair value $57.55 (from $56.92), with the discounted $56.20 (-0.3%) stated beside it. The deal multiple is now 12.1x on the release's figures and the 'same multiple' claim is gone; support agreements are quoted as more than 50% (release) with the Class C majority marked undisclosed; the TRGP threshold in the kill criterion and pre-mortem is one number, $243, where package plus one dividend equals the blended break value; a bare second request is now a revaluation trigger and the kill is an FTC or DOJ suit (or a second request with TRGP below $243); the variant view now states the 6% against 2.6% break odds and a new claim terminated-by-20280630 at 0.06 tests it; the antitrust and second-request odds are labeled judgments without precedent; the post-deal J.P. Morgan and Clear Street targets are named; the raw-product suit is noted and not valued. Not changed: the neutral Watch. On the counter-case: the replicating position (0.1042 TRGP plus $26.25 of cash at 4%) earns about $0.39 a quarter against KNTK's $0.81, so over the 0.61-year expected hold KNTK carries about $1.00 more, against an expected break cost of about 6% x $5.50 = $0.33; the discounted -0.3% is inside the error of the break and timing judgments. Avoid would need break odds near 15% with a long hold, or TRGP falling toward $243, both of which are in change_my_mind and the kill criteria."
+  }
+}

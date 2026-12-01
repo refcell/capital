@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "ticker": "KNTK",
+  "date": "2026-11-30",
+  "currency": "USD",
+  "origin": "run",
+  "values": {
+    "price": {
+      "value": 56.38,
+      "as_of": "2026-11-30",
+      "source": "data/prices/KNTK.csv (Yahoo Finance close)"
+    },
+    "ttm_revenue_m": {
+      "value": 1991.236,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax (ttm ytd), filed 2026-11-05",
+      "accession": "0001692787-26-000146"
+    },
+    "ttm_operating_income_m": {
+      "value": 242.274,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:OperatingIncomeLoss (ttm ytd), filed 2026-11-05",
+      "accession": "0001692787-26-000146"
+    },
+    "ttm_net_income_m": {
+      "value": 560.848,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:NetIncomeLoss (ttm ytd), filed 2026-11-05",
+      "accession": "0001692787-26-000146"
+    },
+    "ttm_eps": {
+      "value": 3.09,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:EarningsPerShareDiluted (ttm ytd), filed 2026-11-05",
+      "accession": "0001692787-26-000146"
+    },
+    "ttm_ocf_m": {
+      "value": 724.477,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:NetCashProvidedByUsedInOperatingActivities (ttm ytd), filed 2026-11-05",
+      "accession": "0001692787-26-000146"
+    },
+    "ttm_capex_m": {
+      "value": 459.918,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:PaymentsToAcquirePropertyPlantAndEquipment (ttm ytd), filed 2026-11-05",
+      "accession": "0001692787-26-000146"
+    },
+    "cash_m": {
+      "value": 7.024,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:CashAndCashEquivalentsAtCarryingValue (instant), filed 2026-11-05",
+      "accession": "0001692787-26-000146"
+    },
+    "total_debt_m": {
+      "value": 3725.0,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:LongTermDebt (instant), filed 2026-11-05",
+      "accession": "0001692787-26-000146"
+    },
+    "diluted_shares_m": {
+      "value": 81.008,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding (latest period), filed 2026-11-05",
+      "accession": "0001692787-26-000146"
+    },
+    "ttm_fcf_m": {
+      "value": 264.559,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL operating_cash_flow - capex (ttm ytd), filed 2026-11-05",
+      "accession": "0001692787-26-000146"
+    },
+    "market_cap_m": {
+      "value": 9155.89,
+      "as_of": "2026-11-30",
+      "source": "price x shares_outstanding_m (Class A plus Class C economic shares)"
+    },
+    "net_debt_m": {
+      "value": 3942.976,
+      "as_of": "2026-09-30",
+      "source": "Q3 release, company-defined Net Debt (3.71x LTM Adjusted EBITDA)",
+      "accession": "0001692787-26-000142"
+    },
+    "shares_outstanding_m": {
+      "value": 162.396,
+      "as_of": "2026-09-30",
+      "source": "Q3 release footnote 8: 80.5M Class A plus 81.9M Class C (one per Opco common unit); both receive the merger consideration",
+      "accession": "0001692787-26-000142"
+    },
+    "dividend_per_share": {
+      "value": 3.24,
+      "as_of": "2026-10-30",
+      "source": "10-Q Note 18: $0.81 quarterly declared October 13, paid October 30, 2026; annualized",
+      "accession": "0001692787-26-000146"
+    },
+    "guide_ebitda_low_m": {
+      "value": 1040.0,
+      "as_of": "2026-11-04",
+      "source": "Q3 release: 2026 Adjusted EBITDA expected at the high end of $1.04-1.10B",
+      "accession": "0001692787-26-000142"
+    },
+    "guide_ebitda_high_m": {
+      "value": 1100.0,
+      "as_of": "2026-11-04",
+      "source": "Q3 release: 2026 Adjusted EBITDA expected at the high end of $1.04-1.10B",
+      "accession": "0001692787-26-000142"
+    },
+    "street_target_mean": {
+      "value": 60.29,
+      "as_of": "2026-11-30",
+      "source": "sources/stockanalysis-forecast-2026-11-30.html.gz (S&P Global / TipRanks, updated 2026-11-30; targets mostly predate the deal)"
+    },
+    "street_target_low": {
+      "value": 52.0,
+      "as_of": "2026-11-30",
+      "source": "sources/stockanalysis-forecast-2026-11-30.html.gz (S&P Global / TipRanks, updated 2026-11-30; targets mostly predate the deal)"
+    },
+    "street_target_high": {
+      "value": 67.0,
+      "as_of": "2026-11-30",
+      "source": "sources/stockanalysis-forecast-2026-11-30.html.gz (S&P Global / TipRanks, updated 2026-11-30; targets mostly predate the deal)"
+    },
+    "street_analysts": {
+      "value": 14,
+      "as_of": "2026-11-30",
+      "source": "sources/stockanalysis-forecast-2026-11-30.html.gz (S&P Global / TipRanks, updated 2026-11-30; targets mostly predate the deal)"
+    }
+  },
+  "notes": [
+    "diluted_shares_m (81.0M) is the Class A diluted weighted average only; Kinetik is an Up-C with 81.9M Opco units / Class C shares that receive the same merger consideration, so shares_outstanding_m and market cap use the 162.4M economic shares.",
+    "ttm_net_income_m ($561M) spans Q4 2025, when Kinetik sold its EPIC Crude interest (October 2025), against $168.9M of net income including noncontrolling interest in 9M 2026; it is not used in the merger-package valuation.",
+    "Merger terms (8-K Item 1.01 and Exhibit 2.1, 0001193125-26-481020, signed 2026-11-29): $26.25 cash plus 0.1042 TRGP shares per Class A share and per Opco unit, cash/stock elections prorated to those totals; Class C shares cancelled; Parent Stock Price for elections is TRGP's 5-day VWAP ending the fifth trading day before closing; $450M reverse termination fee (including an antitrust failure) and $250M company fee; end date August 29, 2027, extendable to May 29, 2028 for antitrust; Targa need not divest; dividends up to $0.85 a quarter in 2027 and 110% of that in 2028 (6.1(b)(i)); support agreements for about 50% of the voting power.",
+    "Joint release (Exhibit 99.1, 2026-11-30): $56.00 per share at TRGP's November 25 close ($285.53, data/prices/TRGP.csv); about $13.3B of enterprise value including about $4.1B of net debt; about 17.3M TRGP shares to be issued; closing expected Q1 2027.",
+    "Prices: KNTK $56.38 and TRGP $289.83 on 2026-11-30; KNTK $54.70 on 2026-11-25 (last close before the press reports the Kinetik CEO email refers to) and $59.76 on 2026-11-27 (data/prices/KNTK.csv, TRGP.csv).",
+    "Q3 2026 release (0001692787-26-000142): Adjusted EBITDA $278.144M (Q3 2025 $242.634M), 9M $810.128M (9M 2025 $735.584M); Distributable Cash Flow $213.732M, dividend coverage 1.61x (9M 1.48x); Free Cash Flow $87.531M; capital expenditures $130.596M; leverage ratio 3.70x; liquidity $1.069B; processed gas 1.94 Bcf/d; 2026 capex about 5% below $560M."
+  ]
+}
