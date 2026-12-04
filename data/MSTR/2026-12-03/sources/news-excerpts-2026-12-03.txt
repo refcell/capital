@@ -1,0 +1,37 @@
+News excerpts collected 2026-12-03 (evening ET) from a web search. Each excerpt is quoted verbatim from the search result; URLs as shown.
+
+[1] CNBC, "Bitcoin drops 12% as quantum security worries grow", 2026-12-03
+https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html
+"Cryptocurrency prices fell on Thursday as intelligence agencies and tech giants urged an upgrade of security infrastructure, unsettling investors in digital assets that are built on cryptography. Bitcoin was last lower by 12% at $52,124.24, according to Coin Metrics. Earlier, it fell as low as $50,910.18 its lowest level since August 2024."
+
+[2] CNBC, "Strategy stock falls as bitcoin slides on quantum fears", 2026-12-03
+https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html
+"Shares of the company were last down by 15%. The price of bitcoin slid 12% to $52,124.24. Earlier, the cryptocurrency hit its lowest level since August 2024. Crypto equities broadly struggled. Strive, another bitcoin treasury company, dropped 20%."
+
+[3] Roic AI, "Strategy Shares Plunge 16% as Bitcoin Selloff and Quantum Fears Bite", 2026-12-03
+https://www.roic.ai/news/strategy-shares-plunge-16-as-bitcoin-selloff-and-quantum-fears-bite-12-03-2026
+"On Dec. 2, Strategy shares rose 7.3% to $85.39—the first trading session after MSCI removed the company from its USA, World, and ACWI indexes. That exclusion, effective Dec. 1, forced ETF holders to offload shares, contributing to a 39% decline in November."
+"MSCI's decision followed a controversial rule change. The index provider initially proposed excluding firms with 50% or more of assets in digital assets in October 2025, but dropped the idea in January after more than 250 organizations objected. It returned in August with a broader \"non-operating\" screen and confirmed Strategy's removal on Nov. 11. Strategy called the screening \"pretextual\" and aimed at Bitcoin treasury companies."
+"JPMorgan (NYSE:JPM) noted that Strategy's valuation relative to its Bitcoin holdings hit a record low, calling it a sign of \"capitulation.\" Standard Chartered (LSE:STAN)'s Geoff Kendrick suggested the stock could bottom if Bitcoin holds in the mid-to-high $50,000 range. He sees no forced selling and cites about $5 billion in reserves."
+"Bitcoin.com found that the company spent $855 million supporting STRC in November and only $216 million on Bitcoin"
+(Note: Roic AI dates the $85.39 close to Dec. 2; the committed price series shows $85.39 on 2026-12-01 and $83.97 on 2026-12-02.)
+
+[4] BitcoinTreasuries.net, "Strategy's Market Cap Sinks Below $30 Billion in Bitcoin Sell-Off", 2026-12-03
+https://bitcointreasuries.net/news/strategys-market-cap-sinks-below-dollar30-billion-in-bitcoin-sell-off
+"Strategy's dashboard shows $6.71 billion in debt, $12.25 billion in preferred stock at notional value and $4.53 billion in dollar assets. Add those dollar assets to the $44.37 billion bitcoin reserve and subtract debt and preferred stock, and the result is $29.93 billion. That is about $185 million above the estimated market cap. The calculation excludes the software business, taxes and other assets and liabilities."
+"Bitcoin Treasuries estimates that Strategy traded at 0.52x the value of its bitcoin on May 12, 2022, during the Terra and Luna collapse. ... The June 26, 2026, reading was about 0.60x, a 40% discount."
+"The senior claims also carry about $1.38 billion in annual interest and preferred dividends."
+
+[5] Bitcoin Magazine, "Strategy Stock (MSTR) Plunges 18% To Lowest Since Early 2024", 2026-12-03
+https://bitcoinmagazine.com/news/strategy-stock-plunges-18-bitcoin-crash
+"There was no company-specific news or SEC filing behind the move, which tracked bitcoin almost tick for tick."
+"MSCI deleted Strategy from the MSCI USA Index as of the Nov. 30 close under new rules that treat non-operating companies as ineligible, removing a source of passive demand for the shares. The company had warned that an exclusion could force about $2.8 billion of its stock to be sold, Reuters reported."
+"Strategy's stock is now down about 55% this year and roughly 87% below its November 2024 high of $543."
+"With its market value below the value of its bitcoin, selling new common stock to buy more coins dilutes existing shareholders instead of adding bitcoin per share, the engine that powered the company's rise. That leaves preferred stock and cash as its main funding levers."
+
+[6] crypto.news, "Bitcoin drops to $50,855 after record ETF outflows", 2026-12-03
+https://crypto.news/bitcoin-price-50000-selloff-december-3/
+"Daily figures from Farside Investors put November net withdrawals from U.S. spot Bitcoin ETFs at $6.20 billion. BlackRock's iShares Bitcoin Trust ETF accounted for $5.24 billion of that total."
+"In a Dec. 2 advisory, the National Security Agency urged owners, operators and vendors of U.S. national security systems to accelerate their move to post-quantum cryptography."
+"The agencies said the advances posed no immediate, widespread threat to the cryptography in question. Bitcoin uses digital signatures to authorize transactions, and the advisory identified no attack on Bitcoin."
+"The sell-off came less than a week before the Federal Reserve's Dec. 8–9 meeting"

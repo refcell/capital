@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "ticker": "MSTR",
+  "date": "2026-12-03",
+  "currency": "USD",
+  "origin": "run",
+  "values": {
+    "price": {
+      "value": 70.96,
+      "as_of": "2026-12-03",
+      "source": "Yahoo Finance chart close, sources/yahoo-chart-MSTR-2026-12-03.json (StockAnalysis also shows 70.96 at the Dec 3 close); data/prices/MSTR.csv ends 2026-12-02 at 83.97",
+      "note": "The Dec 3 close is used because bitcoin fell about 12% that day; the committed series will pick it up on the next capital.prices run."
+    },
+    "ttm_revenue_m": {
+      "value": 495.083,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax (ttm ytd), filed 2026-11-02",
+      "accession": "0001050446-26-000060",
+      "note": "TTM = FY2025 10-K (0001050446-26-000020) + 9M 2026 10-Q (0001050446-26-000060) - 9M 2025 10-Q (0001193125-25-262568); capital.new had recorded a component or unrelated accession"
+    },
+    "ttm_gross_profit_m": {
+      "value": 335.843,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:GrossProfit (ttm ytd), filed 2026-11-02",
+      "accession": "0001050446-26-000060",
+      "note": "TTM = FY2025 10-K (0001050446-26-000020) + 9M 2026 10-Q (0001050446-26-000060) - 9M 2025 10-Q (0001193125-25-262568); capital.new had recorded a component or unrelated accession"
+    },
+    "ttm_operating_income_m": {
+      "value": -19337.382,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:OperatingIncomeLoss (ttm ytd), filed 2026-11-02",
+      "accession": "0001050446-26-000060",
+      "note": "TTM = FY2025 10-K (0001050446-26-000020) + 9M 2026 10-Q (0001050446-26-000060) - 9M 2025 10-Q (0001193125-25-262568); capital.new had recorded a component or unrelated accession"
+    },
+    "ttm_net_income_m": {
+      "value": -13665.979,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:NetIncomeLoss (ttm ytd), filed 2026-11-02",
+      "accession": "0001050446-26-000060",
+      "note": "TTM = FY2025 10-K (0001050446-26-000020) + 9M 2026 10-Q (0001050446-26-000060) - 9M 2025 10-Q (0001193125-25-262568); capital.new had recorded a component or unrelated accession"
+    },
+    "ttm_eps": {
+      "value": -49.21,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:EarningsPerShareDiluted (ttm ytd), filed 2026-11-02",
+      "accession": "0001050446-26-000060",
+      "note": "TTM = FY2025 10-K (0001050446-26-000020) + 9M 2026 10-Q (0001050446-26-000060) - 9M 2025 10-Q (0001193125-25-262568); capital.new had recorded a component or unrelated accession"
+    },
+    "ttm_ocf_m": {
+      "value": -7.362,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:NetCashProvidedByUsedInOperatingActivities (ttm ytd), filed 2026-11-02",
+      "accession": "0001050446-26-000060",
+      "note": "TTM = FY2025 10-K (0001050446-26-000020) + 9M 2026 10-Q (0001050446-26-000060) - 9M 2025 10-Q (0001193125-25-262568); capital.new had recorded a component or unrelated accession"
+    },
+    "ttm_capex_m": {
+      "value": 3.765,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:PaymentsToAcquirePropertyPlantAndEquipment (ttm ytd), filed 2026-11-02",
+      "accession": "0001050446-26-000060",
+      "note": "TTM = FY2025 10-K (0001050446-26-000020) + 9M 2026 10-Q (0001050446-26-000060) - 9M 2025 10-Q (0001193125-25-262568); capital.new had recorded a component or unrelated accession"
+    },
+    "cash_m": {
+      "value": 4520.6,
+      "as_of": "2026-11-29",
+      "source": "8-K 2026-11-30: USD Reserve 3.71B plus USD Cash 810.6M (balance-sheet cash and short-term investments were 5,905.9M at 2026-09-30)",
+      "accession": "0001193125-26-480940"
+    },
+    "total_debt_m": {
+      "value": 6713.7,
+      "as_of": "2026-09-30",
+      "source": "10-Q note 6: convertible notes at face (2028 1,010.0; 2029 1,500.0; 2030A 800.0; 2030B 2,000.0; 2031 603.75; 2032 800.0), excluding 39.8M of other secured debt; carrying value 6,715.4M",
+      "accession": "0001050446-26-000060"
+    },
+    "diluted_shares_m": {
+      "value": 432.7,
+      "as_of": "2026-11-29",
+      "source": "Basic 429.85M plus about 2.9M for options (3.12M outstanding at a $43.90 average strike, 10-Q) and unvested units; the convertible notes (conversion prices $149.77-$672.40) and STRK ($1,000 per share) are out of the money and excluded",
+      "accession": "0001050446-26-000060"
+    },
+    "ttm_fcf_m": {
+      "value": -11.127,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL operating_cash_flow - capex (ttm ytd), filed 2026-11-02",
+      "accession": "0001050446-26-000060",
+      "note": "TTM = FY2025 10-K (0001050446-26-000020) + 9M 2026 10-Q (0001050446-26-000060) - 9M 2025 10-Q (0001193125-25-262568); capital.new had recorded a component or unrelated accession"
+    },
+    "market_cap_m": {
+      "value": 30704.6,
+      "as_of": "2026-12-03",
+      "source": "price x diluted_shares_m"
+    },
+    "shares_outstanding_m": {
+      "value": 429.85,
+      "as_of": "2026-11-29",
+      "source": "10-Q cover: 402,714,357 class A and 19,640,250 class B at 2026-10-25 (0001050446-26-000060), plus 7,496,760 class A sold under the ATM Oct 26 - Nov 29 (8-Ks of Nov 2, 9, 16, 23, 30)",
+      "accession": "0001050446-26-000060"
+    },
+    "net_debt_m": {
+      "value": 2193.1,
+      "as_of": "2026-11-29",
+      "source": "total_debt_m less cash_m (USD assets); excludes 12.30B of preferred stock"
+    },
+    "enterprise_value_m": {
+      "value": 45197.7,
+      "as_of": "2026-12-03",
+      "source": "market_cap_m + convertible notes 6,713.7 + preferred notional 12,300 - USD assets 4,520.6 (Strategy's own EV definition adds preferred at notional)"
+    },
+    "street_target_mean": {
+      "value": 222.38,
+      "as_of": "2026-11-30",
+      "source": "StockAnalysis (S&P Global), sources/stockanalysis-forecast-2026-12-03.md"
+    },
+    "street_target_low": {
+      "value": 59.0,
+      "as_of": "2026-11-30",
+      "source": "StockAnalysis (S&P Global), sources/stockanalysis-forecast-2026-12-03.md"
+    },
+    "street_target_high": {
+      "value": 435.0,
+      "as_of": "2026-11-30",
+      "source": "StockAnalysis (S&P Global), sources/stockanalysis-forecast-2026-12-03.md"
+    },
+    "street_analysts": {
+      "value": 16,
+      "as_of": "2026-11-30",
+      "source": "StockAnalysis (S&P Global), sources/stockanalysis-forecast-2026-12-03.md"
+    },
+    "fy1_revenue_m": {
+      "value": 500.17,
+      "as_of": "2026-11-30",
+      "source": "StockAnalysis (S&P Global) FY2026 revenue consensus, 9 analysts"
+    },
+    "fy2_revenue_m": {
+      "value": 515.48,
+      "as_of": "2026-11-30",
+      "source": "StockAnalysis (S&P Global) FY2027 revenue consensus"
+    },
+    "fy1_eps": {
+      "value": -17.35,
+      "as_of": "2026-11-30",
+      "source": "StockAnalysis (S&P Global) FY2026 EPS consensus (driven by the bitcoin mark; not a valuation input)"
+    }
+  },
+  "notes": [
+    "Bitcoin held: 852,500 at 2026-11-29, aggregate cost $64.30B, average $75,424 (8-K 0001193125-26-480940). Bitcoin price reference: about $52,100 at the Dec 3 U.S. close (CNBC/Coin Metrics $52,124.24; Yahoo $52,040.55 at 22:03 ET), $58,868 at the Dec 2 Yahoo close. Bitcoin value at $52,100: $44.42B.",
+    "Preferred stock at notional (10-Q note 10 and weekly 8-Ks): STRF 12.84M shares x $100 = $1,284M (liquidation preference $1,330M at 9/30); STRC 83.9M shares at Oct 25 less 10,761,999 repurchased Oct 26 - Nov 29 = about 73.1M x $100 = $7,314M; STRE EUR 775M (about $899M); STRK $1,402M (convertible at 0.1 share); STRD $1,402M. Total about $12.30B; Strategy's dashboard shows $12.25B (BitcoinTreasuries, sources/news-excerpts-2026-12-03.txt). Annual dividends about $1.35B (STRC 12%, STRF/STRE/STRD 10%, STRK 8%).",
+    "Convertible notes (10-Q note 6): first holder put dates Sep 15, 2027 (2028 notes, $1.01B), Mar 1, 2028 (2030B, $2.0B), Jun 1, 2028 (2029, $1.5B), Sep 15, 2028 (2030A $0.8B and 2031 $0.60B), Jun 15, 2029 (2032, $0.8B). Conversion prices $183.19, $672.40, $149.77, $433.43, $232.72, $204.33. Annual cash interest about $35M.",
+    "Q3 2026 (release 0001050446-26-000047): net income $19.53B on a $20.91B bitcoin gain; revenue $125.4M (-3%); gross margin 71%. 9M 2026: net loss $1.23B; preferred dividends $1.05B; BTC Yield YTD -3.7% at Oct 25; $431.8M of bitcoin sold YTD to fund dividends and STRC buybacks.",
+    "Capital actions since Oct 25: STRC repurchases of $204.9M (Oct 19-25), $208.2M, $188.3M, $228.1M, $211.8M and $227.1M in the five weeks to Nov 29; repurchase authorization raised from $3.0B to $4.0B on Nov 23 with $893.3M left at Nov 29; $1.0B moved from USD Reserve to USD Cash on Nov 23; MSTR ATM sales of $892.0M net Oct 26 - Nov 29, mostly used for STRC repurchases; MSTR repurchase program ($1.0B) unused.",
+    "Index and market events: MSCI removed MSTR from its USA, World and ACWI indexes effective at the Nov 30 close; bitcoin fell about 12% on Dec 3 after an NSA/CISA post-quantum cryptography advisory; U.S. spot bitcoin ETFs saw $6.20B of net outflows in November (sources/news-excerpts-2026-12-03.txt).",
+    "Deferred tax liability of $1.40B at 9/30 is ignored in NAV: at bitcoin below the $75,424 average cost it would largely reverse.",
+    "TTM accessions corrected by hand after review: capital.new recorded the 9M 2025 10-Q (and, for net income, a PRE 14A) instead of the Q3 2026 10-Q."
+  ]
+}

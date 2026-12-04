@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "prices",
+      "kind": "repo",
+      "path": "data/prices/MSTR.csv",
+      "commit": "17eaa5a5803b",
+      "sha256": "e03099a7dfff9ebef999ae6bf5b94324f6edc07050e45f943868a4ee89427d6c",
+      "description": "Daily closes captured by capital.prices"
+    },
+    {
+      "id": "sec-facts",
+      "kind": "repo",
+      "path": "data/sec/facts/MSTR.csv",
+      "commit": "17eaa5a5803b",
+      "sha256": "b243256e3bbf2ae77ff46b08e4b74c4eb9cc9c89a7430110a0247d2d5849a691",
+      "description": "Point-in-time SEC XBRL facts captured by capital.sec"
+    },
+    {
+      "id": "calendar",
+      "kind": "repo",
+      "path": "data/calendar/earnings.csv",
+      "commit": "17eaa5a5803b",
+      "sha256": "fce8e5bae1c53bb7050a53b21d9fea844e3fc68b0362fa5c672427ab78499c77",
+      "description": "SEC 8-K Item 2.02 releases and periodic filings"
+    },
+    {
+      "id": "10q-q3-2026-htm",
+      "kind": "file",
+      "path": "10q-q3-2026.htm.gz",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+      "fetched_at": "2026-12-04T03:05:45+00:00",
+      "sha256": "03ef6babaa70900faae3c9ca713e27c399bc79875f98a527c858067b94d0f957",
+      "description": "Form 10-Q for the quarter ended September 30, 2026 (filed 2026-11-02): balance sheet, convertible note and preferred terms, shares outstanding at Oct 25, STRC repurchases Oct 1-25"
+    },
+    {
+      "id": "8k-q3-2026-release-ex99-1-htm",
+      "kind": "file",
+      "path": "8k-q3-2026-release-ex99-1.htm.gz",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261029x8kxex9912.htm",
+      "fetched_at": "2026-12-04T03:05:45+00:00",
+      "sha256": "c7a1ca44758297c0a8c3caac10c74006bc58a6725b9ea6ac246d22514e041044",
+      "description": "Q3 2026 earnings release (8-K Ex. 99.1, 2026-10-29): bitcoin holdings, BTC Yield, USD Reserve, capital markets, CFO transition"
+    },
+    {
+      "id": "8k-2026-10-26-weekly-update",
+      "kind": "file",
+      "path": "8k-2026-10-26-weekly-update.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526431146/mstr-20261026.htm",
+      "fetched_at": "2026-12-04T03:05:45+00:00",
+      "sha256": "2361b4e4fbbaf3045205c18cfe25050e316c57597f5b626e2c7163e8827efca7",
+      "description": "8-K 2026-10-26: weekly ATM, bitcoin, STRC repurchase and USD Reserve update through Oct 25"
+    },
+    {
+      "id": "8k-2026-10-28-daily-dividend-vote",
+      "kind": "file",
+      "path": "8k-2026-10-28-daily-dividend-vote.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526437776/mstr-20261028.htm",
+      "fetched_at": "2026-12-04T03:05:45+00:00",
+      "sha256": "e0e10066ee8307258509719b7f454080140fe12d937b04c15e524d55148c3b17",
+      "description": "8-K 2026-10-28: special meeting approves daily dividends on STRF, STRC, STRK, STRD"
+    },
+    {
+      "id": "8k-2026-11-02-weekly-update",
+      "kind": "file",
+      "path": "8k-2026-11-02-weekly-update.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526442707/mstr-20261102.htm",
+      "fetched_at": "2026-12-04T03:05:45+00:00",
+      "sha256": "1d68936053d1fefe97df13b26aa6f16d222a36c8dfe4cd1e0fb3d4c8ce96bf3b",
+      "description": "8-K 2026-11-02: weekly ATM, bitcoin and STRC repurchase update through Nov 1"
+    },
+    {
+      "id": "8k-2026-11-09-weekly-update",
+      "kind": "file",
+      "path": "8k-2026-11-09-weekly-update.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526452693/mstr-20261109.htm",
+      "fetched_at": "2026-12-04T03:05:45+00:00",
+      "sha256": "eaafd496e9a80a22a86615c688b77f031ad572eb59d1126f940b82a43aa87cda",
+      "description": "8-K 2026-11-09: weekly ATM, bitcoin and STRC repurchase update through Nov 8"
+    },
+    {
+      "id": "8k-2026-11-16-weekly-update",
+      "kind": "file",
+      "path": "8k-2026-11-16-weekly-update.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+      "fetched_at": "2026-12-04T03:05:45+00:00",
+      "sha256": "0a58c100fc851da5c2d6e60212fc8a10d34f5674d6abf99d6152e84d2176f32e",
+      "description": "8-K 2026-11-16: weekly update through Nov 15; STRC December rate held at 12%"
+    },
+    {
+      "id": "8k-2026-11-23-weekly-update",
+      "kind": "file",
+      "path": "8k-2026-11-23-weekly-update.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/mstr-20261123.htm",
+      "fetched_at": "2026-12-04T03:05:45+00:00",
+      "sha256": "cebd554f3267431a9a98f799dee89ba468d886f2b73b9ab73c0174e8ed40ce98",
+      "description": "8-K 2026-11-23: weekly update through Nov 22; repurchase program raised to 4.0B; 1.0B moved from USD Reserve to USD Cash"
+    },
+    {
+      "id": "8k-2026-11-30-weekly-update",
+      "kind": "file",
+      "path": "8k-2026-11-30-weekly-update.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/mstr-20261130.htm",
+      "fetched_at": "2026-12-04T03:05:45+00:00",
+      "sha256": "92b795622e36492b8d41ea9a0412e1db1b608d102d9d16b7993c0400c178073b",
+      "description": "8-K 2026-11-30: weekly update through Nov 29; 852,500 BTC; USD Reserve 3.71B and USD Cash 810.6M"
+    },
+    {
+      "id": "yahoo-chart-mstr-2026-12-03",
+      "kind": "file",
+      "path": "yahoo-chart-MSTR-2026-12-03.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSTR",
+      "fetched_at": "2026-12-04T03:05:45+00:00",
+      "sha256": "f315a7c2e096c8f55c9fbe2e775189913dd5245e574b9d94365dc5386d8530ee",
+      "description": "Yahoo Finance daily chart for MSTR, Nov 24 - Dec 3, 2026 (Dec 3 close 70.96, not yet in data/prices)"
+    },
+    {
+      "id": "yahoo-chart-btc-usd-2026-12-03",
+      "kind": "file",
+      "path": "yahoo-chart-BTC-USD-2026-12-03.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD",
+      "fetched_at": "2026-12-04T03:05:45+00:00",
+      "sha256": "8ec8efd7f5cf12f97645607f674fbce1919a52d3f2cbd4783e75018c37500a89",
+      "description": "Yahoo Finance daily chart for BTC-USD, Nov 24 - Dec 4 03:03 UTC (regular market price 52,040.55)"
+    },
+    {
+      "id": "yahoo-chart-btc-usd-400d-2026-12-03-json",
+      "kind": "file",
+      "path": "yahoo-chart-BTC-USD-400d-2026-12-03.json.gz",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD",
+      "fetched_at": "2026-12-04T03:05:45+00:00",
+      "sha256": "924f8ecd6ab51e481da9760be779baba263a47dd11e1e7d288b10f1f7fc8b67a",
+      "description": "Yahoo Finance daily BTC-USD closes, about 400 days to Dec 4, 2026"
+    },
+    {
+      "id": "stockanalysis-forecast-2026-12-03",
+      "kind": "file",
+      "path": "stockanalysis-forecast-2026-12-03.md",
+      "url": "https://stockanalysis.com/stocks/mstr/forecast/",
+      "fetched_at": "2026-12-04T03:06:03+00:00",
+      "sha256": "24cb5207a5f2efd4df5f9cf397a73d72e20d2ee7a5f8a523f614414898b69380",
+      "description": "StockAnalysis forecast page (S&P Global, TipRanks): 16 analysts, mean target 222.38, low 59, high 435; FY2026 estimates"
+    },
+    {
+      "id": "news-excerpts-2026-12-03",
+      "kind": "file",
+      "path": "news-excerpts-2026-12-03.txt",
+      "url": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html",
+      "fetched_at": "2026-12-04T03:06:21+00:00",
+      "sha256": "86a3dfb15029a0ff503bb1b3b30eb52cd12fef924dbfbc7a7cc653a0a5baa5df",
+      "description": "News excerpts on the Dec 3 bitcoin selloff, MSCI removal, quantum advisory and Strategy's NAV (CNBC, Roic AI, BitcoinTreasuries, Bitcoin Magazine, crypto.news)"
+    }
+  ]
+}
