@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "ticker": "MSTR",
+  "exchange": "Nasdaq",
+  "company": "Strategy Inc",
+  "sector": "Financials — bitcoin treasury company (852,500 BTC funded with common stock, convertible notes and perpetual preferred stock), plus an enterprise analytics software business (formerly MicroStrategy)",
+  "date": "2026-12-03",
+  "origin": "run",
+  "prior_call": null,
+  "research_status": "initial",
+  "research_status_text": "Initial, the day bitcoin fell about 12% to near $52,000 on a post-quantum cryptography advisory, three days after MSCI removed MSTR from its indexes",
+  "stance": "watch",
+  "bias": "positive",
+  "stance_text": "Watch, positive bias. At $70.96 the stock trades at about 1.0x its net asset value (852,500 bitcoin at about $52,100 plus $4.52B of USD assets and the software business, less $6.71B of convertible notes and $12.30B of preferred stock), so it is bitcoin with about 1.4x leverage and a $1.35B-a-year dividend bill. If bitcoin recovers to about $70,000 by end-2029 the stock is worth about $94; the probability-weighted $107.30 implies 14.8% a year, just under the 15% Own line. The return is a bitcoin forecast, not a mispricing of the company: at 1.0x NAV there is no discount to collect. It becomes an Own below about $70.55 or at a price/NAV below 0.85x with the USD Reserve intact.",
+  "rating_override_reason": null,
+  "primary_lens": "nav",
+  "lens_text": "Value at December 31, 2029: net asset value per diluted share (bitcoin held x the case's end-2029 bitcoin price, plus USD Reserve and USD Cash, plus the software business at 1.0-2.0x revenue, less convertible notes at face and preferred stock at notional) times a price/NAV multiple (bear 0.75x, base 1.0x, bull 1.3x). The NAV path pays $1.35B a year of preferred dividends from USD assets, then from bitcoin sales (bear) or share sales at the case's multiple (base, bull), and handles $6.71B of convertible-note puts in 2027-2029 by case; undiscounted",
+  "price": {
+    "value": 70.96,
+    "currency": "USD",
+    "date": "2026-12-03"
+  },
+  "scenarios": {
+    "bear": {
+      "value": 21.73,
+      "weight": 0.35,
+      "basis": "Bitcoin keeps falling to $45,000 / $40,000 / $35,000 at end-2027/2028/2029, a classic 70%+ drawdown from the October 2025 high, prolonged by the quantum-signature debate; the USD Reserve funds dividends until early 2028, all $6.71B of convertible notes are put and repaid in cash, and about 152,000 bitcoin are sold near the lows; 700,786 bitcoin left at end-2029, no USD assets, $12.30B of preferred still outstanding; NAV $28.98 a share at 0.75x, the discount a perpetual 11% dividend on a non-yielding asset deserves"
+    },
+    "base": {
+      "value": 94.38,
+      "weight": 0.45,
+      "basis": "Bitcoin recovers to $60,000 / $65,000 / $70,000, back near its 200-week moving average (about $67,000 in late October per the Q3 release) and below its 2026 average of about $73,000, with no new high; the USD Reserve and USD Cash pay dividends through 2028, the convertible notes are refinanced into preferred at 11%, raising the dividend bill to about $2.1B a year, and the 2029 shortfall is funded by selling shares at 1.0x NAV; holdings stay at 852,500 bitcoin; NAV $94.38 a share at 1.0x, the multiple the stock trades at today"
+    },
+    "bull": {
+      "value": 286.1,
+      "weight": 0.2,
+      "basis": "The post-2028-halving cycle takes bitcoin to $80,000 / $110,000 / $130,000, just above the 2025 high; the premium to NAV returns (1.4x in 2028, 1.3x at end-2029), Strategy sells $8B of common and $3B of preferred at a premium and buys about 107,000 bitcoin, and the convertible notes are refinanced on similar terms; 959,518 bitcoin, 474M shares, NAV $220.07 a share at 1.3x"
+    }
+  },
+  "fair_value": {
+    "value": 107.3,
+    "method": "weighted"
+  },
+  "horizon_years": 3,
+  "horizon_text": "Value at December 31, 2029, undiscounted; 3.08 years after the 2026-12-03 price, annualized over the rule's 3 years (14.8% a year; 14.4% over the actual 3.08 years)",
+  "street": {
+    "target_mean": 222.38,
+    "target_median": 211.5,
+    "target_low": 59.0,
+    "target_high": 435.0,
+    "analysts": 16,
+    "rating_text": "Strong Buy (S&P Global consensus: 13 Strong Buy, 2 Buy, 1 Strong Sell in December 2026). Latest: Monness Sell $59 (Nov 30), Cantor Buy $208 (Nov 12), Maxim Buy $215 (Nov 3), B. Riley Buy $195 to $180 (Nov 3), Barclays Buy $175 (Nov 2)",
+    "as_of": "2026-11-30",
+    "source": "StockAnalysis (S&P Global, TipRanks), sources/stockanalysis-forecast-2026-12-03.md"
+  },
+  "deviation_from_street": {
+    "pct": -51.7,
+    "reason": "Street targets are 12-month prices set when bitcoin was $65,000-$80,000 and most assume a premium to NAV returns; the mean ($222) is about 3.1x today's NAV per share. This value is an end-2029 NAV with the premium restored only in the bull case, after paying three years of preferred dividends; at a 1.0x multiple the Street mean needs bitcoin near $130,000."
+  },
+  "thesis": "Strategy now trades at about 1.0x its net asset value: 852,500 bitcoin worth about $44.4B at $52,100 plus $4.5B of USD assets, less $19.0B of convertible notes and preferred stock, is about $70.88 a share against a $70.96 price. The stock is therefore leveraged bitcoin with a $1.35B-a-year dividend bill and $6.71B of note puts in 2027-2029, not a premium-capture machine; a recovery to about $70,000 bitcoin by 2029 is worth about $94, and weighting a 35% chance of a deeper bear gives $107.30, 14.8% a year, a Watch.",
+  "consensus_view": "Sell-side consensus is still Strong Buy with a $222 mean target, built on bitcoin recovering and the premium to NAV returning so that Strategy can keep issuing stock and preferred accretively. The tape says the opposite: MSTR fell 39% in November into MSCI's index removal and another 15.5% on Dec 3 with bitcoin, to about 1.0x NAV, while JPMorgan called Strategy's record-low valuation relative to its bitcoin holdings a sign of capitulation; bears (Monness, $59) argue the preferred dividends and STRC buybacks are now funded by selling common below its bitcoin value.",
+  "variant_view": "Both camps misread the same number. At 1.0x net NAV the market is not pricing a collapse of the model or a premium recovery; it is pricing Strategy as a closed-end bitcoin fund with 1.4x leverage, which is roughly fair. The real swing factors are bitcoin's price and the cost of carrying $12.3B of 8-12% perpetual preferred on a non-yielding asset: at a flat $52,100 bitcoin, three years of dividends cut NAV to about $60 a share by 2029 even without any forced selling, while at $70,000 the same mechanics give about $94. The USD Reserve and USD Cash ($4.52B) cover about 3.3 years of dividends and note interest at today's rates, so forced bitcoin sales before 2028 need both a deeper bitcoin bear and the 2028 note puts to land together; that is the bear case, not the base.",
+  "why_opportunity": [
+    "technical",
+    "behavioral"
+  ],
+  "edge": null,
+  "catalysts": [
+    {
+      "event": "Q4 2026 results and 10-K",
+      "timing": "Around February 4, 2027 (estimated from the 2026-02-05 release)",
+      "date": "2027-02-04",
+      "kind": "hard",
+      "what_it_proves": "The size of the Q4 mark-to-market loss (bitcoin was $83,553 at September 30), the 2027 capital plan (refinancing of the 2028 notes put on September 15, 2027, STRC rate, MSTR buybacks), and whether management will sell bitcoin or issue common below NAV to fund dividends",
+      "value_impact": "A funded refinancing plan for the 2027-2028 puts without new common below NAV supports the base; a plan that relies on bitcoin sales moves 10 points from base to bear (about -$7)"
+    },
+    {
+      "event": "STRF, STRK and STRD switch to daily dividends",
+      "timing": "January 1, 2027",
+      "date": "2027-01-01",
+      "kind": "hard",
+      "what_it_proves": "Whether the daily-dividend product supports preferred prices near $100 so the preferred ATM reopens",
+      "value_impact": "Small; reopening the preferred ATM at par lets Strategy fund dividends without selling common"
+    },
+    {
+      "event": "First put date on the 2028 convertible notes ($1.01B)",
+      "timing": "September 15, 2027",
+      "date": "2027-09-15",
+      "kind": "hard",
+      "what_it_proves": "How Strategy meets its first large cash maturity: USD assets, a new note, preferred, common or bitcoin",
+      "value_impact": "Paying from new financing keeps the base; paying from bitcoin sales is a bear signal"
+    },
+    {
+      "event": "Weekly 8-K updates on bitcoin, ATM sales, STRC repurchases and the USD Reserve",
+      "timing": "Every Monday",
+      "date": null,
+      "kind": "soft",
+      "what_it_proves": "Whether common is sold below NAV, whether bitcoin is sold, and how fast the USD Reserve is used",
+      "value_impact": "Cumulative; the kill criteria below are measured from these"
+    },
+    {
+      "event": "Federal Reserve meeting",
+      "timing": "December 8-9, 2026",
+      "date": "2026-12-09",
+      "kind": "soft",
+      "what_it_proves": "Rate path for a non-yielding asset and for STRC's 12% rate",
+      "value_impact": "Indirect, through bitcoin"
+    },
+    {
+      "event": "Bitcoin halving and post-quantum signature work (BIP-360 style proposals)",
+      "timing": "Halving around April 2028; quantum work ongoing",
+      "date": null,
+      "kind": "soft",
+      "what_it_proves": "Whether the four-year cycle and a credible quantum migration path support the base and bull bitcoin paths",
+      "value_impact": "Through bitcoin; a contentious or stalled migration supports the bear"
+    }
+  ],
+  "premortem": [
+    {
+      "reason": "The quantum overhang turned into a multi-year fork debate; bitcoin ground down to $35,000-40,000, the USD Reserve ran out in 2028 as the convertible notes were put, and Strategy sold about 150,000 bitcoin near the lows to pay $1.35B a year of preferred dividends.",
+      "signal": "A weekly 8-K showing bitcoin sold for dividends or note repayment; bitcoin below $45,000 at a quarter end; USD Reserve plus USD Cash below $2.5B by end-2027"
+    },
+    {
+      "reason": "Defending STRC near $100 meant selling common below NAV every week to buy back preferred and pay dividends, so NAV per share fell faster than bitcoin even in a flat market.",
+      "signal": "MSTR ATM sales in weeks when price/NAV is below 1.0x; Strategy's BTC Yield negative for 2026 and again in H1 2027"
+    },
+    {
+      "reason": "The stock de-rated permanently like a closed-end fund after index exclusions and spot-ETF competition: bitcoin recovered to $70,000 but MSTR traded at 0.7x NAV.",
+      "signal": "Price/NAV below 0.85x for two consecutive quarter ends; further index removals (FTSE Russell, S&P) or loss of options and margin eligibility"
+    },
+    {
+      "reason": "Refinancing the 2027-2028 note puts cost 11-13% in preferred dividends, lifting the annual dividend bill above $2B and turning a NAV-neutral refinancing into a large drag.",
+      "signal": "New preferred or notes issued at a coupon above 11% to refinance the puts; STRC rate raised above 12%"
+    }
+  ],
+  "kill_criteria": [
+    {
+      "condition": "Strategy sells more than 25,000 bitcoin in any calendar quarter to fund dividends, interest, note repayments or buybacks (faster than the bear case, which sells none before 2028)",
+      "check_by": "2027-12-31",
+      "status": "open",
+      "note": null
+    },
+    {
+      "condition": "USD Reserve plus USD Cash below $3.0B (both bear and base hold about $3.9B at mid-2027; only continued STRC buybacks from USD Cash get there)",
+      "check_by": "2027-06-30",
+      "status": "open",
+      "note": null
+    },
+    {
+      "condition": "Price/NAV below 0.85x at two consecutive quarter ends while Strategy sells common under the ATM",
+      "check_by": "2027-06-30",
+      "status": "open",
+      "note": null
+    },
+    {
+      "condition": "Bitcoin below $45,000 at two consecutive quarter ends (the bear path)",
+      "check_by": "2027-12-31",
+      "status": "open",
+      "note": null
+    }
+  ],
+  "claims": [
+    {
+      "id": "btc-held-mid27",
+      "claim": "Strategy's bitcoin holdings in its first Form 8-K or periodic report dated on or after 2027-07-01 are at least 852,500 bitcoin.",
+      "probability": 0.8,
+      "resolve_by": "2027-07-31"
+    },
+    {
+      "id": "btc-sale-2027",
+      "claim": "Strategy discloses selling bitcoin (any amount) in a Form 8-K or periodic report covering any period between 2026-12-04 and 2027-12-31.",
+      "probability": 0.5,
+      "resolve_by": "2028-02-28"
+    },
+    {
+      "id": "strc-rate-jun27",
+      "claim": "The STRC regular dividend rate for record dates in June 2027, as announced by Strategy, is above 12.00%.",
+      "probability": 0.3,
+      "resolve_by": "2027-06-30"
+    },
+    {
+      "id": "new-financing-2027",
+      "claim": "Strategy prices a new series of convertible notes or a new series of preferred stock (not an ATM sale of an existing series) between 2026-12-04 and 2027-12-31.",
+      "probability": 0.6,
+      "resolve_by": "2028-01-31"
+    },
+    {
+      "id": "mstr-above-price-2027",
+      "claim": "MSTR's closing price on the last trading day of 2027 is above $70.96.",
+      "probability": 0.6,
+      "resolve_by": "2028-01-15"
+    }
+  ],
+  "resolutions": [],
+  "change_my_mind": [
+    "More bullish: MSTR below about $70 with bitcoin above $52,000, or price/NAV below 0.85x with the USD Reserve above $3B (Own on the rule)",
+    "More bullish: the 2027-2028 note puts refinanced without new common below NAV and at a coupon below 10%, or the preferred ATM reopening at par",
+    "More bearish: any quarter with more than 25,000 bitcoin sold, or common sold below NAV to pay dividends",
+    "More bearish: a stalled or contentious bitcoin post-quantum migration, bitcoin below $45,000 at two consecutive quarter ends, or USD assets below $3.0B by mid-2027"
+  ],
+  "base_rate": null,
+  "update": null,
+  "next_review": "2027-02-05",
+  "next_review_trigger": "Q4 2026 results and 10-K, expected around February 4, 2027",
+  "artifacts": {
+    "report": {
+      "path": "research/MSTR.md",
+      "commit": null
+    },
+    "model": {
+      "path": "models/MSTR/2026-12-03.xlsx",
+      "commit": null
+    },
+    "build_script": {
+      "path": "models/_build_MSTR.py",
+      "commit": null
+    },
+    "projection": {
+      "path": "projections/MSTR.md",
+      "commit": null
+    }
+  },
+  "evidence": {
+    "price.value": "Strategy closed at $70.96 on 2026-12-03",
+    "scenarios.bear.value": "| Bear | $21.73 | 35% |",
+    "scenarios.base.value": "| Base | $94.38 | 45% |",
+    "scenarios.bull.value": "| Bull | $286.10 | 20% |",
+    "fair_value.value": "| Probability-weighted | $107.30 | 100% |",
+    "street.target_mean": "$222.38 mean target"
+  },
+  "notes": [
+    "Price is the 2026-12-03 close ($70.96) from the saved Yahoo chart; data/prices/MSTR.csv ends at the 2026-12-02 close of $83.97. Bitcoin fell about 12% on Dec 3; at the Dec 2 prices ($83.97, bitcoin $58,868) price/NAV was also about 1.0x.",
+    "NAV per share today: ($44.42B bitcoin + $4.52B USD assets + $0.75B software - $6.71B notes - $12.30B preferred) / 432.7M = $70.88. The common's NAV is zero at about $16,100 bitcoin.",
+    "Sensitivity (base mechanics, build script): bitcoin flat at $40,000 gives $36.15 in 2029; flat at $52,100 gives $59.64; $70,000 gives $94.38; $100,000 gives $152.61. Each 0.1x of end-2029 price/NAV in the base is about $9.4.",
+    "Preferred at notional: the liquidation preference of STRF (and of the others when they trade above $100) is the greater of $100 and the trading price; STRF's was $103.57 at September 30. Using notional understates the claim by about $46M today.",
+    "The software business (2026 revenue about $500M, roughly breakeven) is valued at 1.0x / 1.5x / 2.0x revenue; it is under 3% of gross assets.",
+    "Deferred tax liability ($1.40B at September 30) and the corporate alternative minimum tax on unrealized gains are ignored; at bitcoin below the $75,424 average cost there is no unrealized gain.",
+    "Bull case and taxes: at $130,000 the bull's 959,518 bitcoin carry about $49B of unrealized gain on about $75B of cost; a 21% deferred tax liability (about $10B, $22 a share of NAV) is left out because the company does not intend to sell; deducting it gives a bull of about $258 and a weighted value of about $101.60 (12.7% a year).",
+    "Bull case and conversion: at $255-$286 the 2028, 2030A, 2031 and 2032 notes (conversion prices $149.77-$232.72) are in the money and would convert into about 17.4M shares rather than be refinanced; treating them that way lowers the bull by about $1.6.",
+    "Robustness: meeting the note puts by selling common at 1.0x NAV instead of new 11% preferred gives a base of $95.66; at a 0.85x end-2029 multiple the base is $80.21. Bitcoin flat at $52,100 gives $59.64 (-5.6% a year).",
+    "USD runway: USD assets fell from $5.07B (Oct 25) to $4.52B (Nov 29), mainly from STRC buybacks paid with USD Cash; $893.3M of buyback authorization remains. The build script does not model further buybacks."
+  ],
+  "review": {
+    "reviewer": "agent:reviewing-research",
+    "date": "2026-12-04",
+    "scores": {
+      "evidence": 4,
+      "valuation": 3,
+      "variant_view": 3,
+      "risk": 3,
+      "calibration": 3
+    },
+    "low_score_reasons": [
+      "valuation: The 0.75x/1.0x/1.3x price/NAV multiples are stated but never checked against any history of net price/NAV; the base assumes $6.7B of new 11% preferred can be sold at par in 2027-2029, although the preferred ATM sold nothing in the five weeks to Nov 29 and STRC is being bought back below par; and the 3.3-year USD runway ignores the $893.3M of STRC buyback authorization left and the recent pace of buybacks paid from USD Cash.",
+      "variant_view: The disagreement is that the market is roughly right, a leveraged bitcoin fund at 1.0x NAV, so the 14.8% comes from an assumed bitcoin return rather than from a checkable mispricing of the company; the one specific, checkable point (no forced bitcoin sales before 2028) is undercut by the call's own 60% claim that bitcoin is sold in 2027.",
+      "risk: The pre-mortem stories are distinct and each has a signal, but two of four kill criteria sit beyond the call's own bear path inside their windows: the bear sells no bitcoin until 2028, so 'more than 25,000 bitcoin in a quarter by 2027-12-31' cannot fire in it, and the bear's bitcoin is $45,000 at end-2027, well above the $35,000 trigger; the actual fall in USD assets from $5.07B to $4.52B in five weeks is not modeled.",
+      "calibration: The report says it has no edge on bitcoin, yet the weights imply an end-2029 bitcoin price of $69,750 (about 10% a year), and that drift is the whole margin between Watch-positive and roughly -5.6% a year at a flat $52,100; the claims also disagree with the scenarios (btc-sale-2027 at 0.60 when no case sells bitcoin in 2027; mstr-above-price-2027 at 0.55 when the weights imply 0.65)."
+    ],
+    "grade": "B",
+    "counter_case": "The call says it has no edge on bitcoin, yet its 14.8% rests on a weighted end-2029 bitcoin price of $69,750, about 10% a year; at a no-edge flat $52,100 its own base mechanics give $59.64, about -5.6% a year, and the bear alone loses 69%. The liquidity runway behind 'no forced selling before 2028' is already shrinking: USD Reserve plus USD Cash fell from $5.07B to $4.52B in the five weeks to November 29, as Strategy spent about $1.06B buying back STRC and still has $893M of buyback authorization left. The base also assumes $6.7B of new 11% preferred sold at par, when the preferred ATM sold nothing for five weeks; without it the puts are met with common sold at or below NAV, or with bitcoin. A vehicle with a perpetual 11% dividend bill that has just lost index demand deserves a closed-end discount, which makes 1.0x the optimistic anchor rather than the neutral one, and the stock an Avoid-leaning Watch.",
+    "response": "Fixed: the end-October price ($131, not $160), the class B voting power (32.8% per the 10-Q, not a majority), the note-funding description ($5.31B at 0-0.625%, $3.50B zero-coupon), the JPMorgan wording (record low relative to bitcoin, a gross measure), the Own threshold ($70.55 in both places), and the TTM accessions in inputs.json. Kill criteria now fire on the bear path or a faster runway drain: bitcoin below $45,000 at two quarter ends, and USD assets below $3.0B by mid-2027 (bear and base both hold about $3.9B then; only continued buybacks get there). Claims recalibrated: a 2027 bitcoin sale cut to 0.50 (small sales funded dividends in 2026 even with a full reserve, which the annual model does not capture) and MSTR above $70.96 at end-2027 raised to 0.60. Added robustness checks to the report and call notes: puts met with common at 1.0x NAV give a base of $95.66, so the base does not depend on the preferred market reopening; 0.85x gives $80.21; flat bitcoin gives $59.64; the bull's deferred tax and note conversion are quantified (weighted value about $101.60 with tax, still Watch). Not accepted: an Avoid lean. Flat bitcoin is not the neutral assumption for a risky asset after a 40%+ drawdown, the stance is already Watch rather than Own because the return is a bitcoin view, and 1.0x is where the stock trades today after the MSCI exit, not a restored premium. Net price/NAV history is not in the saved sources; the gross measures (0.52x in May 2022, about 0.60x in June 2026) are cited and the bear's 0.75x net multiple is a judgment, stated as such."
+  }
+}
