@@ -67,6 +67,7 @@ Point in time: each month uses the as-traded close and SEC facts filed by the mo
 | [MELI](MELI.md) | Services-Business Services, NEC | 40.0x | 60.8–189.3x | 2.1x | 5.0–15.3x | 28.5x | 39.6–81.7x | SIC 7389, 6 names: 2.2x, 16.5x |
 | [MFG](MFG.md) | National Commercial Banks | — | — | — | — | — | — | SIC 6021, 3 names: 3.6x, 18.3x |
 | [MIDD](MIDD.md) | Refrigeration & Service Industry Machinery | 36.1x | 18.0–24.1x | 2.4x | 2.4–3.4x | 13.9x | 14.8–19.4x | SIC 35xx, 2 names: 4.7x, 29.2x |
+| [MSTR](MSTR.md) | Finance Services | no monthly prices captured | | | | | | |
 | [NBIS](NBIS.md) | Services-Computer Programming, Data Processing, Etc. | — | — | — | — | — | — | SIC 737x, 15 names: 5.1x, 42.5x |
 | [NDSN](NDSN.md) | General Industrial Machinery & Equipment, NEC | 32.8x | 25.4–31.4x | 6.6x | 4.5–5.9x | 24.6x | 19.6–24.1x | SIC 35xx, 2 names: 2.6x, 30.8x |
 | [NKE](NKE.md) | Rubber & Plastics Footwear | 18.6x | 25.9–39.8x | 1.2x | 2.6–3.9x | — | — | — |
