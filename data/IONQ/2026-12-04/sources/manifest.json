@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "prices",
+      "kind": "repo",
+      "path": "data/prices/IONQ.csv",
+      "commit": "96b49144319a",
+      "sha256": "b60442f23fd2c41313abc946019ab6d39ecdbea697c935a30613e1c339b1bd0c",
+      "description": "Daily closes captured by capital.prices"
+    },
+    {
+      "id": "sec-facts",
+      "kind": "repo",
+      "path": "data/sec/facts/IONQ.csv",
+      "commit": "96b49144319a",
+      "sha256": "688a3f701b899f86eb643b006e7c8cfbcca96fea923710079eb8b11c0c81271b",
+      "description": "Point-in-time SEC XBRL facts captured by capital.sec"
+    },
+    {
+      "id": "calendar",
+      "kind": "repo",
+      "path": "data/calendar/earnings.csv",
+      "commit": "96b49144319a",
+      "sha256": "e904098b390e30205610be603347b77c246dbe970dd6a74188ba70dce0884f83",
+      "description": "SEC 8-K Item 2.02 releases and periodic filings"
+    },
+    {
+      "id": "10q-q3-2026-htm",
+      "kind": "file",
+      "path": "10q-q3-2026.htm.gz",
+      "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526449829/ionq-20260930.htm",
+      "fetched_at": "2026-12-05T03:08:31+00:00",
+      "sha256": "e6f04e84ff94167e2f4a88fe77a65805a979dcd1218a6874c7dffab052373442",
+      "description": "Form 10-Q for the quarter ended September 30, 2026 (gzip)"
+    },
+    {
+      "id": "8k-q3-2026-release-ex99-1",
+      "kind": "file",
+      "path": "8k-q3-2026-release-ex99-1.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526449779/ionq-ex99_1.htm",
+      "fetched_at": "2026-12-05T03:08:31+00:00",
+      "sha256": "0f770d8bd5b9257f58b5cedf56a16ec967d0752a67765cbe564a6900657d2a60",
+      "description": "Q3 2026 results press release, 8-K exhibit 99.1, November 5, 2026"
+    },
+    {
+      "id": "8k-2026-11-05-elisity-close-q3",
+      "kind": "file",
+      "path": "8k-2026-11-05-elisity-close-q3.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526449779/ionq-20261103.htm",
+      "fetched_at": "2026-12-05T03:08:31+00:00",
+      "sha256": "d1d13bed6255c0c18e3fa963c708202d6f01177d25e35e6950a2a97d3b621073",
+      "description": "8-K filed November 5, 2026: Elisity closing (Items 2.01, 3.02), Q3 results (2.02)"
+    },
+    {
+      "id": "8k-2026-11-05-elisity-release-ex99-2",
+      "kind": "file",
+      "path": "8k-2026-11-05-elisity-release-ex99-2.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526449779/ionq-ex99_2.htm",
+      "fetched_at": "2026-12-05T03:08:31+00:00",
+      "sha256": "6ee6c25ccefebaa4841c11875d7756cc1239819fbcae583eba711192647d15b6",
+      "description": "Elisity closing press release, 8-K exhibit 99.2"
+    },
+    {
+      "id": "8k-2026-11-13-cfo-resale",
+      "kind": "file",
+      "path": "8k-2026-11-13-cfo-resale.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526461016/ionq-20261110.htm",
+      "fetched_at": "2026-12-05T03:08:31+00:00",
+      "sha256": "c571f16de690fd49204f68f05ec3796bebdd1f542998060e4a37f93cd956278c",
+      "description": "8-K filed November 13, 2026: CFO appointment (Gary Merrill succeeds Inder Singh) and resale prospectus for 34.58M shares"
+    },
+    {
+      "id": "8k-2026-10-16-offering-close",
+      "kind": "file",
+      "path": "8k-2026-10-16-offering-close.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526424230/ionq-20261014.htm",
+      "fetched_at": "2026-12-05T03:08:31+00:00",
+      "sha256": "34859e8bb293f5094cc8a2fb411d256665077ad4402180ded1c262a4a779940b",
+      "description": "8-K filed October 16, 2026: underwritten offering of 20.5M shares, 29.5M prefunded warrants and 100M Series C warrants"
+    },
+    {
+      "id": "424b5-2026-10-14-offering-htm",
+      "kind": "file",
+      "path": "424b5-2026-10-14-offering.htm.gz",
+      "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526421074/d165327d424b5.htm",
+      "fetched_at": "2026-12-05T03:08:31+00:00",
+      "sha256": "e8524785154940f8dece2146e41622475e85faa7b4a805fe11058474a6984bae",
+      "description": "424B5 prospectus supplement for the October 2026 offering, Series C warrant terms (gzip)"
+    },
+    {
+      "id": "yahoo-chart-ionq-2026-12-04",
+      "kind": "file",
+      "path": "yahoo-chart-IONQ-2026-12-04.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/IONQ?range=10d&interval=1d",
+      "fetched_at": "2026-12-05T03:08:31+00:00",
+      "sha256": "ae7dab35ed12ec88cc600d06b25bb74556175850ed02e269014b57d46f03a45a",
+      "description": "Yahoo Finance daily closes for IONQ through December 4, 2026"
+    },
+    {
+      "id": "stockanalysis-forecast-2026-12-05",
+      "kind": "file",
+      "path": "stockanalysis-forecast-2026-12-05.md",
+      "url": "https://stockanalysis.com/stocks/ionq/forecast/",
+      "fetched_at": "2026-12-05T03:08:55+00:00",
+      "sha256": "3dba6a2f5c15c11b7ad2ebdf160eea2d1e81b23ef19b54980a5573cd4e292959",
+      "description": "StockAnalysis consensus targets, ratings and estimates (S&P Global, TipRanks), captured 2026-12-05"
+    },
+    {
+      "id": "news-excerpts-2026-12-05",
+      "kind": "file",
+      "path": "news-excerpts-2026-12-05.txt",
+      "url": "https://www.marketbeat.com/instant-alerts/price-ionq-nyse-ionq-stock-price-down-105-heres-why-2026-12-04/",
+      "fetched_at": "2026-12-05T03:08:55+00:00",
+      "sha256": "061bfb5c757f524576802cbec220132902aa8f77b108a56ee7ee6d999009d3f3",
+      "description": "News excerpts on the December 2-4, 2026 post-quantum advisory rally and selloff"
+    }
+  ]
+}

@@ -499,6 +499,11 @@
     "fetched_at": "2026-11-11T03:40:24+00:00",
     "sha256": "629b6b2b1214630c1da3bff44fb1edf7187d3f61c97ece88d10982fecf3843e1"
   },
+  "facts/QBTS": {
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001907982.json",
+    "fetched_at": "2026-12-05T03:04:13+00:00",
+    "sha256": "0765e414db801d9961e9bf3ec5db314cb3001fb188230596d4dcc633caf07c23"
+  },
   "facts/QS": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001811414.json",
     "fetched_at": "2026-11-11T03:40:25+00:00",
@@ -518,6 +523,11 @@
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000730272.json",
     "fetched_at": "2026-11-11T03:40:26+00:00",
     "sha256": "f9fc2143ef55b87974d72c80406a231eafae16804928bf38d05a826fec63eb2a"
+  },
+  "facts/RGTI": {
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001838359.json",
+    "fetched_at": "2026-12-05T03:04:13+00:00",
+    "sha256": "1bd924f9f5014c7d265fe0a0da60f375728e0c6180fca277a26a3d02a3dad430"
   },
   "facts/RHP": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001040829.json",
@@ -1184,6 +1194,11 @@
     "fetched_at": "2026-11-11T03:40:24+00:00",
     "sha256": "4915b8e0d36ffea76adc48a79e312b2a07dd9fbd465e0a02978073dbec1d235e"
   },
+  "submissions/QBTS": {
+    "url": "https://data.sec.gov/submissions/CIK0001907982.json",
+    "fetched_at": "2026-12-05T03:04:13+00:00",
+    "sha256": "5af8d033e8056ae3e6ffda32066484cfef1bb04bbed8c3a6983400497a341bc6"
+  },
   "submissions/QS": {
     "url": "https://data.sec.gov/submissions/CIK0001811414.json",
     "fetched_at": "2026-11-11T03:40:24+00:00",
@@ -1203,6 +1218,11 @@
     "url": "https://data.sec.gov/submissions/CIK0000730272.json",
     "fetched_at": "2026-11-11T03:40:25+00:00",
     "sha256": "caf08fd8943705e45b221c6e8212b527e8d4284e82300cfeee41a7a5511cb8a1"
+  },
+  "submissions/RGTI": {
+    "url": "https://data.sec.gov/submissions/CIK0001838359.json",
+    "fetched_at": "2026-12-05T03:04:13+00:00",
+    "sha256": "69e564b87fd47044d2d1e2de334c2af4b4013f9cf9ac3e493b3b2cd713cdd0ff"
   },
   "submissions/RHP": {
     "url": "https://data.sec.gov/submissions/CIK0001040829.json",

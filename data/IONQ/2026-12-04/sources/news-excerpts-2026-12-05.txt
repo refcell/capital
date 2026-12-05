@@ -1,0 +1,36 @@
+News excerpts captured 2026-12-05 by web search (quoted or closely paraphrased from the pages listed).
+
+1. Crypto Briefing, "IonQ jumps as much as 20% after US push for post-quantum encryption", 2026-12-03
+   https://cryptobriefing.com/ionq-jumps-post-quantum-encryption-advisory/
+   - IonQ climbed as much as 20% on December 3, 2026, a day after a December 2 advisory from the NSA, issued with CISA and the Office of the National Cyber Director, told organizations to move quickly to post-quantum cryptography standards, citing emerging AI capabilities.
+   - Same day: IonQ signed a memorandum of understanding with India's C-DAC to explore integrating IonQ trapped-ion systems with C-DAC's Qniverse platform (15,000+ users).
+
+2. Unusual Whales, "IonQ stock jumps 16.6% as quantum shares rally on encryption worries", 2026-12-03
+   https://unusualwhales.com/news/ionq-stock-jumps-quantum-encryption-rally-india-mou-2026-12-03
+   - "The stock is on pace for its biggest one-day gain since Nov 6, 2026 but remains 54.4% below its 52-week high."
+   - C-DAC MOU: "The scope, timelines and commercial terms of any joint work will be agreed separately."
+
+3. TradingNews, "IonQ rips 17.8% to $33.91 on NSA quantum warning", 2026-12-03
+   https://www.tradingnews.com/news/ionq-rips-17-8-to-33-91-on-nsa-quantum-warning-40-usd-target
+   - "IonQ hit a 52-week low of $23.19 on November 18, after a multi-day decline driven partly by executive leadership changes announced on November 13."
+   - "New acquisitions for national security systems must comply with post-quantum standards starting January 1, 2027."
+   - Elisity: "The deal paid Elisity's securityholders IonQ stock worth $1.15 billion, with up to $150 million more tied to revenue milestones, plus $100 million of restricted stock units for continuing employees."
+
+4. Chip Dispatch, "NSA Post-Quantum Warning Sends IonQ Up 18%, Quantum Stocks Rally", 2026-12-04
+   http://chipdispatch.com/articles/nsa-post-quantum-warning-sends-ionq-up-18-quantum-stocks-rally
+   - The joint statement said the advances "do not present an immediate and widespread threat"; eight technology companies (OpenAI, Anthropic, Google, Microsoft, Apple, Amazon, Oracle, Cloudflare) backed the guidance.
+   - "the advisory does not mandate that those organizations buy quantum computers or sign new contracts with quantum hardware makers."
+   - Tradr launched a 2X leveraged quantum ETF (QUAT) on IonQ, D-Wave and Rigetti on December 2.
+
+5. MarketBeat, "IonQ (NYSE:IONQ) Stock Price Down 10.5% - Here's Why", 2026-12-04
+   https://www.marketbeat.com/instant-alerts/price-ionq-nyse-ionq-stock-price-down-105-heres-why-2026-12-04/
+   - Shares fell 10.5% on Friday to about $30.99 on roughly 56.6 million shares by mid-day, after closing at $34.64.
+   - Recent target cuts: Cantor $70 to $60, Morgan Stanley $49 to $43, Jefferies $80 to $65; MarketBeat consensus "Moderate Buy", average target $60.23.
+
+6. Benzinga, "IonQ Stock Is Soaring Thursday: What's Going On?", 2026-12-03
+   https://www.benzinga.com/markets/tech/26/12/63821775/ionq-stock-is-soaring-thursday-whats-going-on-2
+   - Prior 2026 revenue outlook was $450-460 million before the Q3 raise to $505-515 million.
+   - Bloomberg Intelligence (November): Intel's roughly $2.3 billion acquisition of Classiq poses no major competitive threat to IonQ.
+
+7. Fiscal.ai daily prices: 2026-12-04 open 33.22, close 30.99, volume 71,936,627; 2026-12-03 open 30.82, close 34.64, volume 81,414,812.
+   https://fiscal.ai/company/NYSE_IONQ/

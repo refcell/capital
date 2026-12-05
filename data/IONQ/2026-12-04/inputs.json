@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "ticker": "IONQ",
+  "date": "2026-12-04",
+  "currency": "USD",
+  "origin": "run",
+  "values": {
+    "price": {
+      "value": 30.99,
+      "as_of": "2026-12-04",
+      "source": "sources/yahoo-chart-IONQ-2026-12-04.json (Yahoo Finance close; StockAnalysis shows the same)",
+      "note": "data/prices/IONQ.csv ends at the 2026-12-03 close of $34.64; the Dec 4 close comes from the saved Yahoo chart"
+    },
+    "ttm_revenue_m": {
+      "value": 380.439,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax (ttm ytd), filed 2026-11-05",
+      "accession": "0001193125-26-449829"
+    },
+    "ttm_operating_income_m": {
+      "value": -1270.456,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:OperatingIncomeLoss (ttm ytd), filed 2026-11-05",
+      "accession": "0001193125-26-449829"
+    },
+    "ttm_net_income_m": {
+      "value": 255.62,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:NetIncomeLoss (ttm ytd), filed 2026-11-05",
+      "accession": "0001193125-26-449829",
+      "note": "Includes a $304.7M nine-month gain on warrant liabilities and a $154.2M tax benefit; not an earnings measure"
+    },
+    "ttm_eps": {
+      "value": 1.73,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:EarningsPerShareDiluted (ttm ytd), filed 2026-11-05",
+      "accession": "0001193125-26-449829",
+      "note": "Positive only because of warrant fair-value gains; Q3 2026 adjusted EPS was -$0.29"
+    },
+    "ttm_ocf_m": {
+      "value": -644.828,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:NetCashProvidedByUsedInOperatingActivities (ttm ytd), filed 2026-11-05",
+      "accession": "0001193125-26-449829"
+    },
+    "ttm_capex_m": {
+      "value": 43.713,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:PaymentsToAcquirePropertyPlantAndEquipment (ttm ytd), filed 2026-11-05",
+      "accession": "0001193125-26-449829"
+    },
+    "cash_m": {
+      "value": 3652.4,
+      "as_of": "2026-10-16",
+      "source": "Cash and equivalents $209.5M + short-term investments $788.5M + long-term investments $664.5M at 2026-09-30 (10-Q) = $1,662.4M, plus $1,990.0M net proceeds of the offering closed 2026-10-16 (10-Q note 23)",
+      "accession": "0001193125-26-449829",
+      "note": "Company states $3.7B pro forma. The model deducts an assumed $200M fourth-quarter burn (end-2026e $3,452M). Excludes $150.5M of strategic investments at cost."
+    },
+    "total_debt_m": {
+      "value": 65.61,
+      "as_of": "2026-09-30",
+      "source": "10-Q balance sheet: current portion $8.849M + long-term $56.761M (SkyWater VIE and assumed debt)",
+      "accession": "0001193125-26-449829"
+    },
+    "shares_outstanding_m": {
+      "value": 494.196,
+      "as_of": "2026-11-03",
+      "source": "432.4627M at 2026-10-28 (10-Q cover) + 32.2333M Elisity closing shares (8-K, 2026-11-03) + 29.5M prefunded warrants at $0.0001 (8-K 2026-10-16)",
+      "accession": "0001193125-26-449779",
+      "note": "Prefunded warrants counted as shares. Excludes 4.27M Elisity earnout shares, ~18M unvested RSUs/PSUs, and 179.1M warrants (100.0M at $69.46, 36.04M at $99.88, 43.01M at $155.00)"
+    },
+    "diluted_shares_m": {
+      "value": 512.2,
+      "as_of": "2026-11-03",
+      "source": "shares_outstanding_m 494.2M + about 18M unvested RSUs and PSUs (Q3 basic 388.6M vs diluted 400.9M, plus anti-dilutive awards in the 10-Q EPS note)",
+      "accession": "0001193125-26-449829",
+      "note": "Estimate; out-of-the-money warrants excluded"
+    },
+    "ttm_fcf_m": {
+      "value": -688.541,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL operating_cash_flow - capex (ttm ytd), filed 2026-11-05",
+      "accession": "0001193125-26-449829"
+    },
+    "market_cap_m": {
+      "value": 15315.1,
+      "as_of": "2026-12-04",
+      "source": "$30.99 x 494.2M shares incl. prefunded warrants",
+      "note": "$15,873M on 512.2M diluted shares"
+    },
+    "net_debt_m": {
+      "value": -3586.8,
+      "as_of": "2026-10-16",
+      "source": "debt $65.6M less pro forma cash and investments $3,652.4M",
+      "note": "Net cash; end-2026e net cash in the model is $3,386.8M after the assumed Q4 burn"
+    },
+    "enterprise_value_m": {
+      "value": 12486.0,
+      "as_of": "2026-12-04",
+      "source": "diluted market cap $15,873M less end-2026e net cash $3,386.8M (models/_build_IONQ.py)"
+    },
+    "street_target_mean": {
+      "value": 54.28,
+      "as_of": "2026-11-08",
+      "source": "sources/stockanalysis-forecast-2026-12-05.md (StockAnalysis; S&P Global, TipRanks)"
+    },
+    "street_target_low": {
+      "value": 40.0,
+      "as_of": "2026-11-08",
+      "source": "sources/stockanalysis-forecast-2026-12-05.md (StockAnalysis; S&P Global, TipRanks)"
+    },
+    "street_target_high": {
+      "value": 70.0,
+      "as_of": "2026-11-08",
+      "source": "sources/stockanalysis-forecast-2026-12-05.md (StockAnalysis; S&P Global, TipRanks)"
+    },
+    "street_analysts": {
+      "value": 14,
+      "as_of": "2026-11-08",
+      "source": "sources/stockanalysis-forecast-2026-12-05.md (StockAnalysis; S&P Global, TipRanks)"
+    },
+    "fy1_revenue_m": {
+      "value": 510.47,
+      "as_of": "2026-11-08",
+      "source": "sources/stockanalysis-forecast-2026-12-05.md (StockAnalysis; S&P Global, TipRanks)"
+    },
+    "fy2_revenue_m": {
+      "value": 874.13,
+      "as_of": "2026-11-08",
+      "source": "sources/stockanalysis-forecast-2026-12-05.md (StockAnalysis; S&P Global, TipRanks)",
+      "note": "Headline figure; the table cell is behind the Pro paywall"
+    },
+    "fy1_eps": {
+      "value": -1.31,
+      "as_of": "2026-11-08",
+      "source": "sources/stockanalysis-forecast-2026-12-05.md (StockAnalysis; S&P Global, TipRanks)",
+      "note": "Non-GAAP adjusted per StockAnalysis"
+    },
+    "fy2_eps": {
+      "value": -1.42,
+      "as_of": "2026-11-08",
+      "source": "sources/stockanalysis-forecast-2026-12-05.md (StockAnalysis; S&P Global, TipRanks)",
+      "note": "Non-GAAP adjusted per StockAnalysis; headline figure"
+    },
+    "guide_revenue_low_m": {
+      "value": 505.0,
+      "as_of": "2026-11-05",
+      "source": "Q3 2026 release (8-K exhibit 99.1)",
+      "accession": "0001193125-26-449779"
+    },
+    "guide_revenue_high_m": {
+      "value": 515.0,
+      "as_of": "2026-11-05",
+      "source": "Q3 2026 release (8-K exhibit 99.1)",
+      "accession": "0001193125-26-449779"
+    },
+    "week52_low": {
+      "value": 23.19,
+      "as_of": "2026-11-18",
+      "source": "sources/news-excerpts-2026-12-05.txt (TradingNews)"
+    }
+  },
+  "notes": [
+    "Q3 2026 (release, 8-K 0001193125-26-449779): revenue $173.8M (+336%); IonQ Platform $90.3M (+127%), SkyWater Foundry Services $83.5M external ($100.3M incl. $16.7M intersegment) for Aug-Sep only; adjusted EBITDA -$133.6M; adjusted EPS -$0.29; GAAP net income $564.0M from an $896.2M warrant fair-value gain; RPO $1,168.0M, about 50% expected within 12 months.",
+    "Segment results Q3 2026 (10-Q note 22, ex-SBC): IonQ Platform cost of revenue $49.5M, R&D $92.6M, D&A $53.9M, segment operating loss $105.6M; SkyWater cost of revenue $72.1M, R&D $4.3M, D&A $73.8M on $100.3M revenue.",
+    "Nine months 2026 cash flow: operating -$570.3M, capex -$34.9M, businesses acquired net of cash -$926.2M (SkyWater cash consideration $986.7M), strategic investments -$150.5M. Stock-based compensation $417.3M in nine months.",
+    "SkyWater acquired 2026-07-31 for $1,944.4M ($986.7M cash, 24.1M shares worth $878.8M, $41.0M awards, $38.0M settlement of pre-existing relationships); $1,029.1M of goodwill.",
+    "Elisity acquired 2026-11-03 for 32.23M shares plus up to 4.27M earnout shares (about $1.3B including up to $150M earnout); about $100M of RSUs for continuing employees (TradingNews). Resale prospectus for 34.58M shares filed 2026-11-13.",
+    "October 2026 offering (8-K 0001193125-26-424230, 424B5 0001193125-26-421074): 20.5M shares and 29.5M prefunded warrants at $40.00, each with two Series C warrants (100M total, $69.46, seven years); about $1,990M net.",
+    "Warrant liabilities $2,124.2M at 9/30 are non-cash; Series A 36.04M at $99.88 (to July 2032), Series B 43.01M at $155.00 (to October 2032), Series C 100M at $69.46 (to October 2033).",
+    "CFO change: Inder Singh left the role on 2026-11-10; Gary Merrill (ex-Commvault CFO) started 2026-12-03 (8-K 0001193125-26-461016).",
+    "FY2026 revenue guidance raised to $505-515M from $450-460M; quantum computing revenue expected to grow about 110%. Implied Q4 revenue about $191.5M at the midpoint."
+  ]
+}
