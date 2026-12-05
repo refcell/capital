@@ -67,14 +67,14 @@
       "as_of": "2026-11-03",
       "source": "432.4627M at 2026-10-28 (10-Q cover) + 32.2333M Elisity closing shares (8-K, 2026-11-03) + 29.5M prefunded warrants at $0.0001 (8-K 2026-10-16)",
       "accession": "0001193125-26-449779",
-      "note": "Prefunded warrants counted as shares. Excludes 4.27M Elisity earnout shares, ~18M unvested RSUs/PSUs, and 179.1M warrants (100.0M at $69.46, 36.04M at $99.88, 43.01M at $155.00)"
+      "note": "Prefunded warrants counted as shares. Excludes 4.27M Elisity earnout shares, unvested awards (see diluted_shares_m) and 179.1M warrants (100.0M at $69.46, 36.04M at $99.88, 43.01M at $155.00)"
     },
     "diluted_shares_m": {
-      "value": 512.2,
+      "value": 526.8,
       "as_of": "2026-11-03",
-      "source": "shares_outstanding_m 494.2M + about 18M unvested RSUs and PSUs (Q3 basic 388.6M vs diluted 400.9M, plus anti-dilutive awards in the 10-Q EPS note)",
+      "source": "shares_outstanding_m 494.2M + 18.5M RSUs + 8.36M PSUs expected to vest + 2.78M options (10-Q note 17, at 2026-09-30) + about 2.9M RSUs (~$100M) for Elisity employees",
       "accession": "0001193125-26-449829",
-      "note": "Estimate; out-of-the-money warrants excluded"
+      "note": "Out-of-the-money warrants excluded; restricted stock (8.7M) is already in shares outstanding"
     },
     "ttm_fcf_m": {
       "value": -688.541,
@@ -86,7 +86,7 @@
       "value": 15315.1,
       "as_of": "2026-12-04",
       "source": "$30.99 x 494.2M shares incl. prefunded warrants",
-      "note": "$15,873M on 512.2M diluted shares"
+      "note": "$16,324M on 526.8M diluted shares"
     },
     "net_debt_m": {
       "value": -3586.8,
@@ -95,9 +95,9 @@
       "note": "Net cash; end-2026e net cash in the model is $3,386.8M after the assumed Q4 burn"
     },
     "enterprise_value_m": {
-      "value": 12486.0,
+      "value": 12937.0,
       "as_of": "2026-12-04",
-      "source": "diluted market cap $15,873M less end-2026e net cash $3,386.8M (models/_build_IONQ.py)"
+      "source": "diluted market cap $16,324M less end-2026e net cash $3,386.8M (models/_build_IONQ.py)"
     },
     "street_target_mean": {
       "value": 54.28,
@@ -155,9 +155,14 @@
       "accession": "0001193125-26-449779"
     },
     "week52_low": {
-      "value": 23.19,
-      "as_of": "2026-11-18",
-      "source": "sources/news-excerpts-2026-12-05.txt (TradingNews)"
+      "value": 20.72,
+      "as_of": "2026-11-20",
+      "source": "data/prices/IONQ.csv (Yahoo Finance close)"
+    },
+    "week52_high": {
+      "value": 72.07,
+      "as_of": "2026-05-29",
+      "source": "data/prices/IONQ.csv (Yahoo Finance close)"
     }
   },
   "notes": [
@@ -169,6 +174,7 @@
     "October 2026 offering (8-K 0001193125-26-424230, 424B5 0001193125-26-421074): 20.5M shares and 29.5M prefunded warrants at $40.00, each with two Series C warrants (100M total, $69.46, seven years); about $1,990M net.",
     "Warrant liabilities $2,124.2M at 9/30 are non-cash; Series A 36.04M at $99.88 (to July 2032), Series B 43.01M at $155.00 (to October 2032), Series C 100M at $69.46 (to October 2033).",
     "CFO change: Inder Singh left the role on 2026-11-10; Gary Merrill (ex-Commvault CFO) started 2026-12-03 (8-K 0001193125-26-461016).",
-    "FY2026 revenue guidance raised to $505-515M from $450-460M; quantum computing revenue expected to grow about 110%. Implied Q4 revenue about $191.5M at the midpoint."
+    "FY2026 revenue guidance raised to $505-515M from $450-460M; quantum computing revenue expected to grow about 110%. Implied Q4 revenue about $191.5M at the midpoint.",
+    "Pro forma revenue with all 2026 acquisitions from January 1, 2025 (10-Q note 3): Q3 2026 $215.8M vs Q3 2025 $217.3M; nine months $653.5M vs $412.9M."
   ]
 }

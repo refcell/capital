@@ -19,12 +19,17 @@ Cash path: start from September 30, 2026 cash and investments ($1,662.4M) plus
 the October 16 offering ($1,990.0M net), less an assumed $200M fourth-quarter
 burn, less $65.6M of debt. Each year: FCF = adjusted EBITDA + interest on the
 prior year's net cash - capex - other cash items (working capital, integration,
-cash severance, cash taxes). Strategic investments ($150.5M at cost) are left out.
+cash severance, cash taxes); nine-month 2026 operating cash flow was $220M below
+adjusted EBITDA less net interest, mostly working capital and deal costs. SkyWater
+revenue: the 10-Q pro forma note (Q3 2026 $215.8M vs Q3 2025 $217.3M with all 2026
+acquisitions included) implies SkyWater's quarterly revenue fell from about $170M
+to about $125M year on year, so the bear and base hold it near today's run rate.
+Strategic investments ($150.5M at cost) are left out.
 
 Shares: 432.46M outstanding at October 28, 2026 + 32.23M Elisity closing shares
-(November 3) + 29.5M prefunded warrants ($0.0001) = 494.2M; plus about 18M of
-unvested RSUs and PSUs (treasury estimate from the Q3 basic-to-diluted gap and the
-anti-dilutive table) = 512.2M diluted. Stock awards and the Elisity earnout add
+(November 3) + 29.5M prefunded warrants ($0.0001) = 494.2M; plus 18.5M RSUs,
+8.4M PSUs expected to vest and 2.8M options at September 30 (10-Q note 17) and
+about 2.9M RSUs (~$100M) granted to Elisity employees = 527.0M diluted. Stock awards and the Elisity earnout add
 shares by case. The 179.1M out-of-the-money warrants (100.0M Series C at $69.46,
 36.0M Series A at $99.88, 43.0M Series B at $155.00) are exercised for cash only
 in a year when the pre-exercise price is above the strike.
@@ -37,7 +42,7 @@ geometrically between 2029 and 2036.
 
 PRICE = 30.99  # IONQ close 2026-12-04
 SHARES_BASIC = 432.4627 + 32.2333 + 29.5  # M, incl. prefunded warrants
-SHARES_DIL0 = SHARES_BASIC + 18.0
+SHARES_DIL0 = SHARES_BASIC + 18.5155 + 8.3589 + 2.7839 + 2.9  # RSUs, PSUs expected to vest, options (10-Q note 17), ~$100M Elisity RSUs
 CASH_0930 = 209.454 + 788.458 + 664.482  # cash, short- and long-term investments, $M
 OFFERING = 1990.0
 Q4_BURN = 200.0
@@ -56,9 +61,9 @@ HORIZON = 2029
 CASES = {
     "bear": dict(
         weight=0.30,
-        plat=[330, 380, 440], sky=[470, 470, 480],
+        plat=[330, 380, 440], sky=[440, 420, 420],
         adj_ebitda=[-500, -430, -340], sbc=[480, 450, 420], da=[470, 450, 430],
-        capex=[170, 160, 150], other=[110, 90, 80],
+        capex=[170, 160, 150], other=[180, 150, 130],
         add_shares=[25, 27, 28],  # stock awards (more shares at lower prices); no earnout
         m_plat=5.0, m_sky=1.5,
         g_2030=0.10, g_2036=0.06, ebitda_m_2036=0.20, sbc_2036=0.08, da_2036=0.07, capex_pct=0.08,
@@ -66,9 +71,9 @@ CASES = {
     ),
     "base": dict(
         weight=0.45,
-        plat=[400, 530, 700], sky=[490, 520, 550],
+        plat=[400, 530, 700], sky=[490, 500, 510],
         adj_ebitda=[-400, -250, -80], sbc=[550, 520, 500], da=[480, 470, 450],
-        capex=[180, 170, 160], other=[90, 80, 95],
+        capex=[180, 170, 160], other=[150, 120, 110],
         add_shares=[17, 18, 17.1],  # stock awards plus 2.1M of the Elisity earnout
         m_plat=14.0, m_sky=2.5,
         g_2030=0.25, g_2036=0.13, ebitda_m_2036=0.30, sbc_2036=0.08, da_2036=0.08, capex_pct=0.08,
@@ -76,9 +81,9 @@ CASES = {
     ),
     "bull": dict(
         weight=0.25,
-        plat=[470, 700, 1050], sky=[510, 570, 640],
+        plat=[470, 700, 1050], sky=[510, 550, 600],
         adj_ebitda=[-330, -150, 60], sbc=[600, 600, 600], da=[490, 480, 470],
-        capex=[190, 190, 180], other=[80, 70, 60],
+        capex=[190, 190, 180], other=[130, 100, 90],
         add_shares=[13, 12, 15.3],  # stock awards plus the full 4.27M earnout
         m_plat=24.0, m_sky=3.5,
         g_2030=0.40, g_2036=0.18, ebitda_m_2036=0.38, sbc_2036=0.07, da_2036=0.07, capex_pct=0.08,
