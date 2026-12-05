@@ -2,7 +2,7 @@
 
 # Coverage library
 
-114 companies, 153 dated calls. Every number comes from `data/`, which is captured once per research run and never re-fetched. Prices are marked through 2026-12-02.
+115 companies, 154 dated calls. Every number comes from `data/`, which is captured once per research run and never re-fetched. Prices are marked through 2026-12-03.
 
 Pages: [Scorecard](SCORECARD.md) · [Calendar](CALENDAR.md) · [Base rates](BASE_RATES.md) · [Multiples](MULTIPLES.md)
 
@@ -14,7 +14,7 @@ The rule rating is derived from each call's fair value versus its price, annuali
 |---|---|---:|---:|
 | Own | Expected annualized return of at least 15% over 3 years; maps to Buy. | 15 | 2 |
 | Watch | Expected annualized return from 0% to 15% over 3 years; maps to Hold. | 79 | 108 |
-| Avoid | Expected annualized return below 0% over 3 years; maps to Sell. | 17 | 3 |
+| Avoid | Expected annualized return below 0% over 3 years; maps to Sell. | 18 | 4 |
 | Other | Pass, needs more work, unstated, or no fair value | 3 | 1 |
 
 ## Companies
@@ -70,6 +70,7 @@ Status comes from `data/coverage.csv`: active names get an update after every ea
 | [HOOD](HOOD.md) | Robinhood Markets, Inc. | Retail brokerage | active | 2026-05-24 | 2 | Watch | Avoid | $73.64 | $60.00 | -6.6% | +13.1% | +11.7% |
 | [ICE](ICE.md) | Intercontinental Exchange, Inc. | Financial Services | active | 2026-06-30 | 1 | Watch | Watch | $123.11 | $165.00 | +10.3% | +43.7% | +43.1% |
 | [INTR](INTR.md) | Inter & Co, Inc. | Brazilian digital banking | active | 2026-05-24 | 2 | Watch (positive) | Watch | $6.16 | $9.00 | +13.5% | -35.1% | -36.5% |
+| [IONQ](IONQ.md) | IonQ, Inc. | Information Technology — quantum computing, networking, sensing and security platform (trapped-ion systems) plus the SkyWater semiconductor foundry acquired July 2026 | active | 2026-12-04 | 1 | Avoid | Avoid | $30.99 | $25.43 | -6.4% | — | — |
 | [IONS](IONS.md) | Ionis Pharmaceuticals, Inc. | Healthcare | active | 2026-11-11 | 2 | Avoid (negative) | Avoid | $28.19 | $27.69 | -0.6% | — | — |
 | [IREN](IREN.md) | IREN Limited (formerly Iris Energy Limited) | Technology infrastructure | active | 2026-11-11 | 2 | Watch | Watch | $19.73 | $25.24 | +8.6% | — | — |
 | [ITUB](ITUB.md) | Itaú Unibanco Holding S.A. | Financials | active | 2026-08-11 | 1 | Watch | Watch | $7.50 | $9.05 | +6.5% | -1.4% | +1.1% |
