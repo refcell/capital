@@ -254,6 +254,11 @@
     "url": "https://query1.finance.yahoo.com/v8/finance/chart/INTR",
     "last_capture": "2026-11-11T02:22:59+00:00"
   },
+  "IONQ": {
+    "source": "Yahoo Finance chart API v8 (close, adjclose)",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/IONQ",
+    "last_capture": "2026-12-05T03:02:58+00:00"
+  },
   "IONS": {
     "source": "Yahoo Finance chart API v8 (close, adjclose)",
     "url": "https://query1.finance.yahoo.com/v8/finance/chart/IONS",
@@ -522,7 +527,7 @@
   "SPY": {
     "source": "Yahoo Finance chart API v8 (close, adjclose)",
     "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY",
-    "last_capture": "2026-12-04T03:01:02+00:00"
+    "last_capture": "2026-12-05T03:02:59+00:00"
   },
   "SSB": {
     "source": "Yahoo Finance chart API v8 (close, adjclose)",
