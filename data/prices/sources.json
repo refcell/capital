@@ -229,6 +229,11 @@
     "url": "https://query1.finance.yahoo.com/v8/finance/chart/GPI",
     "last_capture": "2026-11-11T02:22:57+00:00"
   },
+  "GRBK": {
+    "source": "Yahoo Finance chart API v8 (close, adjclose)",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/GRBK",
+    "last_capture": "2026-12-08T03:01:07+00:00"
+  },
   "GTLB": {
     "source": "Yahoo Finance chart API v8 (close, adjclose)",
     "url": "https://query1.finance.yahoo.com/v8/finance/chart/GTLB",
@@ -527,7 +532,7 @@
   "SPY": {
     "source": "Yahoo Finance chart API v8 (close, adjclose)",
     "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY",
-    "last_capture": "2026-12-05T03:02:59+00:00"
+    "last_capture": "2026-12-08T03:01:07+00:00"
   },
   "SSB": {
     "source": "Yahoo Finance chart API v8 (close, adjclose)",

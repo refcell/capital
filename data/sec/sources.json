@@ -249,6 +249,11 @@
     "fetched_at": "2026-11-11T03:39:58+00:00",
     "sha256": "8b6022ed9900f21598b07fb205c5a62b9a7a4d31ea3ad6782025d23f07bb0616"
   },
+  "facts/GRBK": {
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001373670.json",
+    "fetched_at": "2026-12-08T03:01:09+00:00",
+    "sha256": "8463d29f88dd7e3aa12a2a16f76c77255c1e4947a0308c73077f93969a0859e4"
+  },
   "facts/GTLB": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001653482.json",
     "fetched_at": "2026-11-11T03:39:59+00:00",
@@ -943,6 +948,11 @@
     "url": "https://data.sec.gov/submissions/CIK0001031203.json",
     "fetched_at": "2026-11-11T03:39:58+00:00",
     "sha256": "6b366b5f832f6e374f3da3a11d310df321d4290f61248faf5cdf48f0035448b0"
+  },
+  "submissions/GRBK": {
+    "url": "https://data.sec.gov/submissions/CIK0001373670.json",
+    "fetched_at": "2026-12-08T03:01:08+00:00",
+    "sha256": "90f6603fbb1972efe74d1cd230b29eb389278e0218088ac190bf27d497c0e704"
   },
   "submissions/GTLB": {
     "url": "https://data.sec.gov/submissions/CIK0001653482.json",
