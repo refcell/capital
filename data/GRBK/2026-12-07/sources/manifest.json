@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "prices",
+      "kind": "repo",
+      "path": "data/prices/GRBK.csv",
+      "commit": "0d43345eb7b1",
+      "sha256": "ae1cae38c7d338dde23bd2cd584e009373d5b6c53085c8c469ab316c494458d1",
+      "description": "Daily closes captured by capital.prices"
+    },
+    {
+      "id": "sec-facts",
+      "kind": "repo",
+      "path": "data/sec/facts/GRBK.csv",
+      "commit": "0d43345eb7b1",
+      "sha256": "23c2fb7e2bc2e186a41ae2a18cd44b55a890be87d519a97309a8e6751c05527b",
+      "description": "Point-in-time SEC XBRL facts captured by capital.sec"
+    },
+    {
+      "id": "calendar",
+      "kind": "repo",
+      "path": "data/calendar/earnings.csv",
+      "commit": "0d43345eb7b1",
+      "sha256": "c45a77e8063e75f4b4d2dcee4d0bc5c6c8d99af8e98019b0e27751f326a713cd",
+      "description": "SEC 8-K Item 2.02 releases and periodic filings"
+    },
+    {
+      "id": "10q-q3-2026-htm",
+      "kind": "file",
+      "path": "10q-q3-2026.htm.gz",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373670/000162828026067949/grbk-20260930.htm",
+      "fetched_at": "2026-12-08T03:03:23+00:00",
+      "sha256": "21a773c0771c588e6c35292b3b99144aa55c197ec689d3d17116ae3d74fb5aa9",
+      "description": "Form 10-Q for Q3 2026 (accession 0001628280-26-067949), gzipped"
+    },
+    {
+      "id": "8k-q3-2026-release-ex99",
+      "kind": "file",
+      "path": "8k-q3-2026-release-ex99.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373670/000162828026067938/a2q32026ex99earningsrelease.htm",
+      "fetched_at": "2026-12-08T03:02:54+00:00",
+      "sha256": "003f9987eb57e75b730963838dcbd80095d5a18c0466bfac2aad5b4acfe1e338",
+      "description": "Q3 2026 earnings release, Exhibit 99 (8-K 0001628280-26-067938)"
+    },
+    {
+      "id": "8k-2026-10-28-q3",
+      "kind": "file",
+      "path": "8k-2026-10-28-q3.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373670/000162828026067938/grbk-20261028.htm",
+      "fetched_at": "2026-12-08T03:02:34+00:00",
+      "sha256": "71db8099adf6b3bb9eab9a151da436235f736b257c288a5aa3b415b0de32855b",
+      "description": "8-K cover for the Q3 2026 release (Items 2.02, 8.01)"
+    },
+    {
+      "id": "8k-q2-2026-release-ex99",
+      "kind": "file",
+      "path": "8k-q2-2026-release-ex99.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373670/000162828026050626/a2q22026ex99earningsrelease.htm",
+      "fetched_at": "2026-12-08T03:02:55+00:00",
+      "sha256": "859b5503b21728e6ac958c72c81dc24328c9711afe42639b811c89f73e8652e3",
+      "description": "Q2 2026 earnings release, Exhibit 99 (8-K 0001628280-26-050626)"
+    },
+    {
+      "id": "8k-q1-2026-release-ex99",
+      "kind": "file",
+      "path": "8k-q1-2026-release-ex99.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373670/000162828026028354/a3q12026ex99earningsrelease.htm",
+      "fetched_at": "2026-12-08T03:02:56+00:00",
+      "sha256": "0729e2351490c0c2b921b6f5f6ad2e9bac1626bd83ef2f1ce9d0ee0c605b096e",
+      "description": "Q1 2026 earnings release with restatement summary, Exhibit 99 (8-K 0001628280-26-028354)"
+    },
+    {
+      "id": "8k-q4-2025-release-ex99",
+      "kind": "file",
+      "path": "8k-q4-2025-release-ex99.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373670/000162828026011706/a2q42025ex99earningsrelease.htm",
+      "fetched_at": "2026-12-08T03:02:56+00:00",
+      "sha256": "37f712df3c2adcc29ecae4ad5cbe7076a5b363fecf23c589c3a4a1b30ceaf4e6",
+      "description": "Q4 and FY2025 earnings release, Exhibit 99 (8-K 0001628280-26-011706), pre-restatement presentation"
+    },
+    {
+      "id": "8k-2026-04-29-item402",
+      "kind": "file",
+      "path": "8k-2026-04-29-item402.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373670/000162828026028345/grbk-20260429.htm",
+      "fetched_at": "2026-12-08T03:02:32+00:00",
+      "sha256": "a41aa9ab1d6d9bcaa7a017fb7c0911ec987d25d1141893694778fce0587d62e5",
+      "description": "8-K Item 4.02 non-reliance: closing-cost incentives reclassified from cost of sales to revenue reduction"
+    },
+    {
+      "id": "8k-2026-04-29-item701",
+      "kind": "file",
+      "path": "8k-2026-04-29-item701.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373670/000162828026028348/grbk-20260429.htm",
+      "fetched_at": "2026-12-08T03:02:33+00:00",
+      "sha256": "1a3f412934e6341246745b4c6b3e2b6c9ba563686072463f403d4eaaa9969ba9",
+      "description": "8-K Item 7.01: preliminary restated FY2023-2025 and 2025 quarterly figures"
+    },
+    {
+      "id": "8k-2026-04-29-item201",
+      "kind": "file",
+      "path": "8k-2026-04-29-item201.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373670/000162828026028354/grbk-20260429.htm",
+      "fetched_at": "2026-12-08T03:02:33+00:00",
+      "sha256": "9eecdedc1ecfb9867e47e84a9c81abbddf94ef3a747ce8de8913f4b451fa4034",
+      "description": "8-K cover for the Q1 2026 release (Items 2.01, 8.01)"
+    },
+    {
+      "id": "8k-2026-06-08-item502",
+      "kind": "file",
+      "path": "8k-2026-06-08-item502.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373670/000162828026042500/grbk-20260608.htm",
+      "fetched_at": "2026-12-08T03:02:35+00:00",
+      "sha256": "7a7710a9c929bc8cdee40724a07c77b492197a254b1a82550622b553a2c24322",
+      "description": "8-K Item 5.02: Eric Park appointed Chief Accounting Officer"
+    },
+    {
+      "id": "8k-2026-07-30-item502-701",
+      "kind": "file",
+      "path": "8k-2026-07-30-item502-701.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373670/000162828026050835/grbk-20260730.htm",
+      "fetched_at": "2026-12-08T03:02:35+00:00",
+      "sha256": "90bb104642f144373569b586c6a62992ef9946048aa1bbb39f37754e9e40847c",
+      "description": "8-K Items 5.02 and 7.01: Jed Dolson to become Co-CEO on October 15, 2026"
+    },
+    {
+      "id": "8k-2026-07-30-ex99",
+      "kind": "file",
+      "path": "8k-2026-07-30-ex99.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373670/000162828026050835/ex99pressrelease-dolsonpro.htm",
+      "fetched_at": "2026-12-08T03:02:57+00:00",
+      "sha256": "a51e6533e2949daa3d25ef39dca0e548141d052c4e505fd416e59b7eff912791",
+      "description": "Press release on the Dolson promotion, Exhibit 99"
+    },
+    {
+      "id": "8k-2026-08-21-item502",
+      "kind": "file",
+      "path": "8k-2026-08-21-item502.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373670/000162828026059193/grbk-20260821.htm",
+      "fetched_at": "2026-12-08T03:02:35+00:00",
+      "sha256": "61115b88f1ce95b464ec66ce08f62575597bad3359d76bcf191c6d5d50d4ebaf",
+      "description": "8-K Item 5.02: director Harry Brandler resigns"
+    },
+    {
+      "id": "8k-2026-10-22-item502",
+      "kind": "file",
+      "path": "8k-2026-10-22-item502.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373670/000162828026067320/grbk-20261022.htm",
+      "fetched_at": "2026-12-08T03:02:34+00:00",
+      "sha256": "f361ab56c2a3ea641907457958b60e113b2922019457ab3bfd88556d7e01678e",
+      "description": "8-K Item 5.02: Jed Dolson joins the board"
+    },
+    {
+      "id": "8k-2025-12-10-item101",
+      "kind": "file",
+      "path": "8k-2025-12-10-item101.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373670/000162828025057409/grbk-20251210.htm",
+      "fetched_at": "2026-12-08T03:02:36+00:00",
+      "sha256": "a8c1c4d4d0d64f15acf75606bea0c226928de2ef25b30b7911ad8380b7ddc937",
+      "description": "8-K: credit agreement amendment (30M revolver to December 2028) and 50M repurchase authorization"
+    },
+    {
+      "id": "8k-2026-02-18-item801",
+      "kind": "file",
+      "path": "8k-2026-02-18-item801.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373670/000162828026009698/grbk-20260218.htm",
+      "fetched_at": "2026-12-08T03:02:36+00:00",
+      "sha256": "8618b0d8fcb724eae189da7c761667aaa29a65c5961d1f157655acbabf779822",
+      "description": "8-K Item 8.01: Series A preferred dividend (0M liquidation preference, 5.75%)"
+    },
+    {
+      "id": "transcript-q3-2026",
+      "kind": "file",
+      "path": "transcript-q3-2026.pdf",
+      "url": "https://s202.q4cdn.com/944500558/files/content_files/GRBK-Q3-2026-Earnings-Call-Transcript.pdf",
+      "fetched_at": "2026-12-08T03:04:14+00:00",
+      "sha256": "146c210393314c74fd2ebc83d8b285c79261eb42bbea2aee77d7790b6731d855",
+      "description": "Q3 2026 earnings call transcript (S&P Global), October 29, 2026, from the company IR site"
+    },
+    {
+      "id": "investor-presentation-q3-2026",
+      "kind": "file",
+      "path": "investor-presentation-q3-2026.txt",
+      "url": "https://s202.q4cdn.com/944500558/files/doc_presentations/2026/Oct/28/Q3-2026-Investor-Presentation-Final.pdf",
+      "fetched_at": "2026-12-08T03:04:20+00:00",
+      "sha256": "07e4598e9d603c3d97d8ed103cc573626b6d758d29212448def3a545f2e72267",
+      "description": "Q3 2026 investor presentation, text extracted with pdftotext (PDF not kept, 4.8MB)"
+    },
+    {
+      "id": "gngresearch-forecast-2026-12-07",
+      "kind": "file",
+      "path": "gngresearch-forecast-2026-12-07.txt",
+      "url": "https://www.gngresearch.com/stock/GRBK/forecast",
+      "fetched_at": "2026-12-08T03:04:24+00:00",
+      "sha256": "da845a6b2b5abb5ffbae9832c68be41c71de11ef631028c3a4502398c58ba017",
+      "description": "GNG Research consensus: 3 Hold, 2 target, FY2026/FY2027 EPS and revenue; StockAnalysis has no forecast page for GRBK"
+    },
+    {
+      "id": "10ka-2025-htm",
+      "kind": "file",
+      "path": "10ka-2025.htm.gz",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373670/000162828026033478/grbk-20251231.htm",
+      "fetched_at": "2026-12-08T03:22:29+00:00",
+      "sha256": "4678865e309a66c2a19e8839cad52be9ca9aa6dbac6abcefb7f7977ecdf5d4ec",
+      "description": "Form 10-K/A for FY2025 (Amendment, May 11, 2026): restated statements and the material weakness over closing-cost incentive accounting, gzipped"
+    },
+    {
+      "id": "13da-2026-10-30",
+      "kind": "file",
+      "path": "13da-2026-10-30.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373670/000092963826004172/xslSCHEDULE_13D_X02/primary_doc.xml",
+      "fetched_at": "2026-12-08T03:22:29+00:00",
+      "sha256": "5d7400df2b65b7ff8bf620a742ad57da613d11aae3632677bf4cff6fe986cf47",
+      "description": "Schedule 13D/A, October 30, 2026: David Einhorn's DME entities beneficially own 9,467,383 shares (22.3%), no change in holdings"
+    }
+  ]
+}

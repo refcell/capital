@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "ticker": "GRBK",
+  "date": "2026-12-07",
+  "currency": "USD",
+  "origin": "run",
+  "values": {
+    "price": {
+      "value": 56.05,
+      "as_of": "2026-12-04",
+      "source": "data/prices/GRBK.csv (Yahoo Finance close)"
+    },
+    "ttm_revenue_m": {
+      "value": 1925.932,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:Revenues (ttm ytd), filed 2026-10-28",
+      "accession": "0001628280-26-067949"
+    },
+    "ttm_gross_profit_m": {
+      "value": 561.604,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:GrossProfit (ttm ytd), filed 2026-10-28",
+      "accession": "0001628280-26-067949"
+    },
+    "ttm_operating_income_m": {
+      "value": 374.8,
+      "as_of": "2026-09-30",
+      "source": "Pretax income, consolidated: FY2025 $438.2M (net income $343.5M plus tax $94.7M, 10-K/A) less 9M 2025 $325.1M plus 9M 2026 $261.7M (Q3 2026 10-Q); GRBK reports no operating income line",
+      "accession": "0001628280-26-067949",
+      "note": "Replaces the scaffolded 2019 OperatingIncomeLoss fact, which GRBK stopped tagging"
+    },
+    "ttm_net_income_m": {
+      "value": 272.6,
+      "as_of": "2026-09-30",
+      "source": "Net income attributable to Green Brick: FY2025 $313.2M less 9M 2025 $234.9M plus 9M 2026 $194.3M (10-K/A and Q3 2026 10-Q)",
+      "accession": "0001628280-26-067949",
+      "note": "Excludes noncontrolling interests; the scaffold used consolidated net income"
+    },
+    "ttm_eps": {
+      "value": 6.22,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:EarningsPerShareDiluted (ttm ytd), filed 2026-10-28",
+      "accession": "0001628280-26-067949"
+    },
+    "ttm_ocf_m": {
+      "value": 74.91,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:NetCashProvidedByUsedInOperatingActivities (ttm ytd), filed 2026-10-28",
+      "accession": "0001628280-26-067949"
+    },
+    "ttm_capex_m": {
+      "value": 4.973,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:PaymentsToAcquirePropertyPlantAndEquipment (ttm ytd), filed 2026-10-28",
+      "accession": "0001628280-26-067949"
+    },
+    "cash_m": {
+      "value": 99.97,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:CashAndCashEquivalentsAtCarryingValue (instant), filed 2026-10-28",
+      "accession": "0001628280-26-067949"
+    },
+    "total_debt_m": {
+      "value": 304.661,
+      "as_of": "2026-09-30",
+      "source": "Homebuilding debt at September 30, 2026: revolver $103.1M, senior notes $187.2M, notes payable $14.4M (Q3 2026 release non-GAAP table); excludes $33.4M of mortgage warehouse lines",
+      "accession": "0001628280-26-067938",
+      "note": "Replaces the scaffolded 2025 year-end LongTermDebt"
+    },
+    "shares_outstanding_m": {
+      "value": 42.4328,
+      "as_of": "2026-10-22",
+      "source": "SEC XBRL dei:EntityCommonStockSharesOutstanding (instant), filed 2026-10-28",
+      "accession": "0001628280-26-067949"
+    },
+    "diluted_shares_m": {
+      "value": 43.204,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding (latest period), filed 2026-10-28",
+      "accession": "0001628280-26-067949"
+    },
+    "ttm_fcf_m": {
+      "value": 69.937,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL operating_cash_flow - capex (ttm ytd), filed 2026-10-28",
+      "accession": "0001628280-26-067949"
+    },
+    "market_cap_m": {
+      "value": 2378.36,
+      "as_of": "2026-12-04",
+      "source": "price x shares_outstanding_m"
+    },
+    "net_debt_m": {
+      "value": 214.384,
+      "as_of": "2026-09-30",
+      "source": "Net homebuilding debt: $304.7M less homebuilding cash $90.3M (Q3 2026 release); net homebuilding debt to capital 9.6%",
+      "accession": "0001628280-26-067938"
+    },
+    "enterprise_value_m": {
+      "value": 2640.4,
+      "as_of": "2026-12-04",
+      "source": "Market cap $2,378.4M + net homebuilding debt $214.4M + $47.6M preferred (carrying value; $50.0M liquidation preference)",
+      "note": "Excludes $56.3M redeemable and $18.8M other noncontrolling interests"
+    },
+    "book_value_per_share": {
+      "value": 46.1,
+      "as_of": "2026-09-30",
+      "source": "Common equity $1,970.6M ($2,018.2M less $47.6M preferred) over 42.743M shares (Q3 2026 release)",
+      "accession": "0001628280-26-067938"
+    },
+    "fy1_eps": {
+      "value": 5.79,
+      "as_of": "2026-12-07",
+      "source": "GNG Research consensus, 2 analysts ($5.73-$5.85), sources/gngresearch-forecast-2026-12-07.txt"
+    },
+    "fy2_eps": {
+      "value": 5.57,
+      "as_of": "2026-12-07",
+      "source": "GNG Research consensus, 2 analysts ($4.92-$6.21), sources/gngresearch-forecast-2026-12-07.txt"
+    },
+    "fy1_revenue_m": {
+      "value": 1860.0,
+      "as_of": "2026-12-07",
+      "source": "GNG Research consensus, 3 analysts ($1.84B-$1.88B), sources/gngresearch-forecast-2026-12-07.txt"
+    },
+    "fy2_revenue_m": {
+      "value": 1860.0,
+      "as_of": "2026-12-07",
+      "source": "GNG Research consensus, 3 analysts ($1.76B-$2.03B), sources/gngresearch-forecast-2026-12-07.txt"
+    },
+    "street_target_mean": {
+      "value": 62.0,
+      "as_of": "2026-12-06",
+      "source": "GNG Research consensus target (3 analysts, all Hold), sources/gngresearch-forecast-2026-12-07.txt",
+      "note": "Only one dated target is public: B. Riley $62 (June 30, 2025); BTIG and Citizens JMP rate without targets"
+    },
+    "street_analysts": {
+      "value": 3,
+      "as_of": "2026-12-06",
+      "source": "GNG Research, sources/gngresearch-forecast-2026-12-07.txt"
+    },
+    "week52_low": {
+      "value": 54.73,
+      "as_of": "2026-12-07",
+      "source": "StockAnalysis quote data (December 7, 2026 intraday low; close $54.87)"
+    },
+    "week52_high": {
+      "value": 83.18,
+      "as_of": "2026-12-07",
+      "source": "StockAnalysis quote data"
+    },
+    "tax_rate_pct": {
+      "value": 21.3,
+      "as_of": "2026-09-30",
+      "source": "9M 2026 income tax $55.7M on pretax $261.7M (Q3 2026 release)",
+      "accession": "0001628280-26-067938"
+    }
+  },
+  "notes": [
+    "GRBK restated FY2023-2025 and the 2025 quarters on April 29, 2026 (8-K Item 4.02; 10-K/A filed April 30 and May 11): closing-cost incentives and rate buydowns moved from cost of sales to a reduction of revenue. Gross profit, net income, EPS, cash flow and equity are unchanged; revenue and ASP fell (FY2025 residential revenue $2,091.5M to $2,033.0M) and gross margin rose (30.5% to 31.4%). All revenue figures here are on the restated basis.",
+    "The December 7, 2026 close of $54.87 (StockAnalysis) was not yet in data/prices/GRBK.csv; the call uses the December 4 close of $56.05."
+  ]
+}

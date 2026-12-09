@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "ticker": "GRBK",
+  "exchange": "NYSE",
+  "company": "Green Brick Partners, Inc.",
+  "sector": "Consumer Cyclical / residential construction (homebuilding and land development in Dallas-Fort Worth, Austin, Houston, Atlanta and Port St. Lucie)",
+  "date": "2026-12-07",
+  "origin": "run",
+  "prior_call": null,
+  "research_status": "initial",
+  "research_status_text": "Initial, written on December 7, 2026 with the stock at a 52-week low ($54.87 close; the call uses the December 4 close of $56.05), five weeks after Q3 2026 results",
+  "stance": "watch",
+  "bias": "neutral",
+  "stance_text": "Watch, neutral bias; fair value $69.94 at end-2029 (7.7% a year from $56.05). The best-margin, least-levered public builder is compounding book value at 10-15% a year even as incentives cut margins, but a base case that only holds 27-28% gross margins earns about 11% on equity in 2029 and is worth 1.1x book; Own below about $46, Avoid above about $70",
+  "rating_override_reason": null,
+  "primary_lens": "pb_roe",
+  "lens_text": "Value at December 31, 2029: common book value per share (September 30, 2026 common equity of $1,970.6M compounded by net income to common less buybacks; no common dividend) times an exit P/B (bear 0.85x, base 1.10x, bull 1.50x); undiscounted; cross-checked against the implied P/E on 2029 GAAP EPS (12.5x / 10.3x / 10.8x)",
+  "price": {
+    "value": 56.05,
+    "currency": "USD",
+    "date": "2026-12-04"
+  },
+  "scenarios": {
+    "bear": {
+      "value": 46.8,
+      "weight": 0.3,
+      "revenue_cagr": -0.041,
+      "basis": "Texas new-home supply overwhelms demand: peers that sell lots bought through land bankers cut prices, incentives rise to 13-14% of revenue and base prices fall; deliveries 3,700 / 3,650 / 3,800 in 2027-2029 (about 3,910 in 2026e), ASP $425K / $415K / $420K, homebuilding gross margin 24.0% / 23.0% / 24.0% (Q3 2026 28.0%), SG&A 12.5% / 12.8% / 12.3% of residential revenue, $80M and $40M of inventory impairments in 2027-2028 (land held for future development and Austin/Houston communities). Buybacks fall to $40M a year at about $48. 2029 EPS $3.76, ROE 7.1%; book $55.05 a share x 0.85x (below GRBK's ten-year 10th percentile of 1.00x, as befits ROE below the cost of equity; CCS trades at 0.58x today) = $46.80"
+    },
+    "base": {
+      "value": 70.61,
+      "weight": 0.5,
+      "revenue_cagr": 0.034,
+      "basis": "Incentives stay near 10-11% through 2027 and ease slowly; Trophy keeps taking share, so ASP falls to $438K in 2027 before rising with mild price recovery ($445K, $455K); deliveries 3,950 / 4,150 / 4,350 from 104 communities and 51,435 owned or controlled lots; gross margin 27.0% / 27.5% / 28.0%; SG&A 11.5% falling to 11.0%; financial services pretax income $24M / $30M / $35M as mortgage capture reaches about 70% and Atlanta is added; 21.5% tax; 5% of net income to noncontrolling interests; $60M a year of buybacks at about $62. 2027 EPS $5.17 (consensus $5.57), 2029 EPS $6.84, ROE 11.3%; book $64.20 a share x 1.10x (between GRBK's ten-year 10th and 25th percentiles, 1.00x and 1.16x, consistent with the 0.81-1.40x range, about 1.0x median, it traded at on similar 11-12% ROE in 2018-2019) = $70.61, 10.3x 2029 EPS"
+    },
+    "bull": {
+      "value": 102.96,
+      "weight": 0.2,
+      "revenue_cagr": 0.092,
+      "basis": "Mortgage rates fall and Texas absorbs supply: incentives fall back toward 6-7%, deliveries 4,100 / 4,450 / 4,800 as Houston and Austin scale, ASP $445K / $465K / $485K, gross margin 28.5% / 29.5% / 30.5% (2025 restated 31.4%), SG&A 11.0% to 10.3%, financial services $26-42M; buybacks $80M a year at about $75. 2029 EPS $9.50, ROE 14.9%; book $68.64 x 1.50x (near GRBK's ten-year median of 1.44x and below its 75th percentile of 1.73x; DHI trades at 1.76x) = $102.96, 10.8x 2029 EPS"
+    }
+  },
+  "fair_value": {
+    "value": 69.94,
+    "method": "weighted"
+  },
+  "horizon_years": 3,
+  "horizon_text": "Value at December 31, 2029, undiscounted; GRBK pays no common dividend; 3.07 years after the 2026-12-04 price, annualized over the rule's 3 years (7.7% a year)",
+  "street": {
+    "target_mean": 62.0,
+    "target_median": 62.0,
+    "target_low": 62.0,
+    "target_high": 62.0,
+    "analysts": 3,
+    "rating_text": "Hold (3 analysts: BTIG Neutral reiterated November 13, 2026; Citizens JMP Market Perform; B. Riley Neutral; Zacks initiated Hold October 28, 2026). The only dated public target is B. Riley's $62 from June 30, 2025",
+    "as_of": "2026-12-06",
+    "source": "GNG Research consensus page, sources/gngresearch-forecast-2026-12-07.txt; rating history from pricetargets.com (not saved, read 2026-12-07)"
+  },
+  "deviation_from_street": {
+    "pct": 12.8,
+    "reason": "The Street's $62 is a 12-month target and in practice a single stale one (B. Riley, June 2025, set when book value was about $38). Our $69.94 is an end-2029 value, 3.1 years out, on book that compounds from $46.10 to about $64 in the base; at the Street's implied 1.3x on today's book we would be close to it. Our near-term view is below the Street: base 2027 EPS $5.17 and revenue $1.78B against consensus $5.57 and $1.86B, because backlog value fell 17% year on year, ASP is guided slightly lower in Q4 and incentives on new orders (11%) are above those on Q3 closings (9.9%)."
+  },
+  "thesis": "Green Brick is the highest-margin public homebuilder (28.0% homebuilding gross margin in Q3 2026; its presentation puts the public peer figure at 18.7%) because it owns and self-develops about 80% of its lots in infill and infill-adjacent Dallas-Fort Worth and Atlanta submarkets, and it carries little debt (net homebuilding debt to capital 9.6%). The cycle is taking that margin down: incentives rose to 9.9% of closing revenue in Q3 and 11% on new orders, ASP fell 12% as Trophy Signature Homes reached 60% of deliveries, and Q3 EPS fell 24% to $1.35. The call values the shares at end-2029 on book value times P/B. Book compounds in every case because even the bear earns 4-7% on equity and the company pays no common dividend; the base earns about 11% and is worth 1.1x book. $46.80 / $70.61 / $102.96 at 30/50/20 gives $69.94, 7.7% a year from $56.05: Watch, neutral bias. The base equals today's price at 0.87x 2029 book, so the downside is a Texas glut that takes margins to 23-24% with impairments; Own below about $46.",
+  "consensus_view": "Three analysts rate GRBK Hold (BTIG Neutral, Citizens JMP Market Perform, B. Riley Neutral; Zacks Hold) with a $62 consensus target that traces to one June 2025 target. Consensus EPS is $5.79 for 2026 and $5.57 for 2027 on flat revenue of $1.86B (two EPS analysts; GNG Research, December 6). Q3 EPS of $1.35 missed the $1.43 S&P consensus after three beats. The stock fell from a 52-week high of $83.18 to $54.87 on December 7, a 52-week low, and trades at 1.19x September book and 9.9x our 2026 EPS estimate of $5.67, below captured peers D.R. Horton, LGI Homes and Century Communities at 13-15x trailing GAAP earnings whose earnings fell further. The market reads the 410 basis point margin decline, the 17% fall in backlog value and the April 2026 restatement as the end of GRBK's premium.",
+  "variant_view": "We are below the Street on 2027 (base EPS $5.17 against $5.57, revenue $1.78B against $1.86B) and still find modest value, because the price already discounts a margin that does not recover: at $56.05 the base case needs only a 0.87x exit P/B on 2029 book, below GRBK's ten-year 10th percentile of 1.00x. Book grows in every case ($55 to $69 a share by 2029 from $46.10) because the owned-land model earns positive returns even at 23-24% gross margins and the company pays no common dividend. The restatement moved incentives from cost of sales to revenue and changed no profit, cash or equity figure. We do not see enough upside to own it: a base that holds 27-28% margins earns about 11% on equity, which is worth about 1.1x book, not the 1.35-2.6x of 2023-2025, when ROE was 18-27%. Checkable (claim bvps-end27-50, 0.70): if common book per share at December 31, 2027 is below $50.00, book is not compounding as assumed.",
+  "why_opportunity": [
+    "behavioral"
+  ],
+  "edge": null,
+  "catalysts": [
+    {
+      "event": "Q4 and FY2026 results, with Q4 orders, incentives and the 2027 land and lot spend plan",
+      "timing": "About February 24, 2027 (last year February 25, 2026)",
+      "date": "2027-02-24",
+      "kind": "hard",
+      "what_it_proves": "Whether Q4 gross margin held at 27% or better with incentives near 10%, whether backlog rebuilt from 629 homes, and whether 2027 land spend falls below 2026's $780M so that cash flow funds buybacks",
+      "value_impact": "A Q4 gross margin below 26% or incentives above 12% move 10 points of weight from base to bear (about -$2.4); a margin of 28% or more with orders up year on year move 10 points from base to bull (about +$3.2)"
+    },
+    {
+      "event": "Q1 2027 results covering the spring selling season",
+      "timing": "About April 28, 2027",
+      "date": "2027-04-28",
+      "kind": "hard",
+      "what_it_proves": "Spring absorption per community (Q1 2026: 3.4 a month) and whether incentives on new orders came down from 11%",
+      "value_impact": "Monthly absorption below 3.0 with incentives above 11% points to the bear's 2027 deliveries of 3,700"
+    },
+    {
+      "event": "Mortgage rates and Texas new-home inventory through 2027",
+      "timing": "Ongoing",
+      "date": null,
+      "kind": "soft",
+      "what_it_proves": "Whether the 2026 incentive level is cyclical (rates) or structural (oversupply from land-banked peers in DFW and Austin)",
+      "value_impact": "100 basis points of gross margin in each of 2027-2029 moves base 2029 EPS by about $0.36 and value by about $1.14 at a fixed exit multiple; the larger effect is through the ROE and P/B the margin supports"
+    },
+    {
+      "event": "Green Brick Mortgage expands to The Providence Group in Atlanta",
+      "timing": "Possibly 2027 (Q3 2026 call)",
+      "date": null,
+      "kind": "soft",
+      "what_it_proves": "Whether financial services can reach the $35M pretax the base assumes by 2029 (9M 2026: $15.6M)",
+      "value_impact": "About $0.28 of 2029 EPS between base ($35M pretax) and bear ($20M)"
+    },
+    {
+      "event": "Repayment of $62.5M of senior notes due in 2027 (February and August) and use of the $132.7M remaining buyback authorization",
+      "timing": "2027",
+      "date": null,
+      "kind": "soft",
+      "what_it_proves": "Whether capital goes to buybacks below book multiples of 1.2x or to land",
+      "value_impact": "At about $62 a share, $60M a year adds about $0.38 to base 2029 EPS but only 0.2% to 2029 book per share; buybacks below about 1.0x book would add more"
+    }
+  ],
+  "premortem": [
+    {
+      "reason": "Texas oversupply, not rates: land-banked builders with high option costs keep cutting prices in DFW, Austin and Houston, incentives rise to 13-14%, base prices fall on existing inventory, and GRBK's gross margin falls to the low 20s with impairments on the 3,800 lots of land held for future development and the new Austin and Houston communities.",
+      "signal": "Quarterly homebuilding gross margin below 26% in Q4 2026 or Q1 2027; incentives on closings above 12%; any impairment above $10M in a quarter"
+    },
+    {
+      "reason": "Trophy's first-time buyers stop qualifying: rates stay above 7%, financing-related cancellations rise and Trophy, now 60% of deliveries, can only hold pace by buying down rates further, so ASP keeps falling below $430K while costs do not.",
+      "signal": "Cancellation rate above 11%; ASP of homes delivered below $435K in 1H27; monthly absorption below 2.6 per community"
+    },
+    {
+      "reason": "The land-heavy balance sheet traps capital: land and development spend stays near $780M a year while earnings fall, operating cash flow stays near zero (9M 2026: -$5.1M), debt to capital rises toward the 20% target, buybacks stop and ROE settles near 7%, so the market values GRBK at 0.8x book like CCS.",
+      "signal": "Net homebuilding debt to capital above 15%; 2027 land spend plan above $700M; no buybacks in two consecutive quarters"
+    },
+    {
+      "reason": "Controls and succession: the material weakness behind the April 2026 restatement (the 10-K/A concluded internal control was not effective at December 31, 2025) recurs in another account, or the co-CEO transition ends with the founder's departure, and the discount to book widens.",
+      "signal": "A new material weakness or another 8-K Item 4.02; the FY2026 10-K auditor opinion on internal control; a change in Jim Brickman's role"
+    },
+    {
+      "reason": "Construction costs rise: immigration enforcement removes framing, masonry and drywall labor in Austin and Dallas, cycle times (116 days) lengthen and stick-and-brick costs rise faster than prices.",
+      "signal": "Average construction cycle above 130 days; management citing labor cost pressure as a margin driver in 2027"
+    }
+  ],
+  "kill_criteria": [
+    {
+      "condition": "Homebuilding gross margin below 25.0% in any quarter of 2027",
+      "check_by": "2028-03-31",
+      "status": "open",
+      "note": null
+    },
+    {
+      "condition": "Inventory impairments totaling more than $50M in calendar 2027",
+      "check_by": "2028-03-31",
+      "status": "open",
+      "note": null
+    },
+    {
+      "condition": "Net homebuilding debt to total capital above 20% at any quarter-end through December 31, 2027",
+      "check_by": "2028-03-31",
+      "status": "open",
+      "note": null
+    }
+  ],
+  "claims": [
+    {
+      "id": "fy26-eps-560",
+      "claim": "Green Brick reports FY2026 diluted EPS attributable to common of at least $5.60.",
+      "probability": 0.65,
+      "resolve_by": "2027-03-31"
+    },
+    {
+      "id": "q4-26-gm-27",
+      "claim": "Green Brick reports a Q4 2026 homebuilding gross margin of at least 27.0%.",
+      "probability": 0.6,
+      "resolve_by": "2027-03-31"
+    },
+    {
+      "id": "fy27-deliv-3900",
+      "claim": "Green Brick delivers at least 3,900 new homes in calendar 2027.",
+      "probability": 0.55,
+      "resolve_by": "2028-03-31"
+    },
+    {
+      "id": "bvps-end27-50",
+      "claim": "Green Brick's common book value per share (Green Brick stockholders' equity less preferred stock, divided by common shares outstanding) is at least $50.00 at December 31, 2027.",
+      "probability": 0.7,
+      "resolve_by": "2028-03-31"
+    },
+    {
+      "id": "grbk-above-5605-end27",
+      "claim": "GRBK closes 2027 (last trading day) above $56.05, the price of this call.",
+      "probability": 0.55,
+      "resolve_by": "2028-01-15"
+    }
+  ],
+  "resolutions": [],
+  "change_my_mind": [
+    "Toward Own: a price at or below about $46 at these weights (15% a year)",
+    "Toward Own: a Q4 2026 or Q1 2027 gross margin of 28% or more with incentives below 9% and orders up year on year; at 25/50/25 the value is $72.75 (9.1% a year), so this alone does not reach Own without a lower price",
+    "Toward Avoid: a price above about $70, or a quarterly gross margin below 25% (the bear's $46.80 becomes the anchor)",
+    "Toward Avoid: 40/45/15 after a weak spring 2027 gives $65.94 (5.6% a year); an impairment above $50M or debt to capital above 20% fires a kill criterion"
+  ],
+  "base_rate": {
+    "reference_class": "SEC XBRL filers with $1.5B-$3B starting revenue, 5-year revenue CAGR, 2009-2025 (scenario rates are 2026-2029 three-year CAGRs on FY2026e revenue of $1,854M)",
+    "source": "library/BASE_RATES.md",
+    "metric": "revenue_cagr",
+    "base_case_percentile": 42
+  },
+  "update": null,
+  "next_review": "2027-02-25",
+  "next_review_trigger": "Q4 and FY2026 results (last year's 8-K Item 2.02 was February 25, 2026); earlier if an impairment, an 8-K Item 4.02 or a management change is filed",
+  "artifacts": {
+    "report": {
+      "path": "research/GRBK.md",
+      "commit": null
+    },
+    "model": {
+      "path": "models/GRBK/2026-12-07.xlsx",
+      "commit": null
+    },
+    "build_script": {
+      "path": "models/_build_GRBK.py",
+      "commit": null
+    },
+    "projection": {
+      "path": "projections/GRBK.md",
+      "commit": null
+    }
+  },
+  "evidence": {},
+  "notes": [
+    "FY2026 starts at revenue of $1,853.8M (9M $1,407.7M plus a Q4 estimate of $446.1M: 980 deliveries at $444K, financial services $11M) and EPS of $5.67 (9M $4.44 plus Q4 $1.23 at a 27.5% gross margin and $52M of SG&A), against consensus of $5.79 and $1.86B; the Q3 call said Q4 ASP 'could slightly move down'.",
+    "All revenue is on the restated basis (closing-cost incentives as a revenue reduction; 8-K Item 4.02 of April 29, 2026). The restatement cut FY2025 residential revenue from $2,091.5M to $2,033.0M and raised gross margin from 30.5% to 31.4%; gross profit, net income, EPS, cash flow and equity did not change.",
+    "Book value: common equity is Green Brick stockholders' equity ($2,018.2M at September 30, 2026) less the $47.6M carrying value of the Series A preferred ($50.0M liquidation preference, 5.75%, $2.875M a year of dividends), over 42.743M common shares: $46.10, as the company reports. Redeemable ($56.3M) and other ($18.8M) noncontrolling interests sit outside it.",
+    "Exit multiples: capital.multiples gives GRBK's own ten-year P/E bands of 6.0x (p10), 7.8x (p25), 9.0x (median), 11.2x (p75) on GAAP EPS, and the P/B history printed by models/_build_GRBK.py (monthly closes over common equity per share as filed) of 1.00x (p10), 1.16x (p25), 1.44x (median), 1.73x (p75), 1.92x (p90); 1.24x at the November 2026 month-end close on September book, and 1.19x at $56.05 on the year-end 2026 estimate of $47.20. The base's 10.3x implied P/E is above GRBK's 9.0x median P/E because that band was set mostly at 20%+ ROE in 2021-2025; in 2018-2019, at about 11-12% ROE, the stock traded at 0.81-1.40x book (about 1.0x median). SIC 1531 peers captured for this call: DHI 1.76x book (median 1.89x), CCS 0.58x (median 0.99x); LGIH's P/B history is not meaningful in the computed series. Peer P/E median 13.1x trailing.",
+    "Cash flow (net debt path only) is net income to common times 1.0 / 0.65 / 0.5 in bear / base / bull: the bear cuts land spend, the base and bull reinvest more. FY2025 operating cash flow was $213.2M on $313.2M of net income; 9M 2026 was -$5.1M with inventory up $238.3M. The value does not depend on this path because there is no common dividend; it decides whether buybacks are affordable.",
+    "Sensitivities (printed by the build script): base exit P/B 0.9x $57.78, 1.0x $64.20, 1.3x $83.45, 1.45x $93.08; the base equals today's price at 0.87x; weights 40/45/15 $65.94 (5.6% a year), 35/50/15 $67.13 (6.2%), 25/50/25 $72.75 (9.1%). The weighted value implies 15% a year from about $45.99.",
+    "The December 7, 2026 close of $54.87 (a 52-week low; StockAnalysis) was not yet in data/prices/GRBK.csv when the call was written; the call uses the December 4 close of $56.05. At $54.87 the weighted value implies 8.4% a year.",
+    "StockAnalysis has no forecast page for GRBK (HTTP 404) and lists no analyst targets; consensus comes from GNG Research. Peers captured for this call: DHI, MTH, LGIH and CCS monthly and daily prices and SEC facts.",
+    "Ownership: David Einhorn's DME entities beneficially own 9,467,383 shares, 22.3% (Schedule 13D/A of October 30, 2026, filed only to update the percentage). The FY2025 10-K/A (May 11, 2026) reported a material weakness: risk assessment did not catch that closing-cost incentives, immaterial when ASC 606 was adopted, became material from 2023. The Q3 2026 10-Q concluded disclosure controls were effective at September 30, 2026.",
+    "Bear exit multiple sensitivity (from the independent review): a justified P/B of (ROE - g) / (k - g) at 7.1% ROE, 10% cost of equity and 4% growth is about 0.52x. Bear at 0.70x: $38.53, weighted $67.46 (6.4% a year, Own below about $44.35); at CCS's 0.58x: $31.93, weighted $65.48 (5.3% a year). Watch in both."
+  ],
+  "review": {
+    "reviewer": "agent:reviewing-research",
+    "date": "2026-12-08",
+    "scores": {
+      "evidence": 4,
+      "valuation": 3,
+      "variant_view": 3,
+      "risk": 4,
+      "calibration": 4
+    },
+    "low_score_reasons": [
+      "valuation: The exit multiples do not follow the ROE-to-P/B rule the report itself uses in research/GRBK.md section 7 (10% cost of equity, 4% growth), which gives 0.52x for the bear's 7.1% 2029 ROE rather than 0.85x and 1.82x for the bull's 14.9% rather than 1.50x; at Century Communities' current 0.58x the bear is $31.93, not $46.80, and the weighted value is $65.48 (5.3% a year), so the bear multiple and the Own trigger near $46 rest on an unexplained choice, and the 30/50/20 weights are asserted rather than derived.",
+      "variant_view: The call matches the Street's three Holds, is below consensus on 2027 EPS ($5.17 vs $5.57) yet keeps a neutral bias, and its one checkable disagreement, claim bvps-end27-50 at 0.70, tests book compounding that nobody disputes (base end-2027 BVPS $51.93 against the $50.00 threshold) rather than a market belief such as the exit multiple or where the margin bottoms."
+    ],
+    "grade": "B",
+    "counter_case": "The bear case is not bearish enough, and the neutral bias ignores the direction of every forward indicator. By the report's own justified-P/B rule, a builder earning 7.1% on equity is worth about 0.5x book, and Century Communities already trades at 0.58x; that puts the bear at about $32 and the weighted value near $65 (5% a year), with a 30% chance of losing more than 40%. Meanwhile 2026 consensus EPS fell from $6.14 to $5.79 in six weeks, new-order incentives (11%) run above closings (9.9%), backlog value is down 17%, and the stock's P/B has slid from 1.71x in February to 1.24x in November. The 7.7% a year depends entirely on retained earnings going into land at $780M a year with nine-month operating cash flow of -$5.1M, and that book is worth book only if 2021-2024 land holds its value in a Texas glut; this is a Watch with a negative bias, and the Own trigger belongs nearer $40 than $46.",
+    "response": "Fixed: the margin sensitivity (100 bps across 2027-2029 is about $1.14 of base value and $0.36 of 2029 EPS at a fixed multiple, not $1.50 and $0.50), the buyback effect (about $0.38 of 2029 EPS but 0.2% of book per share, not 2%), financial services ($0.28 of 2029 EPS, not $0.40), the restated 2024 residential gross margin (34.4%), the bear's 2029 SG&A (12.3%), the 2026 earnings decline (about 20% on our estimate, 17% for nine months), absorption (-2% y/y) and the stale Q4 EPS note in the build script ($1.23). Added the bear-multiple sensitivity to the report and notes: at 0.70x the weighted value is $67.46 (6.4% a year), at CCS's 0.58x $65.48 (5.3%); Watch either way. Not accepted: a lower bear multiple or a negative bias. The justified-P/B rule assumes the 7.1% ROE is permanent, but the bear's 2029 return follows $120M of impairments, its remaining book is mostly land at pre-2023 cost with net cash, and GRBK's lowest month-end P/B in ten years was about 0.8x (December 2018); CCS's 0.58x is below its own ten-year 10th percentile and reflects a land-light, lower-margin book. The negative forward indicators are already in the base, which is 7% below the Street on 2027 EPS. The bvps claim stays because a 1.0x-1.2x book multiple is only cheap if book keeps compounding, and Q4 gross margin (q4-26-gm-27, 0.60) and FY2026 EPS (fy26-eps-560, 0.65) test where the margin bottoms."
+  }
+}

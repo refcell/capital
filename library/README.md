@@ -2,7 +2,7 @@
 
 # Coverage library
 
-115 companies, 154 dated calls. Every number comes from `data/`, which is captured once per research run and never re-fetched. Prices are marked through 2026-12-03.
+116 companies, 155 dated calls. Every number comes from `data/`, which is captured once per research run and never re-fetched. Prices are marked through 2026-12-04.
 
 Pages: [Scorecard](SCORECARD.md) · [Calendar](CALENDAR.md) · [Base rates](BASE_RATES.md) · [Multiples](MULTIPLES.md)
 
@@ -13,7 +13,7 @@ The rule rating is derived from each call's fair value versus its price, annuali
 | Rating | Definition | Latest calls (rule) | Latest calls (published stance) |
 |---|---|---:|---:|
 | Own | Expected annualized return of at least 15% over 3 years; maps to Buy. | 15 | 2 |
-| Watch | Expected annualized return from 0% to 15% over 3 years; maps to Hold. | 79 | 108 |
+| Watch | Expected annualized return from 0% to 15% over 3 years; maps to Hold. | 80 | 109 |
 | Avoid | Expected annualized return below 0% over 3 years; maps to Sell. | 18 | 4 |
 | Other | Pass, needs more work, unstated, or no fair value | 3 | 1 |
 
@@ -65,6 +65,7 @@ Status comes from `data/coverage.csv`: active names get an update after every ea
 | [GENI](GENI.md) | Genius Sports Limited | Communication Services | active | 2026-08-04 | 1 | Watch | Own | $8.08 | $36.65 | +65.5% | -23.3% | -21.1% |
 | [GNW](GNW.md) | Genworth Financial, Inc. | Financial Services | active | 2026-07-15 | 1 | Watch | Watch | $9.74 | $12.01 | +7.2% | -10.8% | -10.4% |
 | [GPI](GPI.md) | Group 1 Automotive, Inc. | Consumer Cyclical | active | 2026-07-06 | 1 | Watch (positive) | Own | $296.81 | $479.00 | +17.3% | -10.8% | -10.9% |
+| [GRBK](GRBK.md) | Green Brick Partners, Inc. | Consumer Cyclical | active | 2026-12-07 | 1 | Watch | Watch | $56.05 | $69.94 | +7.7% | — | — |
 | [GTLB](GTLB.md) | GitLab Inc. | DevSecOps | active | 2026-05-24 | 2 | Watch | Watch | $26.73 | $38.00 | +12.4% | +76.3% | +74.8% |
 | [HIMS](HIMS.md) | Hims & Hers Health, Inc. | Consumer health, telehealth, digital pharmacy | active | 2026-11-11 | 4 | Avoid (negative) | Avoid | $19.13 | $16.92 | -4.0% | — | — |
 | [HOOD](HOOD.md) | Robinhood Markets, Inc. | Retail brokerage | active | 2026-05-24 | 2 | Watch | Avoid | $73.64 | $60.00 | -6.6% | +13.1% | +11.7% |

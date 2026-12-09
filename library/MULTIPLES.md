@@ -50,6 +50,7 @@ Point in time: each month uses the as-traded close and SEC facts filed by the mo
 | [GENI](GENI.md) | Services-Miscellaneous Amusement & Recreation | — | — | — | 0.1–0.3x | — | — | — |
 | [GNW](GNW.md) | Life Insurance | 59.3x | 3.0–16.3x | 0.5x | 0.4–0.5x | 88.5x | 5.0–83.1x | SIC 63xx, 2 names: 0.7x, 17.8x |
 | [GPI](GPI.md) | Retail-Auto Dealers & Gasoline Stations | 8.2x | 5.8–11.5x | 0.1x | 0.1–0.2x | 2.9x | 3.5–5.3x | — |
+| [GRBK](GRBK.md) | Operative Builders | 8.0x | 7.8–11.2x | 1.4x | 1.0–1.5x | 39.6x | 11.1–42.3x | SIC 1531, 3 names: 1.1x, 13.1x |
 | [GTLB](GTLB.md) | Services-Prepackaged Software | — | — | 7.3x | 8.6–15.8x | — | — | SIC 7372, 10 names: 5.1x, 52.9x |
 | [HIMS](HIMS.md) | Services-Offices & Clinics of  Doctors of  Medicine | — | 56.1–84.8x | 1.3x | 2.3–4.4x | — | 77.5–167.6x | SIC 80xx, 3 names: 0.3x, — |
 | [HOOD](HOOD.md) | Security Brokers, Dealers & Flotation Companies | 38.3x | 38.3–64.6x | 14.3x | 2.0–16.0x | — | — | SIC 62xx, 5 names: 4.3x, 23.9x |
