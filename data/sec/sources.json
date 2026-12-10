@@ -24,6 +24,11 @@
     "fetched_at": "2026-11-11T03:39:31+00:00",
     "sha256": "abae7418e15d9b07d59e7a5140b06b6a7e959fee9035899b7b5c13f31dbe7ede"
   },
+  "facts/AGCO": {
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000880266.json",
+    "fetched_at": "2026-12-10T03:03:32+00:00",
+    "sha256": "28c4ed33cfcab3eccac9860e24c1dac5c5293bb182c7694216312d68506d1244"
+  },
   "facts/APP": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001751008.json",
     "fetched_at": "2026-11-11T03:39:31+00:00",
@@ -743,6 +748,11 @@
     "url": "https://data.sec.gov/submissions/CIK0000769218.json",
     "fetched_at": "2026-11-11T03:39:30+00:00",
     "sha256": "9142037ab76828d73327c089ee127a05b5cd008a59dc821fe3cb6d2e88d93016"
+  },
+  "submissions/AGCO": {
+    "url": "https://data.sec.gov/submissions/CIK0000880266.json",
+    "fetched_at": "2026-12-10T03:03:32+00:00",
+    "sha256": "159bb02f02e3a109dff75793872d2c53d7e8ee4c684814462097a39171eae13b"
   },
   "submissions/APP": {
     "url": "https://data.sec.gov/submissions/CIK0001751008.json",
