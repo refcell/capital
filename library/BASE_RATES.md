@@ -22,11 +22,12 @@ Caveats: SEC `frames` values are the latest filed, so these are restated figures
 
 Each latest call's scenario revenue CAGR, placed in the distribution for its starting revenue (TTM revenue as filed on the call date). Percentile = share of history at or below the forecast.
 
-Across 55 calls, the median base case sits at the 69th percentile; 24 of 55 base cases are above the 75th percentile and 18 of 55 bull cases are above the 90th.
+Across 56 calls, the median base case sits at the 68th percentile; 24 of 56 base cases are above the 75th percentile and 18 of 56 bull cases are above the 90th.
 
 | Call | Starting revenue | Bucket | Bear CAGR (pct) | Base CAGR (pct) | Bull CAGR (pct) |
 |---|---:|---|---:|---:|---:|
 | [A/2026-08-28](A.md) | $7.23B | $6B–$12B | +2.0% (37) | +4.0% (50) | +6.5% (65) |
+| [AGCO/2026-12-09](AGCO.md) | $10.14B | $6B–$12B | +1.0% (32) | +6.0% (62) | +9.3% (78) |
 | [AVGO/2026-09-05](AVGO.md) | $75.47B | Over $50B | +8.0% (74) | +13.0% (92) | +18.0% (97) |
 | [BE/2026-07-08](BE.md) | $2.45B | $1.5B–$3B | +22.5% (96) | +36.3% (99) | +49.0% (99) |
 | [BOX/2026-10-30](BOX.md) | $1.23B | $700M–$1.5B | +6.0% (52) | +10.0% (69) | +13.0% (79) |

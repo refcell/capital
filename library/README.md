@@ -2,7 +2,7 @@
 
 # Coverage library
 
-116 companies, 155 dated calls. Every number comes from `data/`, which is captured once per research run and never re-fetched. Prices are marked through 2026-12-04.
+117 companies, 156 dated calls. Every number comes from `data/`, which is captured once per research run and never re-fetched. Prices are marked through 2026-12-08.
 
 Pages: [Scorecard](SCORECARD.md) · [Calendar](CALENDAR.md) · [Base rates](BASE_RATES.md) · [Multiples](MULTIPLES.md)
 
@@ -13,7 +13,7 @@ The rule rating is derived from each call's fair value versus its price, annuali
 | Rating | Definition | Latest calls (rule) | Latest calls (published stance) |
 |---|---|---:|---:|
 | Own | Expected annualized return of at least 15% over 3 years; maps to Buy. | 15 | 2 |
-| Watch | Expected annualized return from 0% to 15% over 3 years; maps to Hold. | 80 | 109 |
+| Watch | Expected annualized return from 0% to 15% over 3 years; maps to Hold. | 81 | 110 |
 | Avoid | Expected annualized return below 0% over 3 years; maps to Sell. | 18 | 4 |
 | Other | Pass, needs more work, unstated, or no fair value | 3 | 1 |
 
@@ -28,6 +28,7 @@ Status comes from `data/coverage.csv`: active names get an update after every ea
 | [ACI](ACI.md) | Albertsons Companies, Inc. | Consumer Defensive | active | 2026-06-21 | 1 | Watch (negative) | Own | $13.45 | $24.79 | +22.6% | -1.4% | -2.4% |
 | [ACM](ACM.md) | AECOM | Industrials | active | 2026-08-18 | 1 | Watch | Watch | $61.72 | $85.77 | +11.6% | +15.0% | +17.1% |
 | [AEG](AEG.md) | Aegon Ltd. | Financial Services | active | 2026-08-03 | 1 | Watch | Watch | $9.46 | $10.09 | +2.2% | -6.3% | -5.5% |
+| [AGCO](AGCO.md) | AGCO Corporation | Industrials | active | 2026-12-09 | 1 | Watch | Watch | $97.66 | $121.84 | +7.7% | — | — |
 | [APP](APP.md) | AppLovin Corporation | Communication Services — Advertising Agencies | active | 2026-08-06 | 1 | Watch | Own | $335.67 | $780.17 | +32.5% | +22.1% | +24.0% |
 | [AVGO](AVGO.md) | Broadcom Inc. | Technology | active | 2026-09-05 | 1 | Watch (positive) | Watch | $357.90 | $429.00 | +6.2% | -7.1% | -4.7% |
 | [BANC](BANC.md) | Banc of California, Inc. | Financial Services | active | 2026-07-27 | 1 | Watch | Watch | $20.79 | $28.44 | +11.0% | -12.9% | -14.6% |
