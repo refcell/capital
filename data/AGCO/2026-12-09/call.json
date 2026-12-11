@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "ticker": "AGCO",
+  "exchange": "NYSE",
+  "company": "AGCO Corporation",
+  "sector": "Industrials / farm machinery (tractors, combines, hay and forage, application equipment, replacement parts and PTx precision agriculture; brands Fendt, Massey Ferguson, Valtra and PTx)",
+  "date": "2026-12-09",
+  "origin": "run",
+  "prior_call": null,
+  "research_status": "initial",
+  "research_status_text": "Initial, written on December 9, 2026 with the stock at a 52-week low ($97.66 close on December 8), six weeks after Q3 2026 results and another cut to 2026 guidance",
+  "stance": "watch",
+  "bias": "neutral",
+  "stance_text": "Watch, neutral bias; fair value $121.84 at end-2029 (7.7% a year from $97.66). AGCO is earning about $5.50 a share at what management calls the weakest industry in more than a decade (about 83% of mid-cycle), and a base case that only gets the adjusted operating margin back to 10.3% by 2029, still below 2023's 11.8% reported and the 14-15% mid-cycle target, is worth $134; the bear case of a downturn that runs through 2028 is worth $72. At a 10% required return the price already pays for 2029 adjusted EPS of about $11, close to the base case, so the margin of safety sits in the price, not the recovery. Own below about $80, Avoid above about $122",
+  "rating_override_reason": null,
+  "primary_lens": "pe",
+  "lens_text": "Value at December 31, 2029: 2029 adjusted diluted EPS (AGCO's non-GAAP measure, the basis of guidance and consensus) times an exit P/E (bear 12.0x, base 11.5x, bull 10.0x, lower as earnings sit closer to a cyclical high), plus dividends paid 2027-2029; undiscounted; cross-checked against implied EV to adjusted operating income (8.6x / 7.9x / 6.9x, with 2029 net debt and the PTx Trimble redeemable interest)",
+  "price": {
+    "value": 97.66,
+    "currency": "USD",
+    "date": "2026-12-08"
+  },
+  "scenarios": {
+    "bear": {
+      "value": 72.16,
+      "weight": 0.3,
+      "revenue_cagr": 0.01,
+      "basis": "The downturn runs through 2028: Europe stays near 85-90% of mid-cycle after the 2026 drought, Brazil credit stays tight and AGCO underproduces in Latin America, North American large ag stays flat. Revenue -3% / +2% / +4% from $9.9B (2026e) to $10.19B in 2029; adjusted operating margin 5.9% / 6.3% / 7.0% (2026e 7.0%), with $35M of 2026 IEEPA tariff refunds not repeating and $40M of extra under-absorption in 2027 against $40M of cost-saving carryover; 25-30% incremental margins; below-the-line drag $205M; 32% tax (guided 31-33%); affiliate income and NCI add-back $30M a year (Q3 2026 run rate after the April finance-JV sale: about $35M). Buybacks $100M a year at about $66, the case's own price path. 2029 adjusted EPS $5.71 x 12.0x (below AGCO's ten-year median P/E of 15.4x; CNH's median is 12.3x) = $68.56 plus $3.60 of dividends at the current $1.20 = $72.16"
+    },
+    "base": {
+      "value": 133.83,
+      "weight": 0.5,
+      "revenue_cagr": 0.06,
+      "basis": "A slow recovery from the trough: management expects 2027 production close to retail in North America and Europe, the North American early-order program is up high teens, and European dealer stock is below target. Revenue +3% / +8% / +7% to $11.78B in 2029 (2023: $14.41B, 2022: $12.65B); 25-28% incremental margins plus $40M of 2027 cost-saving carryover less the $35M of 2026 tariff refunds give an adjusted operating margin of 7.6% / 9.1% / 10.3% (2023 reported 11.8%; the 2029 mid-cycle target is 14-15%); drag $195M; tax 32% (guide midpoint); affiliate income and NCI add-back $35M a year (Q3 2026 run rate). Buybacks $250M a year at about $118, inside the case's own 2027-2029 price path ($98-130), take diluted shares to 64.4M. 2027 adjusted EPS $6.27 (consensus $7.14), 2029 $11.32 x 11.5x = $130.23 plus $3.60 of dividends at the current $1.20 = $133.83; implied EV/adjusted operating income 7.9x against an own ten-year median EV/EBIT of 12.4x"
+    },
+    "bull": {
+      "value": 166.39,
+      "weight": 0.2,
+      "revenue_cagr": 0.093,
+      "basis": "A normal replacement cycle: the global tractor fleet, at its oldest average age in about two decades, and Europe's, the oldest since AGCO began tracking it, are replaced as grain prices and rates ease, Europe returns to mid-cycle and PTx retrofit grows. Revenue +7% / +11% / +10% to $12.93B in 2029; incremental margins 30-32% give 8.6% / 10.9% / 12.8%, still below the 14-15% mid-cycle target; tax 31%, the bottom of the guided range; affiliate income and NCI add-back $40M; buybacks $300M a year at about $145, the case's own price path. 2029 adjusted EPS $16.28 (2023 GAAP EPS $15.63) x 10.0x, a near-peak multiple = $162.79 plus $3.60 of dividends at the current $1.20 = $166.39"
+    }
+  },
+  "fair_value": {
+    "value": 121.84,
+    "method": "weighted"
+  },
+  "horizon_years": 3,
+  "horizon_text": "Value at December 31, 2029 on 2029 adjusted EPS, undiscounted, plus dividends paid 2027-2029; 3.06 years after the 2026-12-08 price, annualized over the rule's 3 years (7.7% a year)",
+  "street": {
+    "target_mean": 124.33,
+    "target_median": 119.0,
+    "target_low": 97.0,
+    "target_high": 151.0,
+    "analysts": 16,
+    "rating_text": "Buy (S&P Global: 5 Strong Buy, 2 Buy, 7 Hold, 1 Sell, 1 Strong Sell). Recent: Jefferies Buy $145 (December 8, 2026), Bernstein Hold $99 (December 2), Barclays Sell $97 (November 12), D.A. Davidson Buy $151 (November 9), Morgan Stanley Sell $113 (November 4)",
+    "as_of": "2026-12-08",
+    "source": "StockAnalysis forecast page (S&P Global Market Intelligence and TipRanks), sources/stockanalysis-forecast-2026-12-08.txt"
+  },
+  "deviation_from_street": {
+    "pct": -2.0,
+    "reason": "Our $121.84 is an end-2029 value against the Street's 12-month $124.33, so the two are close only by coincidence of horizon and level: we are below consensus on 2027 (adjusted EPS $6.27 against $7.14, revenue $10.20B against $10.43B) because 2026 included about $35M of IEEPA tariff refunds that do not repeat, affiliate income fell after the April 2026 finance-JV sale and management expects to underproduce in Latin America, and we value 2029 earnings at 11.5x rather than the 17.8x the stock pays for 2026's trough earnings."
+  },
+  "thesis": "AGCO earns about $5.50 of adjusted EPS in 2026 (guided October 29, cut from $5.50-6.00 in February) with the global industry at about 83% of mid-cycle, which management calls the weakest demand in more than a decade and below the last trough. The company that reaches this trough is different from the last one: the Grain & Protein business is sold, PTx Trimble is owned, Fendt is gaining share in North America, about $200M of structural cost is out, the share count is down 5% since year-end 2025 through $402M of buybacks, and the adjusted operating margin is holding at about 7% against roughly 4% at the 2016 trough. The call values 2029 adjusted EPS at 10.0-12.0x. A base case that only takes the margin back to 10.3% by 2029 earns $11.32 and is worth $134 with dividends; a downturn that runs through 2028 earns $5.71 and is worth $72. $72.16 / $133.83 / $166.39 at 30/50/20 gives $121.84, 7.7% a year from $97.66: Watch, neutral bias. With no return required the price implies 2029 adjusted EPS of about $8.18 at 11.5x (a 7.8% margin on base revenue), but at a 10% required return it needs about $10.99 (a 10.1% margin), most of the base case, so Own starts only below about $80.",
+  "consensus_view": "Sixteen analysts rate AGCO Buy on balance (7 Buy or Strong Buy, 7 Hold, 2 Sell) with a $124.33 mean target, and consensus adjusted EPS is $5.49 for 2026 on $9.94B and $7.14 for 2027 on $10.43B, a 30% earnings rebound on 5% more revenue (S&P Global via StockAnalysis, December 8). The stock has fallen from a $140.49 close on February 13, 2026 to $97.66 on December 8, a 52-week low, as 2026 guidance fell from $10.4-10.7B and $5.50-6.00 in February to $10.1-10.2B and $5.50-5.75 in July and $9.8-10.0B and about $5.50 in October, a European drought, a Brazilian credit squeeze and 6.1% of shares sold short. At 17.8x 2026 adjusted EPS and 13.7x consensus 2027, the market prices AGCO as though 2027 recovers on schedule but does not pay for the recovery beyond it.",
+  "variant_view": "We are below the Street on 2027 (adjusted EPS $6.27 against $7.14, revenue $10.20B against $10.43B) and roughly in line with the market on 2029. The 2027 gap is mechanical: 2026 includes about $35M of IEEPA tariff refunds the outlook says will not repeat, affiliate income dropped to about $35M a year after the April 2026 finance-JV sale, and management expects to underproduce in Latin America, where dealer stock rose to nearly five months against a three-month target. On 2029, at a 10% required return the $97.66 price already discounts adjusted EPS of about $10.99, a 10.1% adjusted operating margin on our base revenue, against our base of 10.3%; the market is paying for the recovery we expect and not for a return to the 14-15% mid-cycle target. Our disagreement is narrower than a bull's: we think 2027 guidance comes in below the $7.14 consensus (claim fy27-guide-below-consensus at 0.70; fy27-guide-eps-650 at 0.40) while the 2029 recovery still arrives, which would give a better entry below $80. Checkable: AGCO's 2027 adjusted operating margin of at least 7.5% (claim fy27-adj-margin-75, 0.55) shows the recovery has started from a 7.0% trough.",
+  "why_opportunity": [
+    "analytical"
+  ],
+  "edge": null,
+  "catalysts": [
+    {
+      "event": "Q4 and FY2026 results with 2027 guidance (net sales, adjusted operating margin, adjusted EPS, production, pricing)",
+      "timing": "About February 4, 2027 (last year February 5, 2026)",
+      "date": "2027-02-04",
+      "kind": "hard",
+      "what_it_proves": "Whether 2027 is guided as a recovery year: net sales above $10.0B, an adjusted operating margin of 7.5% or more and adjusted EPS of $6.50 or more, and whether Q4 working capital released enough cash to meet the 75-100% free cash flow conversion target",
+      "value_impact": "An initial guide midpoint below $6.00 moves 10 points of weight from base to bear (about -$6.2 of fair value); a guide of $7.00 or more with pricing of 2% or more moves 10 points from base to bull (about +$3.3)"
+    },
+    {
+      "event": "Q1 2027 results covering the European and North American spring",
+      "timing": "About May 4, 2027",
+      "date": "2027-05-04",
+      "kind": "hard",
+      "what_it_proves": "Whether Western European tractor retail recovers from the 2026 drought (Q3 2026: -9%) and whether Latin American dealer stock falls from five months toward three",
+      "value_impact": "Each point of 2027 adjusted operating margin is about $100M of operating income and about $1.00 of 2027 adjusted EPS"
+    },
+    {
+      "event": "European farm-income support and the 2027 harvest",
+      "timing": "2027",
+      "date": null,
+      "kind": "soft",
+      "what_it_proves": "Whether Europe, about 67% of 2025 net sales ($6,736.7M of $10,082.0M) and $656.5M of the $578.7M of 9M 2026 segment income, returns toward mid-cycle (management: Europe at 87% against a normal 90-110% range)",
+      "value_impact": "Most of the $62 a share between the bear ($72.16) and the base ($133.83) rests on Europe: base 2029 revenue is $1.6B above the bear and its margin 3.3 points higher"
+    },
+    {
+      "event": "Federal Circuit appeal of the IEEPA tariff refund order",
+      "timing": "2027",
+      "date": null,
+      "kind": "soft",
+      "what_it_proves": "Whether the $35M of refunds recognized in 2026 are kept and whether more follow",
+      "value_impact": "About $0.35 of after-tax EPS if repaid; the base already treats them as non-recurring"
+    },
+    {
+      "event": "The $290.4M PTx Trimble redeemable noncontrolling interest (Trimble's 15%), which the 10-Q says may require cash from 2027, and capital returns under the $383.1M remaining authorization",
+      "timing": "From 2027",
+      "date": null,
+      "kind": "soft",
+      "what_it_proves": "Whether cash goes to buying in Trimble's 15%, to buybacks below $100 or to debt",
+      "value_impact": "$250M of buybacks a year at about $118 retires about 2.1M shares (3.1%) a year; at $90 the same spend retires 4.0%"
+    }
+  ],
+  "premortem": [
+    {
+      "reason": "The downturn runs into 2029: Europe never recovers from the 2026 drought because grain prices stay near breakeven and input costs stay high, EU support goes to income rather than equipment, and AGCO's largest region (67% of 2025 sales, all of 9M 2026 segment profit) earns 8-10% instead of 14%; adjusted EPS stalls near $5-6 and the market pays 12x.",
+      "signal": "Western European industry tractor retail down again in 1H 2027; EME segment margin below 10% in Q1 or Q2 2027; a 2027 guide below $10.0B of net sales"
+    },
+    {
+      "reason": "Latin America turns into a credit event: Brazilian rural delinquencies and tight FINAME funding (10-11% taken up in three months against a normal 80%) push dealers into distress, AGCO underproduces through 2027 and writes down receivables, and the region's 9M 2026 operating loss of $55.3M doubles.",
+      "signal": "Latin American dealer stock above five months at Q4 2026 or Q1 2027; a Latin America segment loss for full-year 2027; a rise in the allowance for doubtful receivables"
+    },
+    {
+      "reason": "Price competition: Deere and CNH discount to clear their own dealer stock in North America and Europe, AGCO's 1.5-2.0% pricing turns negative, North American share gains reverse and dealer stock stays above seven months, so the recovery comes in volume but not margin.",
+      "signal": "2027 pricing guided at 1% or less; North American dealer inventory above seven months at year-end 2026; North America segment loss in 2027"
+    },
+    {
+      "reason": "PTx disappoints: retrofit and OEM sales fall as PTx Trimble's former OEM customers source elsewhere, the $2.0B precision ag target slips past 2029, Trimble's 15% interest is redeemed for cash from 2027, and the $1,881.1M of goodwill takes an impairment.",
+      "signal": "A goodwill or intangible impairment; PTx sales decline in 2027; cash paid to redeem the PTx Trimble noncontrolling interest"
+    },
+    {
+      "reason": "Capital allocation at the wrong price: AGCO keeps buying back stock at $110-115 with borrowed money at the seasonal working-capital peak (net debt $2,261.7M at September 30, 2026 after $402M of buybacks), so a longer downturn leaves net debt near 2x EBITDA and stops buybacks just as the stock is cheapest.",
+      "signal": "Net debt above $1.8B at year-end 2026; FY2026 free cash flow below 75% of adjusted net income; no buybacks in 1H 2027"
+    }
+  ],
+  "kill_criteria": [
+    {
+      "condition": "Initial 2027 guidance for adjusted EPS with a midpoint below $5.50, i.e. no earnings recovery from the 2026 trough",
+      "check_by": "2027-02-28",
+      "status": "open",
+      "note": null
+    },
+    {
+      "condition": "FY2027 adjusted operating margin below 6.5%",
+      "check_by": "2028-03-31",
+      "status": "open",
+      "note": null
+    },
+    {
+      "condition": "Europe/Middle East segment operating margin below 10.0% for calendar 2027 (9M 2026: 14.2%)",
+      "check_by": "2028-03-31",
+      "status": "open",
+      "note": null
+    },
+    {
+      "condition": "Net debt above $2.0B at December 31, 2027",
+      "check_by": "2028-03-31",
+      "status": "open",
+      "note": null
+    }
+  ],
+  "claims": [
+    {
+      "id": "fy26-adj-eps-540",
+      "claim": "AGCO reports FY2026 adjusted diluted EPS of at least $5.40.",
+      "probability": 0.75,
+      "resolve_by": "2027-03-15"
+    },
+    {
+      "id": "fy27-guide-eps-650",
+      "claim": "AGCO's first FY2027 adjusted EPS guidance (with Q4 2026 results) has a midpoint of at least $6.50.",
+      "probability": 0.4,
+      "resolve_by": "2027-03-15"
+    },
+    {
+      "id": "fy27-guide-below-consensus",
+      "claim": "AGCO's first FY2027 adjusted EPS guidance (with Q4 2026 results) has a midpoint below $7.14, the S&P Global consensus on December 8, 2026.",
+      "probability": 0.7,
+      "resolve_by": "2027-03-15"
+    },
+    {
+      "id": "fy27-adj-margin-75",
+      "claim": "AGCO reports a FY2027 adjusted operating margin of at least 7.5%.",
+      "probability": 0.55,
+      "resolve_by": "2028-03-15"
+    },
+    {
+      "id": "fy27-sales-10b",
+      "claim": "AGCO reports FY2027 net sales of at least $10.0 billion.",
+      "probability": 0.65,
+      "resolve_by": "2028-03-15"
+    },
+    {
+      "id": "agco-above-9766-end27",
+      "claim": "AGCO closes 2027 (last trading day) above $97.66, the price of this call.",
+      "probability": 0.62,
+      "resolve_by": "2028-01-15"
+    }
+  ],
+  "resolutions": [],
+  "change_my_mind": [
+    "Toward Own: a price at or below about $80 at these weights (15% a year)",
+    "Toward Own: a 2027 guide of $7.00 or more of adjusted EPS with pricing of 2% or more and Europe guided up; at 20/50/30 the value is $131.26 (10.4% a year), so this alone does not reach Own without a lower price",
+    "Toward Avoid: a price above about $122, or a 2027 adjusted EPS guide below $5.50 (fires a kill criterion; the bear's $72.16 becomes the anchor)",
+    "Toward Avoid: 40/45/15 after a weak European spring gives $114.05 (5.3% a year); an EME margin below 10% or net debt above $2.0B at end-2027 fires a kill criterion"
+  ],
+  "base_rate": {
+    "reference_class": "SEC XBRL filers with $6B-$12B starting revenue, 5-year revenue CAGR, 2009-2025 (scenario rates are 2026-2029 three-year CAGRs on FY2026e revenue of $9,900M)",
+    "source": "library/BASE_RATES.md",
+    "metric": "revenue_cagr",
+    "base_case_percentile": 61
+  },
+  "update": null,
+  "next_review": "2027-02-05",
+  "next_review_trigger": "Q4 and FY2026 results with 2027 guidance (last year's 8-K Item 2.02 was February 5, 2026); earlier if an impairment, a guidance cut or a PTx Trimble redemption is filed",
+  "artifacts": {
+    "report": {
+      "path": "research/AGCO.md",
+      "commit": null
+    },
+    "model": {
+      "path": "models/AGCO/2026-12-09.xlsx",
+      "commit": null
+    },
+    "build_script": {
+      "path": "models/_build_AGCO.py",
+      "commit": null
+    },
+    "projection": {
+      "path": "projections/AGCO.md",
+      "commit": null
+    }
+  },
+  "evidence": {},
+  "notes": [
+    "FY2026 starts at net sales of $9,900M and adjusted EPS of $5.50, the midpoint and point of October 29 guidance (9M: $7,215.1M and $3.42, so Q4 implies about $2.68B and $2.08), adjusted operating margin about 7.0%, tax 31-33%. Consensus is $9.94B and $5.49.",
+    "All EPS in the scenarios is adjusted (non-GAAP). GAAP EPS runs about $0.95 below adjusted in 2026e, mostly PTx Trimble acquired-intangible amortization (9M 2026: $0.47) and restructuring ($0.32). FY2025 GAAP EPS of $9.75 includes the $251.9M TAFE stake gain and a $259.9M tax benefit; adjusted was $5.28.",
+    "Below-the-line drag (net interest plus other expense: receivables-sale discounts, FX and pension) is backed out of 2026 guidance at about $198M ($693M adjusted operating income, 32% tax, about $52M of 2026 affiliate income and NCI add-back, $5.50 on 70.6M diluted shares). The cases use $205M / $195M / $190M. From 2027 the cases carry affiliate income and NCI add-back of $30M / $35M / $40M: 9M 2026 was $32.1M plus $6.7M, but Q3 alone, after the April 2026 finance-JV sale, was $7.1M plus $1.7M, about $35M a year. Tax is 32% in bear and base and 31% in the bull, inside the 31-33% guide. Dividends are held at the current $1.20 a year; no source supports an increase.",
+    "Exit multiples: capital.multiples gives AGCO's own ten-year P/E bands of 7.9x (p10), 10.7x (p25), 15.4x (median), 25.5x (p75) on GAAP EPS, and EV/EBIT of 6.1x / 9.9x / 12.4x / 17.3x; today 24.3x GAAP P/E and 15.7x EV/EBIT on trailing figures. Named peers: Deere median P/E 20.6x (now 36.3x), CNH 12.3x (now 55.7x on trough earnings), Lindsay 33.1x. The exit P/Es (12.0x / 11.5x / 10.0x) sit below AGCO's own median because 2029 earnings in the base and bull are closer to a cyclical high than the 2016-2025 average; the bear's 12.0x is higher than the base's because its 2029 earnings are still near trough. SIC 3523 has only DE and LNN among captured names, so the tool's peer group falls back to unrelated SIC 35xx names (MIDD, NDSN, SPXC) and is not used.",
+    "Sensitivities (printed by the build script): base exit P/E 9x $105.52, 10x $116.85, 13x $150.82, 15x $173.47; with no required return the price implies 2029 adjusted EPS of $8.18 at 11.5x, a 7.8% adjusted operating margin on base revenue (9.0% on bear revenue), and at a 10% required return $10.99, a 10.1% margin; bear at 14x $83.58 (weighted $125.27), at 16x $95.01; weights 40/45/15 $114.05 (5.3% a year), 25/50/25 $126.55 (9.0%), 20/50/30 $131.26 (10.4%). The weighted value implies 15% a year from about $80.11.",
+    "Net debt was $2,261.7M at September 30, 2026, the seasonal working-capital peak ($536.1M short-term plus $2,140.7M long-term borrowings, less $415.1M cash; year-end 2025 $1,579.0M). Q4 free cash flow of about $720M (full-year target 75-100% of adjusted net income; 9M -$380.6M) gives about $1.56B at year-end 2026. The $290.4M PTx Trimble redeemable noncontrolling interest is added to EV, not net debt.",
+    "Ownership: TAFE held 12,150,152 shares at December 31, 2025 (about 17%), under a June 2025 Cooperation Agreement with permanent standstill, voting with the Board and pro-rata participation in buybacks (August 2026: 492,418 shares at $115.33). Short interest 4.21M shares, 7.37% of float (StockAnalysis, December 8).",
+    "Peers captured for this call: DE, CNH and LNN daily and monthly prices and SEC facts; TITN monthly prices and SEC facts."
+  ],
+  "review": {
+    "reviewer": "agent:reviewing-research",
+    "date": "2026-12-10",
+    "scores": {
+      "evidence": 4,
+      "valuation": 4,
+      "variant_view": 3,
+      "risk": 4,
+      "calibration": 4
+    },
+    "low_score_reasons": [
+      "variant_view: Once the revision says the call is 'roughly in line with the market on 2029', the only remaining disagreement is a 2027 guide below the $7.14 consensus, a timing call that says to wait for a better entry, so 'behavioral' as the reason the opportunity exists no longer holds, and the claim offered to test it (fy27-guide-eps-650 at 0.40) uses a $6.50 threshold rather than consensus."
+    ],
+    "grade": "B",
+    "counter_case": "The revision overcorrects toward neutral. The exit multiples are justified by saying 2029 earnings sit 'closer to a cyclical high', yet the base's 10.3% and the bull's 12.8% margins are both below management's 14-15% mid-cycle target, so 11.5x and 10.0x apply a peak discount to below-mid-cycle earnings. Those multiples sit near AGCO's own ten-year 25th-percentile P/E of 10.7x, well under its 15.4x median. At 13x the build script's base alone is worth $150.82 (15.6% a year), and with the bull at 12x the weighted value is about $136.85 (11.9% a year), which supports a positive bias at a 52-week low on trough earnings. The 10%-hurdle test calls the base 'paid for' only because it holds those low multiples fixed.",
+    "response": "Round two (grade B, valuation up to 4). Changed why_opportunity from behavioral to analytical: the remaining edge is the mechanical 2027 gap (non-repeating tariff refunds, lower affiliate income after the finance-JV sale, Latin American underproduction), and added claim fy27-guide-below-consensus (midpoint below $7.14, 0.70) so the disagreement is tested against consensus directly. Fixed the report's stale items: the market-missing paragraph now cites the 7.8% floor and 10.1% hurdle, the claims table shows 40% and the new claim, the consensus gap is 14%, the fleet wording matches the bull basis, the buyback multiple is 9.5-10x, the pitch says about $11, and the base buyback price is described as inside the case's $98-130 path rather than its average. On the counter-case we keep the multiples and the neutral bias. AGCO's 15.4x median P/E is on GAAP EPS across a decade dominated by depressed earnings, so it overstates the multiple on recovered adjusted EPS; Deere and CNH both trade on adjusted earnings that run above GAAP, and CNH's median is 12.3x. A 2029 base margin of 10.3% is roughly two-thirds of the way from trough to target, and the market historically pays below median for farm-equipment earnings at that point in an upswing. The sensitivity is published: 13x on the base gives $150.82, and the report shows the stock reaching Own only with higher multiples or a lower price, which is why the change_my_mind list names a price below about $80 rather than a rerating."
+  }
+}

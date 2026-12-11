@@ -139,6 +139,11 @@
     "fetched_at": "2026-11-11T03:39:44+00:00",
     "sha256": "4f2b4099952ac1e179fa542f6b7e740ac8beabab1993f499d158ce0f90412d58"
   },
+  "facts/CNH": {
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001567094.json",
+    "fetched_at": "2026-12-10T03:06:04+00:00",
+    "sha256": "dda46a989cb8d0016f2324c660569999f0460a6025f552f87673fdd1100b6c06"
+  },
   "facts/CNM": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001856525.json",
     "fetched_at": "2026-11-11T03:39:45+00:00",
@@ -173,6 +178,11 @@
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001829959.json",
     "fetched_at": "2026-11-11T03:39:49+00:00",
     "sha256": "69a1ba1956f3ad774f9f1a9fdcced7239a6d6503379bb298e3b8d6a84c983a00"
+  },
+  "facts/DE": {
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
+    "fetched_at": "2026-12-10T03:06:03+00:00",
+    "sha256": "b845478ca3e2c2a83471cfb92524b33d83ec47fd3c1c68614f3f2487f1606b6c"
   },
   "facts/DHI": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000882184.json",
@@ -368,6 +378,11 @@
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001580670.json",
     "fetched_at": "2026-12-08T03:05:29+00:00",
     "sha256": "6b1d607946067cb60ffb9af0ad037a73876807f3449ffe34848dfc1a410d0363"
+  },
+  "facts/LNN": {
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000836157.json",
+    "fetched_at": "2026-12-10T03:06:05+00:00",
+    "sha256": "d45f1d2799da61891356f4df870dcc0345258be9d5c0e380ecfe739c1080fb79"
   },
   "facts/LOPE": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001434588.json",
@@ -659,6 +674,11 @@
     "fetched_at": "2026-11-11T03:40:35+00:00",
     "sha256": "ab082572d3a56919195388227bee3de7b1a1b5e104fdf38dc36d77c52a4ef068"
   },
+  "facts/TITN": {
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001409171.json",
+    "fetched_at": "2026-12-10T03:06:05+00:00",
+    "sha256": "48c7c0737ced667f5f1922e6f525b1e67a2770d828adf227707b37a156e1dc5b"
+  },
   "facts/TLN": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001622536.json",
     "fetched_at": "2026-11-11T03:40:35+00:00",
@@ -864,6 +884,11 @@
     "fetched_at": "2026-11-11T03:39:44+00:00",
     "sha256": "00faf507e89410a88b5a5482c00008fb8a917750ded8a2337089437c5cb9bf4d"
   },
+  "submissions/CNH": {
+    "url": "https://data.sec.gov/submissions/CIK0001567094.json",
+    "fetched_at": "2026-12-10T03:06:03+00:00",
+    "sha256": "d62fa47eb7891205642347a6df66ee20579f75ffcbda550dd1ff62215ca24783"
+  },
   "submissions/CNM": {
     "url": "https://data.sec.gov/submissions/CIK0001856525.json",
     "fetched_at": "2026-11-11T03:39:45+00:00",
@@ -898,6 +923,11 @@
     "url": "https://data.sec.gov/submissions/CIK0001829959.json",
     "fetched_at": "2026-11-11T03:39:49+00:00",
     "sha256": "8c38cd7b034acb48ea744c67bb41b9b3bb5f664eef5e31e265b9c1d6a9c63132"
+  },
+  "submissions/DE": {
+    "url": "https://data.sec.gov/submissions/CIK0000315189.json",
+    "fetched_at": "2026-12-10T03:06:03+00:00",
+    "sha256": "b80b9c33c36ce0c23b00737a9379c4b091266d6c581fcb8ee973e3f1946d0bea"
   },
   "submissions/DHI": {
     "url": "https://data.sec.gov/submissions/CIK0000882184.json",
@@ -1093,6 +1123,11 @@
     "url": "https://data.sec.gov/submissions/CIK0001580670.json",
     "fetched_at": "2026-12-08T03:05:29+00:00",
     "sha256": "4ee5ac71fc9979458ee7554d8052cfa4a9072df756d8e01553546f4a4e86281b"
+  },
+  "submissions/LNN": {
+    "url": "https://data.sec.gov/submissions/CIK0000836157.json",
+    "fetched_at": "2026-12-10T03:06:04+00:00",
+    "sha256": "31186522f31b648517551a71fb6e4b466ba1f4b59df7321923b810054a5bcee0"
   },
   "submissions/LOPE": {
     "url": "https://data.sec.gov/submissions/CIK0001434588.json",
@@ -1383,6 +1418,11 @@
     "url": "https://data.sec.gov/submissions/CIK0001756699.json",
     "fetched_at": "2026-11-11T03:40:35+00:00",
     "sha256": "a1863bd619b334dcb08c8aecadd5bf69cf09071b1b2b400d4333d495137f4311"
+  },
+  "submissions/TITN": {
+    "url": "https://data.sec.gov/submissions/CIK0001409171.json",
+    "fetched_at": "2026-12-10T03:06:05+00:00",
+    "sha256": "12b9adac63eab062d3a94c27eb8934d80d1169709872f2d2bbeb075f77f57766"
   },
   "submissions/TLN": {
     "url": "https://data.sec.gov/submissions/CIK0001622536.json",

@@ -1,0 +1,303 @@
+
+ AGCO Corporation (AGCO) Q3 2026 Earnings Call Transcript & Audio
+ Skip to main content 
+ Help Log In Sign Up
+ Home
+ Watchlist
+ Stocks 
+ Stock Screener
+Stock Exchanges
+By Country
+Comparison Tool
+Earnings Calendar
+Earnings CallsNew
+By Industry
+Stock Lists
+Top Stocks
+Corporate Actions
+ IPOs 
+ Recent IPOs
+IPO Calendar
+IPO Lockups
+IPO Statistics
+IPO News
+IPO Screener
+ ETFs 
+ ETF Screener
+Comparison Tool
+New Launches
+ETF Providers
+ Analysts
+ News
+ Trending
+ Private Companies
+ Technical Chart
+ Fundamental Chart
+ Market Movers 
+ Top Gainers
+Top Losers
+Most Active
+Premarket
+After Hours
+Market Heatmap
+ Market Newsletter
+ Stock Analysis Pro 
+ Tools
+ Collapse
+ Sign Up Log In Help
+ AGCO Corporation (AGCO)
+ NYSE: AGCO · Real-Time Price · USD
+ Full Chart Watchlist Alerts Compare
+ 99.53
+ +1.87 (1.91%)
+ Dec 9, 2026, 4:00 PM EST - Market closed
+ Overview
+ Financials
+ Forecast
+ Statistics
+ Dividends
+ History
+ Profile
+ Chart 
+ Profile
+ Employees
+ Transcripts
+ Filings 
+ ← View all transcripts Earnings Call: Q3 2026
+ Oct 29, 2026
+ Full Transcript Full Summary
+ Slides
+Quarterly report
+Earnings release
+ Play Audio Download Transcript Full Transcript Full Summary
+ Summary
+ Q3 sales fell 8.6% and adjusted EPS was $1.05 amid decade-low demand, while cost actions supported a 6.1% adjusted margin. FY guidance calls for $9.8B-$10B sales and ~$5.50 adjusted EPS; management expects a gradual, uneven 2027 recovery.
+ Greg Peterson
+ VP of Investor Relations, AGCO
+ Thanks, and good morning. Welcome to those of you joining us for AGCO's third quarter 2026 earnings call. This morning, we will refer to a slide presentation that is posted on our website at www.agcocorp.com. The non-GAAP measures used in this slide presentation are reconciled to GAAP measures in the appendix of that presentation. We will make forward-looking statements this morning, including statements about our strategic plans and initiatives, as well as their financial impacts. We will discuss demand, product development and capital expenditure plans, and timing of those plans, and our expectations concerning the costs and benefits of those plans and timing of those benefits. We will also cover future revenue, crop production, and farm income production levels, price levels, margins, earnings, operating income, cash flow, engineering expense, tax rates, and other financial metrics.
+ All of these forward-looking statements are subject to risks that could cause actual results to differ materially from those suggested by the statements. These risks are further described in the safe harbor included on Slide two in the accompanying presentation. Actual results could differ materially from those suggested in these statements. Further information concerning these and other risks is included in AGCO's filings with the SEC, including its Form 10-K for the year ended December 31, 2025, and subsequent Form 10-Q filings. AGCO disclaims any obligation to update forward-looking statements except as required by law. We will make a replay of this call available on our corporate website later today. On the call with me this morning are Eric Hansotia, our Chairman, President, and Chief Executive Officer; Indira Agarwal, Senior Vice President and Chief Financial Officer. With that, Eric, please go ahead.
+Eric Hansotia
+ Chairman, President, and CEO, AGCO
+ Thank you, Greg. Good morning, everyone, and thank you for joining us. Since our last call, the industry environment has become even more challenging, with additional pressure on farmer economics across our major regions. Higher input costs, particularly diesel and fertilizer, lower grain production in Europe following drought conditions, higher interest rates, and continued pressure on commodity prices have weighed on farmer sentiment and further softened industry demand. Global demand is now at its weakest level in more than a decade. We continue to believe the industry is at the trough of the cycle, with some recovery coming in 2027. Equipment fleets have been aging for several consecutive years, with our estimates showing that the tractor fleet is matching its oldest average age in the last couple of decades. Growing replacement needs should provide additional tailwind as market conditions improve.
+ This data gives us confidence that market demand improvement is in front of us. We are managing through this environment with strong operational discipline. Our third-quarter results reflect the fact that we are focused on what we can control, aligning production with retail demand, actively managing dealer inventories, and taking structural costs out of the business. These actions are helping improve channel health and strengthen AGCO's cost position as we navigate the trough cycle and position the company for the recovery. At the same time, we continue to strengthen the market position of our premium brands and expand our precision agricultural offerings. We are navigating today's market conditions while continuing to invest and maintain momentum behind our Farmer-First strategy. Net sales for the quarter were approximately $2.3 billion, 8.6% lower compared with the prior year. Adjusted earnings per share were $1.05, compared with $1.35 in the prior year period.
+ Reported earnings per share were $0.75, compared with $4.09 last year. Operating income was $116.1 million for the quarter, reflecting results 23% below the third quarter of 2025. Adjusted operating margin was 6.1%, down 140 basis points, primarily reflecting lower sales and lower factory absorption from the reduced production volumes. Structural cost actions, ongoing business optimization benefits, disciplined pricing, and certain IEEPA tariff refunds recognized during the quarter helped offset the impact. Our Project Reimagine cost efficiency actions are delivering measurable results, and we remain on track to realize $60 million-$70 million of cost and productivity benefits in 2026. As we address these near-term challenges, we remain firmly focused on the farmer. That starts with understanding their everyday needs, securing labor, managing input costs, and getting the most from their equipment.
+ Our solutions help farmers automate tasks and accomplish more with the resources they have, all with the goal of improving their profitability. Slide four provides an overview of industry unit retail sales by regions through September. Across our major markets, demand remained well below historical mid-cycle levels and now below the previous trough as elevated input costs and pressure on near-term farm profitability continue to drive cautious equipment investment. In North America, tractor retail sales, excluding compact tractors, were 9% lower year to date, and combine sales were 10% lower. The largest change continued to be in the higher horsepower categories. Commodity prices and evolving conditions surrounding trade and export demand continue to influence farmer profitability.
+ We are also seeing more selective purchasing activity in the lower horsepower categories as higher interest rates continue to influence discretionary purchases among rural lifestyle customers. In Western Europe, tractor retail sales were 1% lower through September, including a 9% decline in the third quarter, while combine sales were 2% lower year to date. Hot and dry weather created yield variability across large parts of the region, while softer crop economics and elevated input costs weighed on farmer sentiment. Relatively healthy livestock and dairy economics and an aging equipment fleet continue to support replacement demand. Still, we expect industry demand to remain challenged through the balance of the year, influenced by uneven crop economics, elevated input costs, and cautioned farmer sentiment. In Brazil, tractor retail sales were 17% lower year to date and combine sales were 38% lower.
+ Higher interest rates, constrained credit conditions, soft farm economics, and broader economic and policy uncertainty led farmers to delay equipment purchases. Despite the current pressure, Brazil remains a strategically important agricultural market, supported by its significant production base and growing importance to global grain supply. Across all these markets, near-term demand remains under pressure, but the structural fundamentals for agricultural investment remains unchanged. Food demand is rising, equipment fleets are aging, and farms must produce more with limited resources. That keeps farmers focused on controlling costs, improving yields, and getting more productivity from every acre and machine. Those conditions reinforce our commitment to continue investing in precision agriculture, automation, and other solutions that allow farmers to improve productivity and returns. Slide 5 shows AGCO's factory production hours.
+ We continue to use production as an active lever to align wholesale activity with retail demand and support the health of our dealer channel. In the third quarter, production hours were approximately 19% lower year-over-year, with the largest reductions in Europe Middle East and Latin America as marketing conditions weakened during the quarter. Our fourth quarter production is designed to support our dealer channel with full-year production hours projected to be approximately 5% below 2025. This reflects our measured approach to aligning production with current retail demand. Turning to dealer inventories. In EME, dealer inventory remained below our four-month target, both inventory units and the forward retail outlook declined during the quarter. In Latin America, dealer inventory was just under five months of supply, above our three-month target and up from approximately three and a half months at the end of the second quarter.
+ The increase in months of supply was driven almost entirely by the lower forward retail outlook, while inventory units increased modestly. We are reducing production and shipments to reflect current market demand and improve channel balance. In North America, we maintain dealer inventory levels just below seven months compared with our six-month target, with modest movements in both units and forward retail outlook. We remain focused on disciplined execution of our production and shipment plans to further improve channel health. As we continue to optimize dealer inventories through the balance of the year, we expect 2027 production to be close to retail demand in North America and EME. Latin America continues to experience uncertainty, and we will continue to prioritize restoring and sustaining channel health by calibrating production as conditions develop.
+ Earlier this month, we brought analysts and investors to Stewart Farms, just outside of Chicago, for our annual technology event, putting AGCO's technology strategy in the spotlight. We highlighted how we design our business around the farmer. Farmers are working to address three fundamental challenges: securing labor, making better use of their data, and improving profitability. AGCO brings together three complementary capabilities to help address those challenges. First, our premium brands provide purpose-built machines that fit each farming operation rather than a single equipment ecosystem. Second, PTx delivers retrofit first, mixed-fleet technology, allowing farmers to adopt new capabilities without waiting for a machinery trade or development cycle, proving the value in their operation and expanding adoption over time. And third, FarmerCore brings the dealership closer to the farmer through mobile, digital, and on-farm service solutions, providing support when and where it's most convenient for the farmer.
+ The result is a model that gives farmers flexibility in how they buy equipment, how they adopt technology, and how they are served. Slide seven shows how these capabilities translate into practical solutions across the crop cycle. In planning and preparation, FarmENGAGE, Panorama, and Aurora connect technology, data, and machines across brands. FarmENGAGE supports mixed-fleet planning and task management. Panorama brings agronomic and machine data together. And Aurora makes that information easier to access and use through voice- and text-based AI. PTx planting technologies are helping farmers place seed more precisely in the soil, something traditionally left to chance. It has been one of the industry's toughest challenges, and our team is a leader in bringing this breakthrough seed orientation tech to farmers. In application, the Symphony product family brings greater precision to crop protection, helping farmers target inputs more effectively and reduce unnecessary application.
+ In harvesting, our industry-leading OutRun autonomy solution helps address labor constraints and improve execution during narrow operating windows by enabling autonomous grain cart and tillage operations. Across every stage, FarmerCore, our unique distribution approach, supports machine performance, uptime, and farm insights by bringing digital tools, parts, service, and support closer to the farmer, online and on the farm. Together, these solutions demonstrate the strength of our approach. Practical technology that works across mixed fleets, addresses real farmer challenges, and creates attractive growth opportunities for AGCO. Before I finish, I want to thank Damon Audia for his outstanding leadership as AGCO's Chief Financial Officer. Over the past four years, Damon helped guide AGCO through a period of significant transformation, strengthened our financial discipline, and helped shape our strategy.
+ Damon has now taken on the role of President of PTx, Corporate Strategy & Distribution, where he is leading the next phase of growth for our precision ag business. I am pleased to have Damon's enterprise perspective and strategic focus driving it forward. I am also very pleased to welcome Indira Agarwal to her first earnings call as AGCO's Chief Financial Officer. Indira has hit the ground running, and I appreciate the leadership, perspective, and energy she has already brought to the role. With that, I will turn over the call to Indira for a deeper review of the financial results.
+Indira Agarwal
+ CFO, AGCO
+ Thank you, Eric, and good morning, everyone. Slide eight summarizes regional net sales performance for the third quarter and first nine months of 2026. Third quarter net sales were $2.3 billion, 8.6% lower on a reported basis and 8.7% lower excluding the favorable impact of currency translation. North America net sales increased 35.1% on a constant currency basis. Higher unit sales across nearly all equipment categories supported the increase, with the most significant growth in high horsepower and mid-range tractors and parts, along with encouraging market share performance in several key categories. Latin America net sales were 19.1% lower on a constant currency basis. Softer industry demand resulted in lower sales across the region, with Brazil showing the most weakness. Europe Middle East net sales were 18.1% lower on a constant currency basis. The decline was primarily driven by weaker industry demand.
+ Demand and production remained below prior year levels during the quarter. Asia Pacific Africa net sales increased 9.2% on a constant currency basis. Higher sales in Australia were partially offset by lower activity across several Asian and African markets. For the first nine months, consolidated net sales were up 0.7% on a reported basis and 2.7% lower excluding favorable currency translation. North America and Asia Pacific Africa were above the prior year on a constant currency basis, while Europe Middle East and Latin America were lower. Replacement parts sales remained comparatively resilient, with consolidated sales of $506 million in the quarter, up just over 1% on both a reported and constant currency basis. North America was the strongest contributor, with part sales up approximately 12% on a constant currency basis. While Asia Pacific Africa also grew, Europe Middle East and Latin America were modestly lower.
+ Overall, farmers continue to prioritize fleet maintenance and uptime despite more cautious equipment investment. Turning to slide nine. Third quarter adjusted operating income was $137 million, down approximately 26%, and adjusted operating margin was 6.1%, compared with 7.5% in the prior year quarter. The 140 basis point margin decline primarily reflected lower sales and production volumes, particularly in Europe Middle East and Latin America, and the associated impact on factory absorption. By region, North America generated $13.8 million of operating income, compared with a $42 million loss in the prior year quarter. Higher sales and production volumes, combined with approximately $13 million of certain IEEPA tariff refunds recognized during the quarter, contributed to the improvement. Latin America operating income was $7.4 million, approximately $13 million below the prior year, associated primarily with lower sales and production volumes.
+ Europe Middle East operating income was $137.3 million, approximately $115 million below the prior year period, reflecting reduced sales and production levels. Asia Pacific Africa operating income increased to $24.9 million from $7.7 million in the prior year. Higher sales and favorable product mix supported the improvement. For the first nine months, adjusted operating income was $416 million and adjusted operating margin was 5.8%, compared with $485.9 million and 6.8% in the prior year period. We remain focused on effective cost management and disciplined factory output as we work through the current demand environment. Slide 10 shows our cash flow performance. Free cash flow was a use of approximately $381 million through September, compared with positive free cash flow of approximately $65 million in the prior year period. The year-over-year change relates to higher use of working capital in 2026.
+ The fourth quarter is seasonally stronger for cash generation, and we expect disciplined working capital management, including inventory reduction, to be the primary source of cash through year-end. We are confirming our full-year target of generating free cash flow equal to approximately 75%-100% of adjusted net income. Our capital allocation priorities remain unchanged. Maintain an investment-grade balance sheet, continue to invest in the business, pursue targeted technology-focused opportunities, and return excess capital to shareholders. During the third quarter, we completed approximately $57 million of share repurchases from CAFE associated with the repurchase announcement from the second quarter of 2026, bringing year-to-date repurchases through September to approximately $402 million. We also recently declared our regular quarterly dividend of $0.30 per share. Slide 11 summarizes our updated 2026 industry outlook across our major markets.
+ We have lowered our outlook for Western Europe, Latin America, and small AG equipment in North America to reflect the latest market conditions. I'll walk through each of these in more detail. In North America, we continue to expect large AG equipment demand to be approximately 15% below 2025 levels. While the small AG segment is now expected to be down approximately 5%. Farmer sentiment remains cautious, with financing costs influencing discretionary purchases in small AG. Demand is expected to remain below historical mid-cycle levels through the balance of the year. Turning to Western Europe, we now expect industry tractor demand to be down between 0% and 5%. Conditions vary by market, and unfavorable weather impacted yield during the third quarter. As Eric mentioned, replacement demand and relatively healthy livestock and dairy economics continue to provide some support.
+ Although overall industry demand is expected to remain challenged through the balance of the year. In Brazil, we now expect industry tractor demand to be down approximately 15%. Higher production costs, elevated interest rates, and tighter credit availability continue to weigh on farmer sentiment. The recent presidential election has not yet brought clarity to the policy and interest rate outlook. Looking ahead, rural credit and overall farm economics will remain key drivers of equipment demand. Long term, we continue to view Brazil as an attractive agricultural market, supported by its significant agricultural production base and the growing need for productivity-enhancing technology. Across all regions, we are maintaining a disciplined approach to production and dealer inventory while protecting the investments that position AGCO to serve farmers as demand recovers. These market updates are reflected in our full-year financial outlook, which is summarized on the next two slides.
+ Slide 12 summarizes the key assumptions underlying our updated outlook. We now expect a decline in global industry demand of 4% compared to 2025, with the industry operating at approximately 83% of historical mid-cycle levels, well below the previous trough. Our outlook also assumes pricing of approximately 1.5%-2%, a favorable foreign currency impact of approximately 1%, and continued market share gains. We continue to stay focused on our production schedules to keep wholesale shipments in step with the retail activity to sustain progress on dealer inventory in North America and prevent excess equipment from building in the dealer network in Latin America. Our outlook also reflects the estimated financial impact of current tariff policies and the corresponding mitigation actions we have implemented through pricing, sourcing, and cost initiatives.
+ During the third quarter, we recognized approximately $13 million of certain IEEPA tariff refunds, bringing the total refunds recognized year to date to approximately $35 million. Our outlook incorporates the tariff impacts and mitigation actions reflected in our current assumptions and does not assume any benefit from additional tariff refunds. Engineering investment remains a strategic priority, with spending planned at 5% of sales in 2026. For the full year, we project production hours to be approximately 5% below 2025. Our fourth quarter schedule is calibrated to current retail activity and the inventory needs of each dealer channel. Our cost and productivity initiatives remain on track to deliver between $60 million and $70 million of benefits in 2026, reflecting the progress we are making to improve AGCO's structural cost position and helping offset a more challenging demand environment. Together, these assumptions support an adjusted operating margin of approximately 7% for 2026.
+ Finally, our full-year effective tax rate is expected to be between 31% and 33%. Moving to Slide 13. Based on our updated market outlook and key assumptions, we now expect full-year net sales of between $9.8 billion and $10 billion. Adjusted earnings per share are expected to be approximately $5.50. Our updated outlook reflects softer industry demand, particularly in Europe Middle East and Latin America, as well as our revised assumptions for pricing and foreign currency. Disciplined cost management, structural productivity initiatives, inventory actions, and share repurchases completed during the year are expected to help mitigate those pressures. Capital expenditures are now expected to be between $250 million and $300 million, reflecting project timing and execution efficiencies while maintaining our commitment to strategic growth initiatives and capabilities.
+ We continue to target free cash flow conversion of between 75% and 100% of adjusted net income, supported by disciplined working capital management and inventory control. Our outlook reflects tariff policies in place as of October 29, together with our established mitigation actions and sourcing strategies. It does not assume benefits from any additional tariff refunds. We are navigating today's industry with focus and agility, and our priorities are clear. Execute well, keep dealer inventories healthy, and continue investing in the strategy that will drive AGCO's long-term growth. With that, I will turn the call over to the operator to begin the Q&A.
+Operator
+ We will now begin the question and answer session. To ask a question, you may press star then one on your touch tone phone. If you're using a speakerphone, please pick up your handset before pressing the keys. To withdraw your question, please press star then two. Please limit yourself to one question and one follow-up. The first question comes from Kristen Owen with Oppenheimer. Please go ahead.
+Kristen Owen
+ Analyst, Oppenheimer
+ Hi. Good morning. Thank you for the question. I wanted to start by digging into your North America results here, and if you could maybe talk a little bit about the sell-in versus sell-out, what you're hearing from your dealers in terms of maybe year-end buying appetite. And just help us on the margin front. You got to breakeven before the benefit of tariff recovery. So help us understand the margin improvement and how durable that is. Thank you.
+Eric Hansotia
+ Chairman, President, and CEO, AGCO
+ Yeah. Maybe I'll start with the market and then ask Indira to help with the margin walk. So we went through some different sentiment chapters here where around Farm Progress Show, when there was the run-up in grain, North America had a pretty strong positive mood shift for a while. Farmers were able to sell off their remaining grain from last year's harvest. They were able to lock in next year's grain price in the futures market into a nice market condition, and so there was a good excitement. We were closing deals at Farm Progress Show and so on. That's moderated since then as the grain prices have pulled back and their input costs have not. But still, North America is probably the most positive market globally. We're seeing dealers feeling relatively good about inventory positions. And year-end, we don't expect anything huge here. Let's say nothing unusual.
+ There's always year-end tax buying. There will be some profitability in the market this year, but nothing really to report up or down for year-end this year. Then Indira can talk about the margin comparison.
+Indira Agarwal
+ CFO, AGCO
+ Good morning, Kristen. As you noted, North America was a strong, solid quarter for us. A couple of pieces there. We saw good sales volume across the brands. In addition to that, parts and PTx performed well, and the pricing discipline was really strong in the quarter for North America. In terms of your question of retail demand, I would point to dealer inventory. We were below seven months at the end of the second quarter. We continued to stay below seven months. It is not where the dealer inventory levels are increasing. This is where we have delivered higher volumes. We are gaining market share. Their pricing discipline is good, and dealer channel looks healthy.
+ The other data point is also on our early order program, the strength of that program, even though it covers only 20%-25% of North America sales, it's approximately high teens, 20% better as compared to last year. All in all of this shows strength in our North America market with the strength of our brands, our go-to-market strategy, and how our FarmerCore is working for our farmers on-farm mindset, which is helping that after-sales business continue to perform in these industry conditions.
+Eric Hansotia
+ Chairman, President, and CEO, AGCO
+ Yeah, actually, Indira just triggered a couple thoughts here. Across the board in most of our products in North America, we're gaining share. In large AG especially, we're still up over 200 basis points for the large AG business across both brands. That's been a continual trend over the last few years. This year is probably the strongest year. Combination of the new products we've launched into the market, along with FarmerCore growth. We're now average on-farm work is at 65% with our dealers. Our best dealers are at 75%. That's way up from where most of the industry is and where we started. Dealers are really embracing this because farmers see it so much more convenient. I think that combination is creating a winning equation in North America.
+Kristen Owen
+ Analyst, Oppenheimer
+ Really appreciate that color. I do want to ask a follow-up on the margin question. You called out the $60 million-$70 million in cost benefits this year. Just wondering how much more there is to go there. How does that contribute to 2027. And how much of that should we think about being maybe eaten up by higher steel and freight costs. Thank you.
+Indira Agarwal
+ CFO, AGCO
+ Kristen, I will respond to that question in two parts. On last quarter, we have talked about our cost efficiency productivity savings at $60 million-$70 million. We are on track to deliver that. And by the time we end the year, we will be about $200 million of these savings. And that translates to $40 million of year-over-year carryover to 2027. The other piece is we continue to look at these kind of productivity and structural cost efficiencies. It is a nature of how we operate our business in these times. In addition to that, when you talk about higher steel prices, higher tariffs, or higher supply chain prices, we mitigate that through supply sourcing from freight, and other avenues for manufacturing efficiencies. We have got multiple levers to pull when we think about higher supply chain prices or higher commodity prices on the steel and metal part.
+Operator
+ Thank you. The next question comes from Jamie Cook with Truist. Please go ahead.
+Jamie Cook
+ Analyst, Truist
+ Hi, good morning. I guess my question is on LatAm, sort of similar to Kristen's. Was pleased to see we turned a profit in LatAm. At the same time, dealer inventories look like they went in the wrong direction. I guess, Indira Agarwal, was this an anomaly. Could we get excited that LatAm is finally turned for structural reasons. And then I guess my follow-up question was just with regards to the comments you guys made about 2027, where I think you said production should be close to retail for North America and EME. Again, Latin America seems a little squishier based on what you are saying. Any color that you could give around that. Thank you.
+Indira Agarwal
+ CFO, AGCO
+ Latin America, from a market industry perspective, it's one where there's a lot of uncertainty. In the third quarter, we saw continued high interest rate, we saw constraints in credit availability, and we saw higher rural delinquencies as well. The Brazil election, which was supposed to unlock that industry for us, that kind of went into second round, and there's still lack of clarity in what that interest rate and trade environment is going to look like. Jamie, the first part of your question, what happened to dealer inventory? When we ended the second quarter, we were at 3.5 months of dealer inventory, and our target is 3. Now when we look at the end of the third quarter, we are just under five months.
+ The important thing to point out is there was very nominal increase in the actual units of dealer inventory. What really drove this increase of dealer months of supply was our forward retail outlook deteriorated very fast. Just as a reminder, our dealer months of supply is a function of the forward 12 months of retail outlook. As that deteriorated in the quarter, that's what drove that 3.5 to 5 months. The other part I wanted to talk about was kind of operating margin. Second quarter to third quarter on relatively very slightly high net sales, we delivered a more robust operating income percent. That's largely a function of what's happening in the dealer inventory channel.
+ Last quarter, we talked about how we are trying to move aged non-tractor inventory, and we were having to target discounts to help our dealers move that, which showed up in pricing. As that inventory continues to come down, it helps pricing that we saw in the third quarter. Overall, Latin America is a market that has that continued uncertainty. Another data point is FINAME funding that usually comes out at this time of the year. It came out a little later this year, which was end of July. Normally in the past years, in three months, 80% of that has been taken up. What we are seeing this year, it's about 10%-11%.
+ That shows the hesitation in the farmer sentiment and everything we are hearing about El Niño and if that's going to what the rains are going to look like between December and February, how it could impact yield. Overall, that adds to that uncertainty in the Latin America market.
+Jamie Cook
+ Analyst, Truist
+ Okay, that is helpful. I will get back with you. Thank you so much.
+Operator
+ Thank you. The next question comes from Stephen Volkmann with Jefferies. Please go ahead.
+Stephen Volkmann
+ Analyst, Jefferies
+ Hi. Good morning. Thank you. I am wondering if we could put a little bit finer point on your slide five here around production. What does that fourth quarter underproduction number look like? And maybe some regional commentary while you are at it. I assume mostly Brazil, but you can fill in that blank.
+Indira Agarwal
+ CFO, AGCO
+ Good morning, Steve. The fourth quarter, when we look at production hours, EME will be relatively flat or modestly kind of single digits maybe, and North America is where we are going to see increase in production hours. And to your point, the largest decline is going to come from South America, and that is largely because of this kind of uncertainty. As that forward retail sentiment declines, we will continue to manage our production hours. Our priority is to manage our inventory, as well as keep the health of our dealer channel.
+Stephen Volkmann
+ Analyst, Jefferies
+ Got it. Okay. The follow-up there, I guess the implied margin in the fourth quarter is kind of flat year-over-year. It seems like good performance if you are going to have down production a little bit and some of these other headwinds that you have talked about. What are the offsets that give you confidence in keeping that margin flat year-over-year?
+Indira Agarwal
+ CFO, AGCO
+ I will start with North America, Steve. North America is the one where we are going to continue to see that momentum, that strength in terms of sales volume as well as production volumes. In addition to that, it is our market share growth. North America overall is going to look stronger year-over-year. The other part is Europe, and one of the things we have to remember is there is seasonality overall, AGCO. There is seasonality, but fourth quarter is the strongest for us. For Europe, it is all of the sales and the shipment cadence, and Europe normally has this summer shutdown, that we come out of the summer shutdown in fourth quarter, which translates to a very strong quarter for us. This year, we extended our summer shutdown and that coming out sequentially, fourth quarter will have better production volumes, which will give us better factory absorption.
+ Latin America is going to be the one that we are going to continue to watch with all of that uncertainty and net sales and what that does to our pressure on operating margin. The other piece that I cannot fail to miss is fourth quarter is also where we will see a lot of those cost-saving initiatives being realized. That will help us bring offset some of these pressures we are seeing in Latin America.
+Operator
+ Thank you. The next question comes from Tami Zakaria with JPMorgan. Please go ahead.
+Tami Zakaria
+ Analyst, JPMorgan
+ Hey, good morning. Thank you so much. I think I heard you say early orders for 2027 in North America is looking up high teens, for the 20%-25% that is covered for next year. Is that a volume comment? If so, what level of pricing are you expecting from these orders next year?
+Indira Agarwal
+ CFO, AGCO
+ That is a volume comment, Tami. In terms of pricing, I will set the stage that we have seen our pricing strength more on the strength of our brand and our Gold Star Warranty, and it is our dealer and farmer service. So we expect to maintain that pricing discipline as we continue to move forward.
+Tami Zakaria
+ Analyst, JPMorgan
+ Understood. Second question. I think when I look at your updated guide, your pricing expectation ticked down a bit from what you had in the last quarter. Is this full year pricing outlook applicable for next year? Is that how we should be thinking about it?
+Indira Agarwal
+ CFO, AGCO
+ Tami, at this point, we are not providing any 2027 guidance. It is still very early. We are working through the planning process, and we will come back to you.
+Operator
+ Thank you. The next question comes from Kyle Menges with Citigroup. Please go ahead.
+Speaker 9
+ Hi, good morning. This is Randy on for Kyle. I was just hoping we could talk a little bit more about Europe and what you're seeing across your key markets. Maybe bifurcating between some of the key regions like Germany, the U.K., France. I guess just anything that gives you confidence about Europe's ability to recover in 2027 would be helpful.
+Eric Hansotia
+ Chairman, President, and CEO, AGCO
+ Yeah, I can speak to that. Largely, the market strength goes with where the drought was, strength and weakness. France, U.K., and a couple other countries had a lot of impact from the drought, and so they've pulled back the most. As you move further east, the drought wasn't as severe there, and the markets are more robust. It's a pretty tight correlation between weather impact on yields and farmer sentiment and farmer buying behavior. That's 2026. As we look into 2027, there's a number of factors that we're watching that give us confidence that it will be a recovery year in Europe. Now, it'll be an uneven recovery year, and it'll be a relatively slow recovery year. I don't want to overpromise here, but there's several factors. I'll just walk through them with you. Europe's at below where we typically model the trough.
+ We think Europe operates between 90% of mid-cycle and 110%. They're sitting at 87%, and it's one of the longest downturns Europe has experienced. That leads to a pent-up demand because of the aging fleets. We monitor aged fleets, and it's the oldest since we've been monitoring fleet age in Europe. So there's kind of a rubber band that's been stretched. There's tension in the system. As soon as farmers have confidence through profitability, we expect them to come back into the market for replacement demand. Another factor is government assistance programs. This drought has triggered many governments and the EU in general to come out with assistance programs, and individual countries can go up to 200% of the EU mandate. So we expect to see continued local support country by country. Dealer inventory is low. As Indira said earlier, we're actually below our target there.
+ Everything I've said so far is farmer impact. There is secondly a dealer impact, where there is some restocking opportunity just to get dealers back to where we would like them today. If there is a market recovery, they are going to have to restock further for any renewed demand in the future. It is just going to be an easy compare year. 2026 was an extreme drought condition leading to a significant negative impact on yields. That is an easy compare for 2027. Finally, most of this conversation has been about the grain farmer. The livestock farmer is doing better. We expect segment by segment some uneven recovery in Europe next year. A lot of factors to keep our eyes on. Many reasons why there could be some positive news next year.
+Speaker 9
+ Got it. That is all helpful color. I guess maybe just one more on going back to Brazil. I am just curious what some of your thoughts are on maybe some of the potential ramifications from the recent election. If that changes how you are thinking about 2027 at all and some of the puts and takes there.
+Eric Hansotia
+ Chairman, President, and CEO, AGCO
+ Well, I think farmers would have probably wanted the election to go a different direction. Historically, there has been more support for the other party. The good thing, if you had to kind of say, what is the silver lining? At least there is certainty. You know what you have with the existing government. Farmers like certainty as they are making capital purchases or multi-year decisions. So that is the positive. Reality is that farmer economics are not good in Latin America right now. There is a lot of debt, not much profitability, not much confidence. That is priority number one. Things like market access, interest rate policy, and things like that are going to be primary. I think that is understood by the government. It is kind of a core need by the farmers just to get back profitability.
+Operator
+ Thank you. The next question comes from Judah Aronowitz with UBS. Please go ahead.
+Judah Aronowitz
+ Analyst, UBS
+ Hey, thanks for taking my question. I am on for Steve Fisher today. I just wanted to follow up about underproduction. Again, it sounds like the base case is for production to be relatively in line with retail in 2027. Latin America seems to still be kind of a question mark. Inventory months are still going in the wrong direction. North America, I think, is still a bit elevated. Is there some risk that you will need to underproduce for at least part of 2027? That is my first question.
+Eric Hansotia
+ Chairman, President, and CEO, AGCO
+ In Latin America, I think the answer is yes. The rest of the world, we are feeling pretty good about it. In fact, inventory is below target in Europe, so there is some restocking needed. The answer is yes in Latin America, largely because of the forward look, like Indira Agarwal has already said. It is not that the units were too much, it is that the forward look has been dropped. So we will probably underproduce in Latin America and then need to restock in Europe. Everywhere else is about where we need it to be.
+Judah Aronowitz
+ Analyst, UBS
+ Okay. On balance, relatively in line with retail. My follow-up just about the order trends. You mentioned the EOP results, 20%-25% of your volume. How closely does that usually track to the following year's retail performance? Should we be kind of penciling in double-digit growth? Then if you could parse out what your underproduction was in 2026 and whether you could potentially outpace retail in 2027, assuming you do not further underproduce. Thank you.
+Eric Hansotia
+ Chairman, President, and CEO, AGCO
+ Yeah. Let me take a stab at that early order program. If you think about what that applies to, it is the seasonal products, planters and sprayers and things like that. Those are more volatile than the overall market, meaning that when the market goes down, those go down early and more. That is what we have seen. In this downturn, they are down more than the average market. Tractors are more stable. So directionally, I would say yes, it is a good indicator, but not an accurate reflection of the magnitude. So, we do look at it as a positive sign that there is market strength going into 2027. We also like our market share performance. We like the FarmerCore ability. We have got our new data platform.
+ There's a lot of reasons, but I would just caution us not to oversell, because the rebuild of these seasonal products probably will not carry over into the tractor business, and that's the majority of the market for us.
+Operator
+ Thank you. The next question comes from Michael Shlisky with D.A. Davidson. Please go ahead.
+Michael Shlisky
+ Analyst, D.A. Davidson
+ Good morning. Thanks for taking my question here. I want to follow up on that question as well as, I think, was timing some earlier. With the early order programs being up nicely in North America for 2027, you mentioned volume being up, you mentioned pricing probably being positive. I just want to add to that and just follow up on the PTx attachment rates. Could the mix of PTx attachment onto new equipment be a tailwind also for 2027? Perhaps more broadly, how much do you think PTx might grow next year on both hardware and on subscriptions? Just a kind of broad range, just to give us a sense as to how that's doing.
+Eric Hansotia
+ Chairman, President, and CEO, AGCO
+ Yeah, a couple of comments. I'd say PTx, we've talked about, it has a few different elements to it. One is the innovation engine, about how well we're developing new solutions for farmer stuff, his problems. We feel great about that. 14 new products last year, 12 products this year. Data platform, AI agent sitting on top of that data platform that allows farmers to engage with the data platform through voice or text, getting a lot of positive excitement. OutRun autonomy is we see ourselves as the market leader in autonomy. The innovation engine is going well. The gating factor is really our channel build and how well we can get this tech channel up and running to full capacity.
+ It's a lot of work because in every spot in the world, there's overlapping historical dealers, and we've got to melt those together and build them into strong tech dealers. Our early order program was strong in North America. It matched kind of some of the strength that we're seeing in our machinery dealer organization. But we're not giving any numbers yet for 2027.
+Indira Agarwal
+ CFO, AGCO
+ I would add on to it.
+Michael Shlisky
+ Analyst, D.A. Davidson
+ Okay.
+Indira Agarwal
+ CFO, AGCO
+ When we look at that PTx, it comes through three channels. One is PTx technology on AGCO machines coming out of the factory. PTx technology, the second one is going to other OEMs. These two will be impacted by how the industry moves, the wholesale goods side moves. The third one is our retrofit channel. The point that I wanted to highlight is this is where this channel has shown resilience, even when North America is at 70% of industry cycle. Between all of that innovation, building out the channel and that technology penetration and tack it along with the channel strength of retrofit, put it all together, that's what gives us belief in that PTx growth trajectory.
+Michael Shlisky
+ Analyst, D.A. Davidson
+ Got it. Thanks for that. I also wanted to ask a little bit more about Europe and some of the more recent news items out there. Has the unrest you've been hearing about in France, Italy, and elsewhere, it's not really farm related, but it's more macro and political related. Has that affected farmer sentiment at all or dealer sentiment? Just any thoughts as to whether that's going to be a kind of near-term impact here?
+Eric Hansotia
+ Chairman, President, and CEO, AGCO
+ We haven't seen that one show up directly in farmer. They're more focused on their profitability, what's going on with their input costs, what's happening for commodity prices and openness of markets. Historically, there have been times of other unrest in Europe, protests of one sort or another. It's not the first time this has happened, and usually those are disconnected from the farmer mindset. So, so far, not a big impact.
+Operator
+ Thank you. The next question comes from Jerry Revich with Wells Fargo. Please go ahead.
+Jerry Revich
+ Analyst, Wells Fargo
+ Yes. Hi, good morning, everyone. I'm wondering if we just talk about in North America, nice progress on margins excluding the IEEPA benefit, as we think about cyclically the recovery playing out. How should we be thinking about incremental margins over the next couple of years? Can you just update us on whether there's an opportunity for a step change in profitability based on product cycle or otherwise?
+Indira Agarwal
+ CFO, AGCO
+ Yeah. So, two parts. The first thing I wanted to point out is North America for breakeven, we say in that tariff environment, we are $2.2 billion-$2.3 billion. So the way we are progressing in 2026, we'll be very close to $2 billion on that net sale. So it shows the strength of that North America top line. And in terms of that incremental margin, it's approximately 30%, is the way to think about those incremental margins.
+Jerry Revich
+ Analyst, Wells Fargo
+ Great. Thank you. Just to shift gears in terms of the precision ag interest that you folks are seeing, is it too soon to talk about what the aftermarket part of the business could look like for planters for you folks? What are you hearing from the channel? Are there any other major new product revenue tailwinds that we should be thinking about 2027 versus 2026?
+Eric Hansotia
+ Chairman, President, and CEO, AGCO
+ Well, I think the news is really what we shared at the Tech Day. We did have a good early order program, and largely that's a. There's a fair bit of planter business inside that early order program, so that's a positive. The new features that we talked about are features like our targeted sprayer Symphony system. Really great reception on that. The ability to save 60% of the contact herbicide for farmers. Very easy solution to retrofit on booms that are already in the marketplace, so farmers don't have to buy an entirely new machine. Then ArrowTube seed orientation.
+ We're the only ones in the market that have unlocked this seed orientation, where the seed always lands in the trench tip down, allows the root to go down right away, and helps with even emergence of all the plants coming up at the same time, which helps with yield. Then we see ourselves as a leader in autonomy. We've got two solutions out there right now for harvesting and tillage, and more to come, all leveraging the same hardware package and automating more and more tasks around the full crop cycle. We still feel confident that we're on track to deliver solutions all the way around the crop cycle by 2030, and that's an important unlock. If you can only do one or two things for the farmer, it's not that much valuable.
+ As we add more and more tasks automated, then the farmer gets a lot more value out of the same hardware and software package that they're investing in. Those that have used it really like it. It's a little bit like the early days of adoption of guidance 20, 25 years ago, that if you just sit in a conference room and talk about it, people scratch their head and say, "Maybe I don't need that." But once you experience it in real time, they get pretty excited. So those are the things that we see coming into 2027 that are different and bigger than 2026 in terms of the big-ticket items.
+Operator
+ Thank you. Our last question comes from Angel Castillo with Morgan Stanley. Please go ahead.
+Speaker 13
+ Hi, this is Esther on for Angel. I just had a quick one. Could you maybe quantify the market share gains across the regions? Maybe tell us what specific products that you are seeing the market share gains in? Also perhaps, what are customers telling you in terms of switching their products over to AGCO specifics? If you can just clarify some of that.
+Indira Agarwal
+ CFO, AGCO
+ Yep. Hello, Esther. I would say market share gains, they vary by region, by product, by category. It is different when you look at a lot of stuff. When you look at North America, we have grown market share in our large high-horsepower tractors, mid-range tractors. The volume is good. If you look at Europe, in Germany, even though that industry has contracted, we have grown market share. What are we hearing from the farmers who are making the switch? It is a lot of factors that add up. It is the farmers knew that our tech was the best of the best. They love our Fendt brand. When they are making that capital purchase decision, the other factors that come into play is our FarmerCore. This is how they get served on the farm. So it reduces any downtime risk. Then it is our Gold Star Warranty.
+ It is our bumper-to-bumper warranty that reduces any risk of ownership for them. Then you layer on the data platform, which now helps the farmer buy a Fendt machine on a mixed-fleet farm, because now the data can move back and forth. So that helps for the farmer to make the decision. The strength of the brand, the technology of the brand, was always established. It is now all of these other facilitators that is helping the farmer make the switch. Eric and I, and the rest of the leaders, met farmers at our Farm Progress Show, and that was one of the things we heard consistently from our farmers at that show.
+Speaker 13
+ Just a quick follow-up. Can you maybe talk more about the recent Agility Robotics partnership? What is the opportunity cost, at least on the cost side, for these initiatives that you recently announced?
+Eric Hansotia
+ Chairman, President, and CEO, AGCO
+ Yeah. This is early-day learning and adaptation of our system. We've been looking for several years at, and have implemented, robotic solutions in many of our factories, predominantly for material handling and some repetitive tasks in manufacturing. We're always looking to push the envelope on that, so we've got humanoid robots, I think, operating in five factories now. But it's still pretty much experimental to learn. It's not broad-based by any means. But we expect it's part of the future, and we want to be on the front edge of that to say, "Where does it apply? Where can it be delivering a better solution for our Farmer-First, and then also better economics for us?" So early days, it's just part of the overall automation journey we're on. If we look at our new parts facility in Europe that we just opened up, it's predominantly automated.
+ It's just one piece in a larger strategy evolution that we've been driving.
+Operator
+ This concludes our question-and-answer session. I would like to turn the conference back over to Eric Hansotia for any closing remarks.
+Eric Hansotia
+ Chairman, President, and CEO, AGCO
+ Yeah, just briefly, I'd just like to thank all the participants today for your thoughtful questions. Our third quarter demonstrated our ability to respond decisively to a difficult demand environment while strengthening the business for what comes next. We also protected the strategic investments that strengthen AGCO through the cycle. Our premium equipment brands, PTx mixed-fleet solutions, parts and services business are all strong, along with FarmerCore model, uniquely position us to help farmers improve productivity today. Our differentiated strategy positions AGCO to create value through the cycle and capture growth as market conditions improve. In fact, if you take a step back and you look at AGCO today versus AGCO at the last trough, it's a transformation. In the last trough was at 85% and the company was delivering 4% margins.
+ Now we're at an even deeper trough, 83%, maybe it'll be lower by the end of the year, who knows? And we're delivering somewhere around 7%. That's carrying the burden of $100 million in tariffs and $230 million more in engineering spend, which is all investment for a stronger future. We're really excited about the work that has been done by the AGCO team to make a stronger business that can deliver more for farmers. We'd like to thank all our employees, dealers, farmers, and shareholders for all your partnership, hard work, creativity, and innovation that you've delivered over these last few years to make that possible. Thanks to all of you for your confidence in AGCO. Have a great day.
+Operator
+ Thank you for joining the AGCO earnings call. The call has concluded. Have a nice day.
+ Data Source: Quartr Last updated: Oct 29, 2026 Earnings call transcripts are provided by Quartr and are published within hours after each earnings call.
+ Update frequency: Quarterly
+ Data Sources Report a data error
+ Play Audio Download Transcript 
+ Speakers (13) 
+ Slides
+Quarterly report
+Earnings release
+ Install The App
+ 4.9 
+ 8.1K
+ 4.9 
+ 9.3K
+ Sections
+ Stocks
+ IPOs
+ ETFs
+ Private Companies
+ Services
+ Stock Analysis Pro
+ Free Newsletter
+ Get Support
+ Install The App
+ Website
+ Login
+ Create Account
+ Changelog
+ Data Sources
+ Advertise
+ Help Center
+ Company
+ About
+ Contact Us
+ Terms of Use
+ Privacy Policy
+ Affiliate Program
+ Market Newsletter
+ Daily market news in bullet point format.
+ Subscribe
+ Site Theme
+ Light Dark
+ © 2026 StockAnalysis.com. All rights reserved.

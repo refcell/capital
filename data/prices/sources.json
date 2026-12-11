@@ -134,6 +134,11 @@
     "url": "https://query1.finance.yahoo.com/v8/finance/chart/CNC",
     "last_capture": "2026-11-11T02:22:35+00:00"
   },
+  "CNH": {
+    "source": "Yahoo Finance chart API v8 (close, adjclose)",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/CNH",
+    "last_capture": "2026-12-10T03:06:58+00:00"
+  },
   "CNM": {
     "source": "Yahoo Finance chart API v8 (close, adjclose)",
     "url": "https://query1.finance.yahoo.com/v8/finance/chart/CNM",
@@ -168,6 +173,11 @@
     "source": "Yahoo Finance chart API v8 (close, adjclose)",
     "url": "https://query1.finance.yahoo.com/v8/finance/chart/DCBO",
     "last_capture": "2026-11-11T02:22:52+00:00"
+  },
+  "DE": {
+    "source": "Yahoo Finance chart API v8 (close, adjclose)",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/DE",
+    "last_capture": "2026-12-10T03:06:59+00:00"
   },
   "DHI": {
     "source": "Yahoo Finance chart API v8 (close, adjclose)",
@@ -333,6 +343,11 @@
     "source": "Yahoo Finance chart API v8 (close, adjclose)",
     "url": "https://query1.finance.yahoo.com/v8/finance/chart/LGIH",
     "last_capture": "2026-12-08T03:06:05+00:00"
+  },
+  "LNN": {
+    "source": "Yahoo Finance chart API v8 (close, adjclose)",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/LNN",
+    "last_capture": "2026-12-10T03:06:59+00:00"
   },
   "LOPE": {
     "source": "Yahoo Finance chart API v8 (close, adjclose)",

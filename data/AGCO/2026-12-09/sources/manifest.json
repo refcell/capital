@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "prices",
+      "kind": "repo",
+      "path": "data/prices/AGCO.csv",
+      "commit": "9b05932d3048",
+      "sha256": "c44c454ef40f84937359a208c35cfd7fe9dbc4d286de6ba1b3ce21647b417a87",
+      "description": "Daily closes captured by capital.prices"
+    },
+    {
+      "id": "sec-facts",
+      "kind": "repo",
+      "path": "data/sec/facts/AGCO.csv",
+      "commit": "9b05932d3048",
+      "sha256": "489e9d57d15738cf26ed417aceb27556ad68dbc5dfac1c58592ea8f67d50ed24",
+      "description": "Point-in-time SEC XBRL facts captured by capital.sec"
+    },
+    {
+      "id": "calendar",
+      "kind": "repo",
+      "path": "data/calendar/earnings.csv",
+      "commit": "9b05932d3048",
+      "sha256": "2d2df69c45245394dd103ef43c0624de2d26ed1cceb391547332de4fa2d081c3",
+      "description": "SEC 8-K Item 2.02 releases and periodic filings"
+    },
+    {
+      "id": "10q-q3-2026-htm",
+      "kind": "file",
+      "path": "10q-q3-2026.htm.gz",
+      "url": "https://www.sec.gov/Archives/edgar/data/880266/000088026626000077/agco-20260930.htm",
+      "fetched_at": "2026-12-10T03:04:42+00:00",
+      "sha256": "7260dbf5e34f97e2923846d2e2ee7845621508986a3360a240a3787a5a8c0ac7",
+      "description": "Form 10-Q for Q3 2026 (accession 0000880266-26-000077), gzipped"
+    },
+    {
+      "id": "10k-2025-htm",
+      "kind": "file",
+      "path": "10k-2025.htm.gz",
+      "url": "https://www.sec.gov/Archives/edgar/data/880266/000088026626000010/agco-20251231.htm",
+      "fetched_at": "2026-12-10T03:04:43+00:00",
+      "sha256": "c924b9ad8a4417fbb1ede4c8352a936debf737c699a2347967c7606b6a38ffc3",
+      "description": "Form 10-K for FY2025 (accession 0000880266-26-000010), gzipped"
+    },
+    {
+      "id": "8k-q3-2026-release-ex99",
+      "kind": "file",
+      "path": "8k-q3-2026-release-ex99.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/880266/000088026626000075/a2026earningsreleaseq3.htm",
+      "fetched_at": "2026-12-10T03:04:41+00:00",
+      "sha256": "06cb319aca8c0d36e541b796fc7efe4a6635c37a12335ed4c3442294de0a1c72",
+      "description": "Q3 2026 earnings release, 8-K EX-99.1 (October 29, 2026)"
+    },
+    {
+      "id": "8k-q2-2026-release-ex99",
+      "kind": "file",
+      "path": "8k-q2-2026-release-ex99.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/880266/000088026626000066/a2026earningsreleaseq2.htm",
+      "fetched_at": "2026-12-10T03:04:41+00:00",
+      "sha256": "b17945b08018d0b8df444ced75d556cd986151d9a45fcdb124b8e40348dd8a71",
+      "description": "Q2 2026 earnings release, 8-K EX-99.1 (July 30, 2026)"
+    },
+    {
+      "id": "8k-q4-2025-release-ex99",
+      "kind": "file",
+      "path": "8k-q4-2025-release-ex99.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/880266/000088026626000008/a2025earningsrelease-q4.htm",
+      "fetched_at": "2026-12-10T03:04:42+00:00",
+      "sha256": "663b5741caf3cd8eb2934fe360fcc03c9dae4fd27c89d9fba5b8286c743c2d7e",
+      "description": "Q4 and FY2025 earnings release with 2026 outlook, 8-K EX-99.1 (February 5, 2026)"
+    },
+    {
+      "id": "transcript-q3-2026",
+      "kind": "file",
+      "path": "transcript-q3-2026.txt",
+      "url": "https://stockanalysis.com/stocks/agco/transcripts/719954-q3-2026",
+      "fetched_at": "2026-12-10T03:11:38+00:00",
+      "sha256": "f934f64352dc104837acc0dc081451d658a9f55653d23282d3dab4d4eca4d728",
+      "description": "Q3 2026 earnings call transcript (October 29, 2026), text of the StockAnalysis transcript page"
+    },
+    {
+      "id": "stockanalysis-forecast-2026-12-08",
+      "kind": "file",
+      "path": "stockanalysis-forecast-2026-12-08.txt",
+      "url": "https://stockanalysis.com/stocks/agco/forecast/",
+      "fetched_at": "2026-12-10T03:11:38+00:00",
+      "sha256": "e17f5755490eaf9ceca3e794c0ebdb498c563cfea0e67c586c0b05ca7e909fbb",
+      "description": "S&P Global consensus and analyst targets via StockAnalysis, last updated December 8, 2026 (page text)"
+    },
+    {
+      "id": "stockanalysis-statistics-2026-12-08",
+      "kind": "file",
+      "path": "stockanalysis-statistics-2026-12-08.txt",
+      "url": "https://stockanalysis.com/stocks/agco/statistics/",
+      "fetched_at": "2026-12-10T03:11:38+00:00",
+      "sha256": "607dee1e510e9c4ea136f5632d0825959f7f09c65acef4549af7a7bd7dd6000c",
+      "description": "StockAnalysis statistics page: beta, short interest, EV, dividend (page text, December 8, 2026)"
+    },
+    {
+      "id": "analyst-meeting-2024-release",
+      "kind": "file",
+      "path": "analyst-meeting-2024-release.txt",
+      "url": "https://investors.agcocorp.com/news-releases/news-release-details/agco-raises-long-term-financial-targets-provides-2025-outlook",
+      "fetched_at": "2026-12-10T03:11:38+00:00",
+      "sha256": "d14a1c76d929ee8c7ccc84d49109c8a08fe765ee0fa608894bbe652acba89670",
+      "description": "December 19, 2024 analyst meeting release: 2029 targets (14-15% mid-cycle adjusted operating margin) and 2025 outlook"
+    }
+  ]
+}

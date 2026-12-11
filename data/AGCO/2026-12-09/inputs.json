@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "ticker": "AGCO",
+  "date": "2026-12-09",
+  "currency": "USD",
+  "origin": "run",
+  "values": {
+    "price": {
+      "value": 97.66,
+      "as_of": "2026-12-08",
+      "source": "data/prices/AGCO.csv (Yahoo Finance close)"
+    },
+    "ttm_revenue_m": {
+      "value": 10135.3,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax (ttm ytd), filed 2026-10-29",
+      "accession": "0000880266-26-000077"
+    },
+    "ttm_gross_profit_m": {
+      "value": 2533.8,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:GrossProfit (ttm ytd), filed 2026-10-29",
+      "accession": "0000880266-26-000077"
+    },
+    "ttm_operating_income_m": {
+      "value": 568.2,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:OperatingIncomeLoss (ttm ytd), filed 2026-10-29",
+      "accession": "0000880266-26-000077"
+    },
+    "ttm_net_income_m": {
+      "value": 279.4,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:NetIncomeLoss (ttm ytd), filed 2026-10-29",
+      "accession": "0000880266-26-000077"
+    },
+    "ttm_eps": {
+      "value": 3.89,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:EarningsPerShareDiluted (ttm ytd), filed 2026-10-29",
+      "accession": "0000880266-26-000077"
+    },
+    "ttm_ocf_m": {
+      "value": 545.2,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:NetCashProvidedByUsedInOperatingActivities (ttm ytd), filed 2026-10-29",
+      "accession": "0000880266-26-000077"
+    },
+    "ttm_capex_m": {
+      "value": 250.8,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:PaymentsToAcquirePropertyPlantAndEquipment (ttm ytd), filed 2026-10-29",
+      "accession": "0000880266-26-000077"
+    },
+    "cash_m": {
+      "value": 415.1,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:CashAndCashEquivalentsAtCarryingValue (instant), filed 2026-10-29",
+      "accession": "0000880266-26-000077"
+    },
+    "total_debt_m": {
+      "value": 2676.8,
+      "as_of": "2026-09-30",
+      "source": "Borrowings due within one year $536.1M + long-term debt $2,140.7M, sources/8k-q3-2026-release-ex99.htm (Q3 2026 release, October 29, 2026)",
+      "accession": "0000880266-26-000075",
+      "note": "Replaces the scaffolded LongTermDebt fact ($2,599.9M), which includes the current portion of long-term debt but not $76.9M of other short-term borrowings"
+    },
+    "shares_outstanding_m": {
+      "value": 68.9508,
+      "as_of": "2026-10-26",
+      "source": "SEC XBRL dei:EntityCommonStockSharesOutstanding (instant), filed 2026-10-29",
+      "accession": "0000880266-26-000077"
+    },
+    "diluted_shares_m": {
+      "value": 69.5,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding (latest period), filed 2026-10-29",
+      "accession": "0000880266-26-000077"
+    },
+    "ttm_fcf_m": {
+      "value": 294.4,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL operating_cash_flow - capex (ttm ytd), filed 2026-10-29",
+      "accession": "0000880266-26-000077"
+    },
+    "market_cap_m": {
+      "value": 6733.74,
+      "as_of": "2026-12-08",
+      "source": "price x shares_outstanding_m"
+    },
+    "net_debt_m": {
+      "value": 2261.7,
+      "as_of": "2026-09-30",
+      "source": "Total debt $2,676.8M less cash $415.1M, sources/8k-q3-2026-release-ex99.htm (Q3 2026 release, October 29, 2026)",
+      "accession": "0000880266-26-000075",
+      "note": "Seasonal peak; year-end 2025 net debt was $1,579.0M ($2,440.8M debt less $861.8M cash)"
+    },
+    "enterprise_value_m": {
+      "value": 9285.8,
+      "as_of": "2026-12-08",
+      "source": "Market cap $6,733.7M + net debt $2,261.7M + redeemable NCI $290.4M",
+      "note": "StockAnalysis shows $9.30B"
+    },
+    "book_value_per_share": {
+      "value": 58.96,
+      "as_of": "2026-09-30",
+      "source": "Stockholders equity $4,065.2M over 68.95M shares, sources/8k-q3-2026-release-ex99.htm (Q3 2026 release, October 29, 2026)",
+      "accession": "0000880266-26-000075"
+    },
+    "fy1_eps": {
+      "value": 5.49,
+      "as_of": "2026-12-08",
+      "source": "sources/stockanalysis-forecast-2026-12-08.txt (S&P Global consensus via StockAnalysis, updated 2026-12-08); adjusted (non-GAAP), 15 analysts, range $5.33-5.79"
+    },
+    "fy2_eps": {
+      "value": 7.14,
+      "as_of": "2026-12-08",
+      "source": "sources/stockanalysis-forecast-2026-12-08.txt (S&P Global consensus via StockAnalysis, updated 2026-12-08); adjusted (non-GAAP); range not shown (Pro)"
+    },
+    "fy1_revenue_m": {
+      "value": 9940.0,
+      "as_of": "2026-12-08",
+      "source": "sources/stockanalysis-forecast-2026-12-08.txt (S&P Global consensus via StockAnalysis, updated 2026-12-08); range $9.9-10.1B"
+    },
+    "fy2_revenue_m": {
+      "value": 10430.0,
+      "as_of": "2026-12-08",
+      "source": "sources/stockanalysis-forecast-2026-12-08.txt (S&P Global consensus via StockAnalysis, updated 2026-12-08)"
+    },
+    "street_target_mean": {
+      "value": 124.33,
+      "as_of": "2026-12-08",
+      "source": "sources/stockanalysis-forecast-2026-12-08.txt (S&P Global consensus via StockAnalysis, updated 2026-12-08); median $119, low $97, high $151; consensus Buy (5 Strong Buy, 2 Buy, 7 Hold, 1 Sell, 1 Strong Sell)"
+    },
+    "street_analysts": {
+      "value": 16,
+      "as_of": "2026-12-08",
+      "source": "sources/stockanalysis-forecast-2026-12-08.txt (S&P Global consensus via StockAnalysis, updated 2026-12-08)"
+    },
+    "week52_low": {
+      "value": 97.66,
+      "as_of": "2026-12-08",
+      "source": "data/prices/AGCO.csv, lowest close since 2025-12-08 (the latest close)"
+    },
+    "week52_high": {
+      "value": 140.49,
+      "as_of": "2026-02-13",
+      "source": "data/prices/AGCO.csv, highest close since 2025-12-08"
+    },
+    "guide_eps_low": {
+      "value": 5.5,
+      "as_of": "2026-10-29",
+      "source": "2026 adjusted EPS \"approximately $5.50\" (non-GAAP), sources/8k-q3-2026-release-ex99.htm (Q3 2026 release)",
+      "accession": "0000880266-26-000075",
+      "note": "February 5, 2026 guide: $5.50-6.00, $10.4-10.7B, 7.5-8.0%; July 30: $5.50-5.75, $10.1-10.2B, about 7.5%"
+    },
+    "guide_eps_high": {
+      "value": 5.5,
+      "as_of": "2026-10-29",
+      "source": "2026 adjusted EPS \"approximately $5.50\" (non-GAAP), sources/8k-q3-2026-release-ex99.htm (Q3 2026 release)",
+      "accession": "0000880266-26-000075",
+      "note": "February 5, 2026 guide: $5.50-6.00, $10.4-10.7B, 7.5-8.0%; July 30: $5.50-5.75, $10.1-10.2B, about 7.5%"
+    },
+    "guide_revenue_low_m": {
+      "value": 9800.0,
+      "as_of": "2026-10-29",
+      "source": "2026 net sales $9.8-10.0B, adjusted operating margin about 7.0%, sources/8k-q3-2026-release-ex99.htm (Q3 2026 release)",
+      "accession": "0000880266-26-000075"
+    },
+    "guide_revenue_high_m": {
+      "value": 10000.0,
+      "as_of": "2026-10-29",
+      "source": "2026 net sales $9.8-10.0B, sources/8k-q3-2026-release-ex99.htm (Q3 2026 release)",
+      "accession": "0000880266-26-000075"
+    },
+    "dividend_per_share": {
+      "value": 1.2,
+      "as_of": "2026-10-29",
+      "source": "$0.30 quarterly, sources/transcript-q3-2026.txt and 8-K release ($0.30 declared and paid in Q3 2026)",
+      "accession": "0000880266-26-000075"
+    },
+    "beta": {
+      "value": 1.09,
+      "as_of": "2026-12-08",
+      "source": "5-year beta, sources/stockanalysis-statistics-2026-12-08.txt"
+    },
+    "tax_rate_pct": {
+      "value": 32.0,
+      "as_of": "2026-10-29",
+      "source": "2026 effective tax rate guided 31-33%, sources/transcript-q3-2026.txt"
+    }
+  },
+  "notes": [
+    "Adjusted EPS is AGCO's non-GAAP measure and the basis of guidance and the S&P Global consensus; it excludes restructuring, PTx Trimble acquired-intangible amortization (about $0.63 a share a year), impairments, divestiture items and discrete tax items. GAAP and adjusted diverge widely: FY2025 GAAP $9.75 includes a $251.9M gain on the TAFE stake sale and a $259.9M tax benefit from a legal-entity reorganization; adjusted was $5.28.",
+    "Segments were realigned January 1, 2026: Mexico moved from North America to Latin America (formerly South America); prior periods are recast in the 2026 releases.",
+    "Peers captured for this call: DE, CNH, LNN (daily and monthly prices, SEC facts) and TITN (monthly, SEC facts). SIC 3523 has only DE and LNN, so capital.multiples falls back to unrelated SIC 35xx names for AGCO; the call uses the named peers directly.",
+    "Further figures used in the call and report: redeemable_nci_m: 290.4 as of 2026-09-30 (Redeemable noncontrolling interests (PTx Trimble, 15% held by Trimble), sources/8k-q3-2026-release-ex99.htm (Q3 2026 release, October 29, 2026); accession 0000880266-26-000075). 10-Q: may require the use of cash in certain instances beginning in 2027 | adj_eps_9m_2026: 3.42 as of 2026-09-30 (Adjusted diluted EPS, nine months (GAAP $2.59), sources/8k-q3-2026-release-ex99.htm (Q3 2026 release, October 29, 2026); accession 0000880266-26-000075) | adj_eps_q3_2026: 1.05 as of 2026-09-30 (Adjusted diluted EPS (GAAP $0.75; Q3 2025 adjusted $1.35), sources/8k-q3-2026-release-ex99.htm (Q3 2026 release, October 29, 2026); accession 0000880266-26-000075) | adj_operating_income_9m_2026_m: 416.0 as of 2026-09-30 (Adjusted income from operations, 5.8% margin (9M 2025: $485.9M, 6.8%), sources/8k-q3-2026-release-ex99.htm (Q3 2026 release, October 29, 2026); accession 0000880266-26-000075) | adj_eps_fy2025: 5.28 as of 2025-12-31 (Adjusted diluted EPS (GAAP $9.75), sources/8k-q4-2025-release-ex99.htm; accession 0000880266-26-000008) | adj_eps_fy2024: 7.5 as of 2024-12-31 (Adjusted diluted EPS (GAAP -$5.69), sources/8k-q4-2025-release-ex99.htm; accession 0000880266-26-000008) | fcf_fy2025_m: 740.2 as of 2025-12-31 (Operating cash flow $988.1M less capex $247.9M; 188% of $393.0M adjusted net income, sources/8k-q4-2025-release-ex99.htm; accession 0000880266-26-000008) | fcf_9m_2026_m: -380.6 as of 2026-09-30 (Operating cash flow -$218.4M less capex $162.2M, sources/8k-q3-2026-release-ex99.htm (Q3 2026 release, October 29, 2026); accession 0000880266-26-000075) | eme_operating_income_9m_2026_m: 656.5 as of 2026-09-30 (Europe/Middle East segment income; North America -$61.7M, Latin America -$55.3M, APA $39.2M; total segments $578.7M, sources/8k-q3-2026-release-ex99.htm (Q3 2026 release, October 29, 2026); accession 0000880266-26-000075) | buyback_remaining_m: 383.1 as of 2026-09-30 (Remaining authorization; $402M repurchased in 9M 2026 (May ASR $293.0M at $113.08; TAFE $56.8M at $115.33), sources/10q-q3-2026.htm.gz (Q3 2026 10-Q); accession 0000880266-26-000077) | tafe_shares: 12150152 as of 2025-12-31 (TAFE beneficial ownership (about 16.7% of 72.6M shares at year-end 2025); standstill and pro-rata buyback participation, sources/10k-2025.htm.gz; accession 0000880266-26-000010) | short_interest_pct_float: 7.37 as of 2026-12-08 (sources/stockanalysis-statistics-2026-12-08.txt; 4.21M shares, 5.14 days to cover) | industry_pct_of_midcycle_2026: 83 as of 2026-10-29 (Q3 2026 call: global industry about 83% of historical mid-cycle; Europe about 87% (normal range 90-110%), sources/transcript-q3-2026.txt) | midcycle_margin_target_2029_pct: 14.5 as of 2024-12-19 (14-15% adjusted mid-cycle operating margin by 2029, sources/analyst-meeting-2024-release.txt)"
+  ]
+}
