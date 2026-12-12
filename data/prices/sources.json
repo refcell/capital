@@ -29,6 +29,11 @@
     "url": "https://query1.finance.yahoo.com/v8/finance/chart/AGCO",
     "last_capture": "2026-12-10T03:03:31+00:00"
   },
+  "AGO": {
+    "source": "Yahoo Finance chart API v8 (close, adjclose)",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/AGO",
+    "last_capture": "2026-12-12T03:00:57+00:00"
+  },
   "APP": {
     "source": "Yahoo Finance chart API v8 (close, adjclose)",
     "url": "https://query1.finance.yahoo.com/v8/finance/chart/APP",
@@ -572,7 +577,7 @@
   "SPY": {
     "source": "Yahoo Finance chart API v8 (close, adjclose)",
     "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY",
-    "last_capture": "2026-12-10T03:03:31+00:00"
+    "last_capture": "2026-12-12T03:00:57+00:00"
   },
   "SSB": {
     "source": "Yahoo Finance chart API v8 (close, adjclose)",
