@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "ticker": "AGO",
+  "date": "2026-12-11",
+  "currency": "USD",
+  "origin": "run",
+  "values": {
+    "price": {
+      "value": 65.66,
+      "as_of": "2026-12-10",
+      "source": "data/prices/AGO.csv (Yahoo Finance close)"
+    },
+    "ttm_revenue_m": {
+      "value": 947.0,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:Revenues (ttm ytd), filed 2026-11-06",
+      "accession": "0001273813-26-000086"
+    },
+    "ttm_net_income_m": {
+      "value": 324.0,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:NetIncomeLoss (ttm ytd), filed 2026-11-06",
+      "accession": "0001273813-26-000086"
+    },
+    "ttm_eps": {
+      "value": 7.08,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:EarningsPerShareDiluted (ttm ytd), filed 2026-11-06",
+      "accession": "0001273813-26-000086"
+    },
+    "ttm_ocf_m": {
+      "value": 361.0,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:NetCashProvidedByUsedInOperatingActivities (ttm ytd), filed 2026-11-06",
+      "accession": "0001273813-26-000086"
+    },
+    "total_debt_m": {
+      "value": 1707.0,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:LongTermDebt (instant), filed 2026-11-06",
+      "accession": "0001273813-26-000086"
+    },
+    "shares_outstanding_m": {
+      "value": 43.9801,
+      "as_of": "2026-11-04",
+      "source": "SEC XBRL dei:EntityCommonStockSharesOutstanding (instant), filed 2026-11-06",
+      "accession": "0001273813-26-000086"
+    },
+    "diluted_shares_m": {
+      "value": 44.3,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding (latest period), filed 2026-11-06",
+      "accession": "0001273813-26-000086"
+    },
+    "market_cap_m": {
+      "value": 2887.73,
+      "as_of": "2026-12-10",
+      "source": "price x shares_outstanding_m"
+    },
+    "book_value_per_share": {
+      "value": 122.91,
+      "as_of": "2026-09-30",
+      "source": "Shareholders' equity attributable to AGL $5,403M over 43.96M shares, sources/8k-q3-2026-release-ex99.htm (Q3 2026 earnings release, November 5, 2026)",
+      "accession": "0001273813-26-000082",
+      "note": "GAAP. Adjusted operating shareholders' equity (excludes AOCI and non-economic fair value marks) was $5,802M, $131.99 a share; adjusted book value (ABV) $8,466M, $192.60 a share"
+    },
+    "tangible_book_value_per_share": {
+      "value": 122.91,
+      "as_of": "2026-09-30",
+      "source": "sources/8k-q3-2026-release-ex99.htm (Q3 2026 earnings release, November 5, 2026); goodwill and intangibles are immaterial (StockAnalysis P/TBV equals P/B, 0.52x)",
+      "accession": "0001273813-26-000082"
+    },
+    "cash_m": {
+      "value": 227.0,
+      "as_of": "2026-09-30",
+      "source": "Cash, condensed consolidated balance sheet, sources/8k-q3-2026-release-ex99.htm (Q3 2026 earnings release, November 5, 2026)",
+      "accession": "0001273813-26-000082",
+      "note": "Excludes $950M of short-term investments and $7.8B of other investments; holding-company liquidity was about $144M (Q3 2026 call)"
+    },
+    "dividend_per_share": {
+      "value": 1.52,
+      "as_of": "2026-09-30",
+      "source": "$0.38 a quarter in Q3 2026, 10-Q equity statement (sources/10q-q3-2026.htm.gz)",
+      "accession": "0001273813-26-000086"
+    },
+    "fy1_eps": {
+      "value": 7.49,
+      "as_of": "2026-11-18",
+      "source": "sources/stockanalysis-forecast-2026-12-12.txt (S&P Global consensus via StockAnalysis, last updated 2026-11-18); adjusted operating income per diluted share (non-GAAP), 2 analysts, range $7.40-7.57"
+    },
+    "fy2_eps": {
+      "value": 7.27,
+      "as_of": "2026-11-18",
+      "source": "sources/stockanalysis-forecast-2026-12-12.txt (S&P Global consensus via StockAnalysis, last updated 2026-11-18); adjusted (non-GAAP), range paywalled"
+    },
+    "fy1_revenue_m": {
+      "value": 894.58,
+      "as_of": "2026-11-18",
+      "source": "sources/stockanalysis-forecast-2026-12-12.txt (S&P Global consensus via StockAnalysis, last updated 2026-11-18); S&P Global revenue definition (FY2025 $832M)"
+    },
+    "fy2_revenue_m": {
+      "value": 878.89,
+      "as_of": "2026-11-18",
+      "source": "sources/stockanalysis-forecast-2026-12-12.txt (S&P Global consensus via StockAnalysis, last updated 2026-11-18)"
+    },
+    "street_target_mean": {
+      "value": 91.0,
+      "as_of": "2026-11-18",
+      "source": "sources/stockanalysis-forecast-2026-12-12.txt (S&P Global consensus via StockAnalysis, last updated 2026-11-18); UBS $91 (Nov 18), Roth MKM $85 (Nov 6), KBW $97 (Aug 13)"
+    },
+    "street_target_low": {
+      "value": 85.0,
+      "as_of": "2026-11-18",
+      "source": "sources/stockanalysis-forecast-2026-12-12.txt (S&P Global consensus via StockAnalysis, last updated 2026-11-18)"
+    },
+    "street_target_high": {
+      "value": 97.0,
+      "as_of": "2026-11-18",
+      "source": "sources/stockanalysis-forecast-2026-12-12.txt (S&P Global consensus via StockAnalysis, last updated 2026-11-18)"
+    },
+    "street_analysts": {
+      "value": 3,
+      "as_of": "2026-11-18",
+      "source": "sources/stockanalysis-forecast-2026-12-12.txt (S&P Global consensus via StockAnalysis, last updated 2026-11-18)"
+    },
+    "beta": {
+      "value": 0.61,
+      "as_of": "2026-12-12",
+      "source": "sources/stockanalysis-statistics-2026-12-12.txt (StockAnalysis statistics, 2026-12-12); 5-year beta"
+    },
+    "week52_low": {
+      "value": 65.66,
+      "as_of": "2026-12-10",
+      "source": "data/prices/AGO.csv, lowest close 2025-12-10 to 2026-12-10 (December 10, 2026)"
+    },
+    "week52_high": {
+      "value": 88.39,
+      "as_of": "2026-12-10",
+      "source": "data/prices/AGO.csv, highest close 2025-12-10 to 2026-12-10 (February 20, 2026)"
+    }
+  },
+  "notes": [
+    "Adjusted operating shareholders' equity $5,802M ($131.99 a share) and ABV $8,466M ($192.60) at September 30, 2026; $5,729M ($126.78) and $8,424M ($186.43) at December 31, 2025 (Q3 2026 release; December 31, 2025 financial supplement).",
+    "Adjusted operating income: 9M 2026 $256M ($5.68 a diluted share, including $42M from the asset management segment); FY2025 $445M ($9.08), 2024 $389M ($7.10), 2023 $648M ($10.78), 2022 $267M ($4.14), 2021 $470M ($6.32). Adjusted operating ROE 9M 2026 5.9%.",
+    "Below-investment-grade insured net par $8.0B of $281.1B at September 30, 2026: Thames Water $2,392M (internal B), Brightline $1,133M (CCC), PREPA $358M (CCC), Palomar Health $374M (CCC).",
+    "Buybacks: $500M in 2025 at $85.92; $130M in 9M 2026 at $83.70 ($10M in Q3); none October 1-November 4; $121M authorization remaining.",
+    "Scheduled financial guaranty earned premium from the in-force book (no new business): 2027 $303M, 2028 $280M, 2029 $257M, plus discount accretion of $40M, $38M, $35M (September 30, 2026 financial supplement)."
+  ]
+}

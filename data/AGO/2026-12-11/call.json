@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "ticker": "AGO",
+  "exchange": "NYSE",
+  "company": "Assured Guaranty Ltd.",
+  "sector": "Financials / financial guaranty insurance (municipal, infrastructure and structured finance bond insurance), plus annuity reinsurance (Assured Life Re) and a minority stake in Sound Point Capital Management",
+  "date": "2026-12-11",
+  "origin": "run",
+  "prior_call": null,
+  "research_status": "initial",
+  "research_status_text": "Initial, written on December 11, 2026 with the stock at a 52-week low ($65.66 close on December 10), five weeks after Q3 2026 results and a near-halt in buybacks",
+  "stance": "watch",
+  "bias": "positive",
+  "stance_text": "Watch, positive bias; fair value $92.98 at end-2029 (12.3% a year from $65.66). At 0.50x adjusted operating book value and 0.34x adjusted book value, the price pays for a 5% ROE and capital that stays locked up. A base case in which ROE climbs to 6.4% and buybacks resume at $150M a year is worth $100.53; a Thames Water and Brightline loss of $450M after tax is worth $57.43. Own below about $61, Avoid above about $93",
+  "rating_override_reason": null,
+  "primary_lens": "pb_roe",
+  "lens_text": "Value at December 31, 2029: year-end 2029 adjusted operating shareholders' equity per share (GAAP equity without AOCI and non-economic fair value marks) times an exit P/B (bear 0.38x, base 0.58x, bull 0.68x, set against AGO's own ten-year GAAP P/B bands of 0.49x p10, 0.59x p25, 0.66x median, 0.73x p75 and the ROE each case earns), plus dividends paid 2027-2029; undiscounted; cross-checked against adjusted book value (ABV) and P/E on adjusted operating EPS",
+  "price": {
+    "value": 65.66,
+    "currency": "USD",
+    "date": "2026-12-10"
+  },
+  "scenarios": {
+    "bear": {
+      "value": 57.43,
+      "weight": 0.3,
+      "revenue_cagr": -0.007,
+      "basis": "Thames Water and Brightline go wrong together: a Thames special administration or a recapitalization that haircuts Class A debt and a Brightline plan that fails or underperforms cost $250M and $200M of after-tax loss expense in 2027 and 2028 on top of a 5.0-5.2% core adjusted operating ROE. Buybacks stop until 2029 ($40M at about $55); dividends held at $1.52. Adjusted operating equity per share ends 2029 at $139.12 (year-end 2026e $133.54). At 0.38x, below AGO's own ten-year p10 GAAP P/B of 0.49x and equal to its November 2020 low, because the book has just taken a large credit loss and earns 5%, it is worth $52.87 plus $4.56 of dividends = $57.43; 2029 adjusted EPS $7.02, so 7.5x"
+    },
+    "base": {
+      "value": 100.53,
+      "weight": 0.5,
+      "revenue_cagr": 0.026,
+      "basis": "No large loss; ROE rises slowly as short-duration fund finance and other structured finance earn out faster (management: about 27-30% of structured finance earned premium and rising) and Assured Life Re starts earning on the Oceanview block. Adjusted operating ROE 5.4% / 5.9% / 6.4% (2027 EPS $7.38 against consensus $7.27; 2025 was 7.8%, 9M 2026 5.9%). After the promised capital update moves part of the rating buffer to reinsurance or other soft capital, buybacks resume at $150M a year at about $72 (2025: $500M; 2026: about $130M) and dividends grow about 8% a year ($1.64 / $1.76 / $1.88). Adjusted operating equity per share reaches $164.22 at end-2029; at 0.58x, just below AGO's own p25 GAAP P/B of 0.59x, = $95.25 plus $5.28 of dividends = $100.53; 2029 adjusted EPS $10.04, so 9.5x, close to AGO's ten-year median P/E of 8.9x"
+    },
+    "bull": {
+      "value": 127.45,
+      "weight": 0.2,
+      "revenue_cagr": 0.063,
+      "basis": "The capital plan works: reinsurance and soft capital release hard capital, PVP stays above $400M a year with faster-earning structured finance, Assured Life Re adds the second $1.0B Oceanview tranche and more deals, and Thames and Brightline resolve without loss. Adjusted operating ROE 6.2% / 7.2% / 8.0% (2023 was 10.8%, 2025 7.8%); buybacks $250M then $350M a year at about $85; dividends $1.68 / $1.84 / $2.04. Adjusted operating equity per share $179.25 at end-2029 x 0.68x (between AGO's own GAAP P/B median of 0.66x and p75 of 0.73x) = $121.89 plus $5.56 of dividends = $127.45; 2029 adjusted EPS $13.37, so 9.1x"
+    }
+  },
+  "fair_value": {
+    "value": 92.98,
+    "method": "weighted"
+  },
+  "horizon_years": 3,
+  "horizon_text": "Value at December 31, 2029 on year-end 2029 adjusted operating equity per share, undiscounted, plus dividends paid 2027-2029; 3.06 years after the 2026-12-10 price, annualized over the rule's 3 years (12.3% a year)",
+  "street": {
+    "target_mean": 91.0,
+    "target_median": 91.0,
+    "target_low": 85.0,
+    "target_high": 97.0,
+    "analysts": 3,
+    "rating_text": "Strong Buy (S&P Global: 2 Strong Buy, 1 Buy). UBS Buy $91 (November 18, 2026), Roth MKM Buy $85 (November 6), KBW Buy $97, cut from $101 (August 13)",
+    "as_of": "2026-11-18",
+    "source": "StockAnalysis forecast page (S&P Global Market Intelligence and TipRanks), sources/stockanalysis-forecast-2026-12-12.txt"
+  },
+  "deviation_from_street": {
+    "pct": 2.2,
+    "reason": "Our $92.98 is an end-2029 value against the Street's 12-month $91.00 mean from three analysts, so the level matches by coincidence. Our base 2027 adjusted EPS of $7.38 is close to the $7.27 consensus; the difference is in the range: our bear assumes a $450M after-tax Thames and Brightline loss and is worth $57.43, below the lowest Street target of $85."
+  },
+  "thesis": "Assured Guaranty, the largest bond insurer, trades at $65.66, 0.50x its adjusted operating equity of $131.99 a share, 0.53x GAAP book and 0.34x its own adjusted book value of $192.60, its lowest GAAP P/B since September 2021 (14 of the last 119 month-ends were lower, the low 0.38x in November 2020), because its two growth stories now compete with buybacks for capital. After retiring about 81% of its shares since 2013, AGO bought back only $10M in Q3 2026 against $118M a year earlier, while management holds a rating buffer in hard capital, funds the new annuity reinsurer and lends up to $192M into the Brightline restructuring. The insured book is growing again (9M 2026 PVP $280M, up 44%; full-year guide above $400M) and below-investment-grade exposure is falling ($8.0B, 2.9% of par), but adjusted operating ROE is about 5.9%. The call values year-end 2029 adjusted operating equity per share at 0.38-0.68x. If ROE rises to 6.4% and buybacks restart at $150M a year, book per share compounds to $164 and the stock is worth $100.53 with dividends; if Thames Water and Brightline together cost $450M after tax, it is worth $57.43. $57.43 / $100.53 / $127.45 at 30/50/20 gives $92.98, 12.3% a year: Watch with a positive bias, Own below about $61.",
+  "consensus_view": "Three analysts cover AGO, all Buy (UBS $91, Roth MKM $85, KBW $97), with a $91.00 mean, and the S&P Global consensus has adjusted EPS of $7.49 for 2026 and $7.27 for 2027 (two estimates), down from $9.08 in 2025. The stock has fallen from $88.39 on February 20, 2026 to $65.66 on December 10, a 52-week low, 26% lower, with 5.6% of shares sold short and a 14-day RSI of about 20. At 0.50x adjusted operating equity and 9.0x 2027 consensus EPS, the market prices AGO as a 5% ROE business whose excess capital will not come back to shareholders at these prices, with tail risk in Thames Water ($2.4B of insured par, internal rating B) and Brightline ($1.1B, CCC).",
+  "variant_view": "We think the capital is less trapped than the price says. Management told investors on November 6 that it is moving its rating buffer from hard to soft capital through reinsurance and other 'synthetic capital' and will report on this with Q4 results, and the CEO called buybacks at below 60% of book 'an outstanding transaction'. The three claims holding capital back are shrinking: Brightline's insured position moved from BIG-2 to BIG-1 internally and its parents' plan goes to a confirmation hearing on January 26, 2027; Thames creditors holding about 90% of debt have signed an extension that keeps interest paid until March 2028; and Assured Life Re closed its first deal (about $1.0B of MYGA reinsurance with Oceanview) on December 2. If buybacks resume at even $150M a year, a third of the 2025 pace, at about 0.55x book, adjusted operating equity per share compounds about 7% a year. Checkable: claim 2027-buybacks-100m (at least $100M of repurchases in 2027, 0.65) and claim fy26-q4-capital-update (a reinsurance or capital-structure transaction announced by the Q4 call, 0.55).",
+  "why_opportunity": [
+    "behavioral"
+  ],
+  "edge": null,
+  "catalysts": [
+    {
+      "event": "Thames Water restructuring plan sanction hearing (SPP extension to March 2028)",
+      "timing": "January 13, 2027; effective in the week of February 1",
+      "date": "2027-01-13",
+      "kind": "hard",
+      "what_it_proves": "Whether Class A debt, including AGO's £1.8B ($2.4B) of insured par, keeps receiving interest through March 2028 while a recapitalization is negotiated",
+      "value_impact": "Sanction removes the near-term claim risk the bear's $250M 2027 loss depends on; failure and a special administration move 10 points of weight from base to bear (about -$4.3 of fair value)"
+    },
+    {
+      "event": "Brightline parents' Chapter 11 plan confirmation hearing",
+      "timing": "January 26, 2027 (ballots due January 19)",
+      "date": "2027-01-26",
+      "kind": "hard",
+      "what_it_proves": "Whether the $490M of new capital reaches Brightline Trains Florida (AGO committed $70M of pari passu senior debt and up to $122M of DIP funding) and the interest deferral for January 2027 to January 2028 coupons is in place",
+      "value_impact": "Confirmation supports the base; failure brings Brightline claims forward and toward the bear's $200M 2028 loss"
+    },
+    {
+      "event": "Q4 and FY2026 results with the promised capital update (reinsurance or other soft capital) and FY2026 PVP",
+      "timing": "About February 25, 2027 (last year February 26, 2026)",
+      "date": "2027-02-25",
+      "kind": "hard",
+      "what_it_proves": "Whether hard capital is released for buybacks in 2027, whether PVP exceeded $400M, and how fast faster-earning structured finance lifts earned premium",
+      "value_impact": "A new authorization of $300M or more with a soft-capital transaction moves 10 points from base to bull (about +$2.7); no buybacks and no capital transaction move 10 points from base to bear (about -$4.3)"
+    },
+    {
+      "event": "PREPA litigation and mediation (mediation extended through April 2027; bondholders' $2.85B equitable accounting motion filed December 8, 2026)",
+      "timing": "2027",
+      "date": null,
+      "kind": "soft",
+      "what_it_proves": "Whether AGO's $358M of insured PREPA par is resolved and at what recovery",
+      "value_impact": "Small: $358M of par, most of it already reserved; a favorable ruling releases reserves"
+    },
+    {
+      "event": "Assured Life Re's further deals, including the option to reinsure 25% of Oceanview's new MYGA business for 18 months (about $1.0B more)",
+      "timing": "2027",
+      "date": null,
+      "kind": "soft",
+      "what_it_proves": "Whether the annuity platform earns a return above AGO's cost of equity and how much capital it consumes",
+      "value_impact": "Supports the bull's ROE path; heavy capital use without returns supports the bear's locked-up capital"
+    }
+  ],
+  "premortem": [
+    {
+      "reason": "Thames Water goes into special administration and the UK government imposes a haircut on Class A creditors as the price of a rescue. AGO pays claims on its £1.8B of insured par over many years and reserves $400M or more, rating agencies charge more capital against UK utilities (Southern Water, the next largest at $2.8B, is BBB-), buybacks stop, and the stock sits at 0.40x book.",
+      "signal": "The January 13, 2027 sanction hearing fails or is adjourned; an application for special administration; Southern Water or another UK water name moved below investment grade by AGO"
+    },
+    {
+      "reason": "Brightline's ridership and fares disappoint after the restructuring; the senior bonds AGO insures ($1.13B, 51% of the series) need claims from 2028, and AGO's $192M of new money ranks alongside them, so losses land twice.",
+      "signal": "Plan confirmation slips past March 2027 or the outside date; Brightline Florida monthly revenue below 2025; AGO raises the Brightline expected loss or pays a claim"
+    },
+    {
+      "reason": "Capital stays locked up: management keeps the rating buffer in hard capital, funds Assured Life Re's growth and buys back $50M a year or less, so adjusted operating ROE stays near 5% and the market pays 0.45x for a book that grows only with retained earnings.",
+      "signal": "No soft-capital or reinsurance transaction by the Q4 2026 call; 2027 repurchases below $100M; no new repurchase authorization when the $121M runs out"
+    },
+    {
+      "reason": "Credit losses in the investment portfolio and the new annuity block: CLO subordinated notes, Sound Point funds and the MYGA assets managed by Oceanview (90% of the block) lose value in a credit downturn; realized losses (9M 2026 $36M) and alternative-investment losses cut adjusted operating income.",
+      "signal": "Quarterly realized investment losses above $25M; negative equity in earnings of investees; an impairment at Assured Life Re"
+    }
+  ],
+  "kill_criteria": [
+    {
+      "condition": "Adjusted operating shareholders' equity per share below $130 at December 31, 2027 (year-end 2026e about $133.50)",
+      "check_by": "2028-03-15",
+      "status": "open",
+      "note": null
+    },
+    {
+      "condition": "After-tax loss expense or economic loss development on Thames Water or Brightline of more than $250M in a single year",
+      "check_by": "2028-03-15",
+      "status": "open",
+      "note": null
+    },
+    {
+      "condition": "FY2027 adjusted operating ROE below 4.5%",
+      "check_by": "2028-03-15",
+      "status": "open",
+      "note": null
+    },
+    {
+      "condition": "Share repurchases below $50M in 2027 while the stock trades below 0.6x adjusted operating book value",
+      "check_by": "2028-03-15",
+      "status": "open",
+      "note": null
+    }
+  ],
+  "claims": [
+    {
+      "id": "fy26-adj-op-eps-730",
+      "claim": "AGO reports FY2026 adjusted operating income per diluted share of at least $7.30.",
+      "probability": 0.7,
+      "resolve_by": "2027-03-31"
+    },
+    {
+      "id": "fy26-pvp-400",
+      "claim": "AGO reports FY2026 financial guaranty PVP above $400 million.",
+      "probability": 0.8,
+      "resolve_by": "2027-03-31"
+    },
+    {
+      "id": "fy26-q4-capital-update",
+      "claim": "By AGO's Q4 2026 earnings call, AGO announces a reinsurance, contingent capital or other capital-structure transaction intended to replace hard capital in its rating buffer.",
+      "probability": 0.55,
+      "resolve_by": "2027-03-31"
+    },
+    {
+      "id": "brightline-plan-confirmed",
+      "claim": "The Chapter 11 plan of Brightline's parent companies (the cases filed September 24, 2026 in New Jersey) is confirmed by March 31, 2027.",
+      "probability": 0.65,
+      "resolve_by": "2027-04-15"
+    },
+    {
+      "id": "2027-buybacks-100m",
+      "claim": "AGO repurchases at least $100 million of its common shares in calendar 2027.",
+      "probability": 0.65,
+      "resolve_by": "2028-03-31"
+    },
+    {
+      "id": "aoe-ps-140-end27",
+      "claim": "AGO's adjusted operating shareholders' equity per share is at least $140.00 at December 31, 2027.",
+      "probability": 0.6,
+      "resolve_by": "2028-03-31"
+    },
+    {
+      "id": "ago-above-6566-end27",
+      "claim": "AGO closes 2027 (last trading day) above $65.66, the price of this call.",
+      "probability": 0.65,
+      "resolve_by": "2028-01-15"
+    }
+  ],
+  "resolutions": [],
+  "change_my_mind": [
+    "Toward Own: a price at or below about $61 at these weights (15% a year), or a new buyback authorization of $300M or more with a soft-capital transaction at the Q4 2026 call; at 20/50/30 the value is $99.99 (15.0% a year)",
+    "Toward Own: Thames recapitalization agreed without a haircut to Class A debt and Brightline's plan confirmed, which removes most of the bear's loss",
+    "Toward Avoid: a price above about $93, or a Thames special administration with a reserve above $250M after tax (fires a kill criterion; the bear's $57.43 becomes the anchor)",
+    "Toward Avoid: no buybacks in 1H 2027 and adjusted operating ROE below 5%; 40/45/15 gives $87.33 (10.0% a year), still Watch, so this alone moves the bias, not the stance"
+  ],
+  "base_rate": null,
+  "update": null,
+  "next_review": "2027-02-26",
+  "next_review_trigger": "Q4 and FY2026 results with the capital update (last year's 8-K Item 2.02 was February 26, 2026); earlier on the January 13 Thames sanction hearing or the January 26 Brightline confirmation hearing",
+  "artifacts": {
+    "report": {
+      "path": "research/AGO.md",
+      "commit": null
+    },
+    "model": {
+      "path": "models/AGO/2026-12-11.xlsx",
+      "commit": null
+    },
+    "build_script": {
+      "path": "models/_build_AGO.py",
+      "commit": null
+    },
+    "projection": {
+      "path": "projections/AGO.md",
+      "commit": null
+    }
+  },
+  "evidence": {},
+  "notes": [
+    "All EPS and ROE in the scenarios are adjusted operating (non-GAAP, AGO's own measure and the basis of consensus): net income attributable to AGL without realized investment gains and losses, non-credit fair value of credit derivatives and CCS, FX remeasurement and Assured Life Re hedge marks. 9M 2026: GAAP $4.55 a share, adjusted $5.68. FY2025: GAAP $10.26, adjusted $9.08.",
+    "Year-end 2026e adjusted operating equity is $5,802M at September 30 plus about $80M of Q4 adjusted operating income (consensus FY2026 $7.49 less 9M $5.68 = $1.81 on about 44.2M diluted shares), less $17M of dividends, plus $5M of share-based compensation, with no Q4 buyback (none October 1-November 4): $5,870M, $133.54 a share on 43.96M shares.",
+    "Exit multiples: AGO's own monthly GAAP P/B over 2017-2026 (data/prices/monthly/AGO.csv on SEC equity and share counts): p10 0.49x, p25 0.59x, median 0.66x, p75 0.73x, p90 0.79x; today 0.53x GAAP and 0.50x adjusted operating. Adjusted operating equity ran 1-10% above GAAP equity in 2022-2026 (unrealized investment losses) and 5% below in 2021, so the bands on adjusted operating book are a little lower. Own P/E (capital.multiples, GAAP): median 8.9x, p25 6.8x, p75 11.0x. Mortgage insurers (RDN, MTG, ESNT) trade on median GAAP P/B of 1.04-1.15x at ROEs in the low-to-mid teens; MBI has no meaningful P/E. capital.multiples' SIC 63xx peer group (CNC, GNW, THG) is not comparable and is not used.",
+    "Sensitivities (printed by the build script): base exit P/B 0.45x $79.18, 0.50x $87.39, 0.66x $113.67, 0.75x $128.45; with no required return the price implies 0.37x base 2029 adjusted operating book; at a 10% required return 0.50x, today's multiple. Weights 40/45/15 $87.33 (10.0% a year), 25/50/25 $96.48 (13.7%), 20/50/30 $99.99 (15.0%). The weighted value implies 15% a year from about $61.14.",
+    "Cross-check on ABV: the base value of $100.53 is 0.52x today's ABV of $192.60, which adds $76.30 a share of deferred premium revenue net of expected losses and is AGO's own measure of intrinsic value excluding franchise value.",
+    "Below-investment-grade exposure at September 30, 2026 was $8.0B of $281.1B net par (2.9%, from 4.1% a year earlier per Q3 commentary): Thames $2,392M (B), Brightline $1,133M (CCC), Westchester Medical Center $540M, Coventry & Rugby Hospital $542M, Palomar Health $374M (CCC), PREPA $358M (CCC). Net expected loss to be paid was $113M after a $27M Q3 economic benefit.",
+    "Peers captured for this call: MBI, RDN, MTG and ESNT monthly prices and SEC facts.",
+    "The stock fell from $75.90 on November 16 to $65.66 on December 10 without a company filing that explains it; in that window Thames Water's plan was convened (November 27), Brightline's parents filed their plan and an interest-deferral solicitation (late November and December 4), and Assured Life Re closed the Oceanview deal (December 2). The cause of the decline is not established."
+  ]
+}

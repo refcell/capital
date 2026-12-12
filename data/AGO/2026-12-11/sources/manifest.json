@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "prices",
+      "kind": "repo",
+      "path": "data/prices/AGO.csv",
+      "commit": "be61d73bd67d",
+      "sha256": "cb4b4bd15bacaf664ab5766b4f8973b2725bb7bd089e84852abff3add58391e4",
+      "description": "Daily closes captured by capital.prices"
+    },
+    {
+      "id": "sec-facts",
+      "kind": "repo",
+      "path": "data/sec/facts/AGO.csv",
+      "commit": "be61d73bd67d",
+      "sha256": "5ba22bd775d4e1b90bb6adb2b839d10e7e51b5ce7d312efa64060d9356f1addf",
+      "description": "Point-in-time SEC XBRL facts captured by capital.sec"
+    },
+    {
+      "id": "calendar",
+      "kind": "repo",
+      "path": "data/calendar/earnings.csv",
+      "commit": "be61d73bd67d",
+      "sha256": "1d7e14a7aae0a3564db9475b3dad8b82984328041214178cf91f3cf4a9efce54",
+      "description": "SEC 8-K Item 2.02 releases and periodic filings"
+    },
+    {
+      "id": "8k-q3-2026-release-ex99",
+      "kind": "file",
+      "path": "8k-q3-2026-release-ex99.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1273813/000127381326000082/agl3q26earningsrelease.htm",
+      "fetched_at": "2026-12-12T03:11:00+00:00",
+      "sha256": "374e7dba005dda7573bd02ce7f027f0b58465259a47902f1d767ee9630b5dec6",
+      "description": "Q3 2026 earnings release (8-K Exhibit 99.1, November 5, 2026), accession 0001273813-26-000082"
+    },
+    {
+      "id": "financial-supplement-q3-2026-htm",
+      "kind": "file",
+      "path": "financial-supplement-q3-2026.htm.gz",
+      "url": "https://www.sec.gov/Archives/edgar/data/1273813/000127381326000082/agl3q26supplement.htm",
+      "fetched_at": "2026-12-12T03:11:00+00:00",
+      "sha256": "08f4fde9f5d05bcb22d526833c22f3b496695159e56c92214865177b2939de70",
+      "description": "September 30, 2026 financial supplement (8-K Exhibit 99.2, gzip), accession 0001273813-26-000082"
+    },
+    {
+      "id": "10q-q3-2026-htm",
+      "kind": "file",
+      "path": "10q-q3-2026.htm.gz",
+      "url": "https://www.sec.gov/Archives/edgar/data/1273813/000127381326000086/ago-20260930.htm",
+      "fetched_at": "2026-12-12T03:11:00+00:00",
+      "sha256": "1973069961a1f5ac86b7e494970c1ae0336b527c7c06b2b085275161d5ed5a91",
+      "description": "Form 10-Q for the quarter ended September 30, 2026 (gzip), accession 0001273813-26-000086"
+    },
+    {
+      "id": "financial-supplement-q4-2025-htm",
+      "kind": "file",
+      "path": "financial-supplement-q4-2025.htm.gz",
+      "url": "https://www.sec.gov/Archives/edgar/data/1273813/000127381326000009/agl4q25supplement.htm",
+      "fetched_at": "2026-12-12T03:11:00+00:00",
+      "sha256": "46b38ed0693b616d4b9af3e051d807ea21b8ace4fe426256da0a4e87d2f204a3",
+      "description": "December 31, 2025 financial supplement with five-year summary and non-GAAP reconciliations (gzip), accession 0001273813-26-000009"
+    },
+    {
+      "id": "transcript-q3-2026",
+      "kind": "file",
+      "path": "transcript-q3-2026.txt",
+      "url": "https://stockanalysis.com/stocks/ago/transcripts/727702-q3-2026/",
+      "fetched_at": "2026-12-12T03:11:00+00:00",
+      "sha256": "fff84cf2c01557c8495a70ffe9e7793ecefca763e80c43da08449b284d956454",
+      "description": "Q3 2026 earnings call transcript, November 6, 2026 (StockAnalysis, converted to text)"
+    },
+    {
+      "id": "stockanalysis-forecast-2026-12-12",
+      "kind": "file",
+      "path": "stockanalysis-forecast-2026-12-12.txt",
+      "url": "https://stockanalysis.com/stocks/ago/forecast/",
+      "fetched_at": "2026-12-12T03:11:00+00:00",
+      "sha256": "a57279a2c2c8ba3f656db72a4351891c8ae607330160e9ba4915ef2476ad8083",
+      "description": "StockAnalysis forecast page: S&P Global consensus (3 targets, 2 EPS estimates), fetched 2026-12-12"
+    },
+    {
+      "id": "stockanalysis-statistics-2026-12-12",
+      "kind": "file",
+      "path": "stockanalysis-statistics-2026-12-12.txt",
+      "url": "https://stockanalysis.com/stocks/ago/statistics/",
+      "fetched_at": "2026-12-12T03:11:00+00:00",
+      "sha256": "93afd8e65ab6133504cb097e61a0a2c15dd79d779f2815e3ddbb6567856a88e5",
+      "description": "StockAnalysis statistics page: short interest, beta, dividend, fetched 2026-12-12"
+    },
+    {
+      "id": "oceanview-release-2026-12-02",
+      "kind": "file",
+      "path": "oceanview-release-2026-12-02.txt",
+      "url": "https://info.assuredguaranty.com/press-room/all-press-releases/news-details/2026/Assured-Life-Reinsurance-Closes-Annuity-Reinsurance-Transaction-with-Oceanview-Life-and-Annuity-Company/default.aspx",
+      "fetched_at": "2026-12-12T03:11:00+00:00",
+      "sha256": "a5496fcb4d6aca6163b763629b960dc184cc9fcdf8c3478c44ecc3d362bb0fc4",
+      "description": "Assured Life Re closes about $1.0B MYGA reinsurance with Oceanview, December 2, 2026 (excerpt)"
+    },
+    {
+      "id": "thames-water-spp-extension-2026-11-09",
+      "kind": "file",
+      "path": "thames-water-spp-extension-2026-11-09.txt",
+      "url": "https://www.thameswater.co.uk/news/2026/nov/rp15-tsa-and-psl-announcement",
+      "fetched_at": "2026-12-12T03:11:06+00:00",
+      "sha256": "2f023f713c6f08ed3e9957cd78d989702f457b469cdf450d659b45a754f3876b",
+      "description": "Thames Water SPP extension transaction support agreement and timetable, November 9, 2026 (excerpt)"
+    },
+    {
+      "id": "brightline-plan-2026-12-05",
+      "kind": "file",
+      "path": "brightline-plan-2026-12-05.txt",
+      "url": "https://www.railway.supply/brightline-parent-companies-file-chapter-11-plan-propose-jan-26-hearing",
+      "fetched_at": "2026-12-12T03:11:06+00:00",
+      "sha256": "b5ef1e71cbb6f8e17410531883038f232b6ba63efed9e1cc0b21513b96b737f4",
+      "description": "Brightline parent companies file Chapter 11 plan; January 26, 2027 confirmation hearing; interest deferral solicitation (Railway Supply, December 5, 2026)"
+    }
+  ]
+}
