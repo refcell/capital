@@ -114,6 +114,15 @@
       "fetched_at": "2026-12-12T03:11:06+00:00",
       "sha256": "b5ef1e71cbb6f8e17410531883038f232b6ba63efed9e1cc0b21513b96b737f4",
       "description": "Brightline parent companies file Chapter 11 plan; January 26, 2027 confirmation hearing; interest deferral solicitation (Railway Supply, December 5, 2026)"
+    },
+    {
+      "id": "uk-government-response-thames-2026-12-04",
+      "kind": "file",
+      "path": "uk-government-response-thames-2026-12-04.txt",
+      "url": "https://publications.parliament.uk/pa/cm5902/cmselect/cmenvfru/869/report.html",
+      "fetched_at": "2026-12-12T03:24:01+00:00",
+      "sha256": "189198a933bc0795bfe972a27759146f9bdca4db7ba55f95f41c78e82be5c89a",
+      "description": "UK Government response to the EFRA Committee on Thames Water and special administration, published December 4, 2026 (excerpt; direct download 403)"
     }
   ]
 }
