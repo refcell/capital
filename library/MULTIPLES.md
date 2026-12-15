@@ -12,8 +12,9 @@ Point in time: each month uses the as-traded close and SEC facts filed by the mo
 | [ACHR](ACHR.md) | Aircraft | — | — | 202.1x | — | — | — | SIC 37xx, 3 names: 3.4x, 315.1x |
 | [ACI](ACI.md) | Retail-Grocery Stores | — | 8.8–13.1x | 0.2x | 0.2–0.3x | 38.9x | 9.5–13.8x | SIC 54xx, 1 names: 0.5x, 9.4x |
 | [ACM](ACM.md) | Services-Engineering Services | 31.5x | 27.6–53.7x | 0.6x | 0.6–0.8x | 14.6x | 15.3–29.9x | — |
-| [AEG](AEG.md) | Life Insurance | — | — | — | — | — | — | SIC 63xx, 3 names: 0.5x, 23.8x |
+| [AEG](AEG.md) | Life Insurance | — | — | — | — | — | — | SIC 63xx, 4 names: 0.9x, 17.8x |
 | [AGCO](AGCO.md) | Farm Machinery & Equipment | 24.3x | 10.7–25.5x | 0.9x | 0.7–1.0x | 15.7x | 9.9–17.3x | SIC 35xx, 6 names: 2.6x, 34.5x |
+| [AGO](AGO.md) | Surety Insurance | 9.0x | 6.8–11.0x | 4.8x | 4.0–5.9x | — | — | SIC 63xx, 3 names: 0.5x, 23.8x |
 | [APP](APP.md) | Services-Computer Programming, Data Processing, Etc. | 27.4x | 47.5–101.2x | 17.9x | 5.2–25.8x | 23.0x | 37.3–79.3x | SIC 737x, 15 names: 5.1x, 49.4x |
 | [AVGO](AVGO.md) | Semiconductors & Related Devices | 275.2x | 59.1–207.1x | 18.2x | 7.7–17.9x | 37.8x | 28.5–55.8x | SIC 36xx, 1 names: 15.0x, — |
 | [BANC](BANC.md) | National Commercial Banks | — | 12.7–24.1x | 3.2x | 2.6–136.1x | — | — | SIC 60xx, 2 names: 4.0x, 18.3x |
@@ -30,7 +31,7 @@ Point in time: each month uses the as-traded close and SEC facts filed by the mo
 | [CG](CG.md) | Investment Advice | 41.6x | 9.0–31.6x | 4.3x | 1.2–4.2x | — | — | SIC 62xx, 5 names: 8.4x, 23.9x |
 | [CHRD](CHRD.md) | Crude Petroleum & Natural Gas | 8.4x | 3.9–8.6x | 1.2x | 1.5–1.9x | 5.2x | 4.7–16.9x | — |
 | [CLBT](CLBT.md) | Services-Prepackaged Software | 40.5x | 8.2–37.7x | 6.1x | 4.1–9.2x | 43.5x | 59.1–79.4x | SIC 7372, 10 names: 5.1x, 61.2x |
-| [CNC](CNC.md) | Hospital & Medical Service Plans | 23.8x | 16.1–26.3x | 0.1x | 0.2–0.4x | 26.4x | 11.3–21.4x | SIC 63xx, 2 names: 0.9x, 35.6x |
+| [CNC](CNC.md) | Hospital & Medical Service Plans | 23.8x | 16.1–26.3x | 0.1x | 0.2–0.4x | 26.4x | 11.3–21.4x | SIC 63xx, 3 names: 1.3x, 11.8x |
 | [CNM](CNM.md) | Wholesale-Durable Goods, NEC | 19.1x | 19.6–26.2x | 1.5x | 1.3–1.8x | 15.2x | 12.5–17.4x | — |
 | [CRM](CRM.md) | Services-Prepackaged Software | 18.1x | 47.3–194.2x | 4.6x | 6.2–9.1x | 23.3x | 38.5–336.2x | SIC 7372, 10 names: 5.4x, 61.2x |
 | [CRS](CRS.md) | Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens) | 23.7x | 15.0–51.7x | 4.4x | 1.2–2.0x | 18.6x | 15.6–29.8x | — |
@@ -49,7 +50,7 @@ Point in time: each month uses the as-traded close and SEC facts filed by the mo
 | [FOUR](FOUR.md) | Services-Business Services, NEC | 0.4x | 0.5–0.6x | 1.5x | 0.9–4.1x | 18.7x | 7.3–20.4x | SIC 7389, 6 names: 2.5x, 26.0x |
 | [FRSH](FRSH.md) | Services-Prepackaged Software | 15.4x | — | 2.7x | 2.8–6.5x | 38.0x | — | SIC 7372, 10 names: 5.4x, 61.2x |
 | [GENI](GENI.md) | Services-Miscellaneous Amusement & Recreation | — | — | — | 0.1–0.3x | — | — | — |
-| [GNW](GNW.md) | Life Insurance | 59.3x | 3.0–16.3x | 0.5x | 0.4–0.5x | 88.5x | 5.0–83.1x | SIC 63xx, 2 names: 0.7x, 17.8x |
+| [GNW](GNW.md) | Life Insurance | 59.3x | 3.0–16.3x | 0.5x | 0.4–0.5x | 88.5x | 5.0–83.1x | SIC 63xx, 3 names: 1.3x, 11.8x |
 | [GPI](GPI.md) | Retail-Auto Dealers & Gasoline Stations | 8.2x | 5.8–11.5x | 0.1x | 0.1–0.2x | 2.9x | 3.5–5.3x | — |
 | [GRBK](GRBK.md) | Operative Builders | 8.0x | 7.8–11.2x | 1.4x | 1.0–1.5x | 39.6x | 11.1–42.3x | SIC 1531, 3 names: 1.1x, 13.1x |
 | [GTLB](GTLB.md) | Services-Prepackaged Software | — | — | 7.3x | 8.6–15.8x | — | — | SIC 7372, 10 names: 5.1x, 52.9x |
@@ -110,7 +111,7 @@ Point in time: each month uses the as-traded close and SEC facts filed by the mo
 | [STLA](STLA.md) | Motor Vehicles & Passenger Car Bodies | — | — | — | — | — | — | SIC 37xx, 4 names: 17.8x, 315.1x |
 | [STZ](STZ.md) | Beverages | — | — | — | — | — | — | SIC 208x, 3 names: 3.1x, 28.8x |
 | [TEAM](TEAM.md) | Services-Prepackaged Software | 429.9x | — | 5.5x | 11.0–28.2x | 128.7x | — | SIC 7372, 10 names: 5.1x, 44.5x |
-| [THG](THG.md) | Fire, Marine & Casualty Insurance | 11.8x | 11.5–21.1x | 1.3x | 0.9–1.1x | 8.6x | 9.9–13.4x | SIC 63xx, 2 names: 0.3x, 41.5x |
+| [THG](THG.md) | Fire, Marine & Casualty Insurance | 11.8x | 11.5–21.1x | 1.3x | 0.9–1.1x | 8.6x | 9.9–13.4x | SIC 63xx, 3 names: 0.5x, 23.8x |
 | [TIGR](TIGR.md) | Security Brokers, Dealers & Flotation Companies | — | — | 16.8x | 32.1–61.9x | — | — | SIC 62xx, 5 names: 4.3x, 31.1x |
 | [TLN](TLN.md) | Electric Services | — | — | 6.3x | 6.9–8.9x | 312.9x | 83.0–167.4x | SIC 49xx, 2 names: 2.7x, 12.2x |
 | [TMDX](TMDX.md) | Electromedical & Electrotherapeutic Apparatus | 25.8x | 22.4–73.8x | 4.0x | 7.4–22.5x | 33.6x | 32.1–61.3x | SIC 384x, 4 names: 2.8x, 62.1x |

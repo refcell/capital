@@ -41,7 +41,7 @@ From committed SEC XBRL facts filed on or before the call date (`python3 -m capi
 
 ## Earnings calendar
 
-Last release: 2026-09-02 (post-market 8-K Item 2.02, [0001730168-26-000076](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/)). Next release, estimated from the same quarter last year: 2026-12-10.
+Last release: 2026-09-02 (post-market 8-K Item 2.02, [0001730168-26-000076](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/)). Next release, estimated from the same quarter last year: 2027-03-03.
 
 ## Call history
 
