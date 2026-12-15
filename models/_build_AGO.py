@@ -65,14 +65,14 @@ HORIZON = 2029
 
 CASES = {
     "bear": dict(
-        weight=0.30,
+        weight=0.35,
         roe=[0.050, 0.050, 0.052], loss=[250.0, 200.0, 0.0],
         dps=[1.52, 1.52, 1.52], buyback=[0.0, 0.0, 40.0], bb_price=55.0,
         rev_g=[-0.04, 0.00, 0.02], pb=0.38,
         roe_2036=0.055, pe_2036=8.0,
     ),
     "base": dict(
-        weight=0.50,
+        weight=0.45,
         roe=[0.054, 0.059, 0.064], loss=[0.0, 0.0, 0.0],
         dps=[1.64, 1.76, 1.88], buyback=[150.0, 150.0, 150.0], bb_price=72.0,
         rev_g=[0.00, 0.04, 0.04], pb=0.58,
@@ -170,7 +170,7 @@ def main():
     print(f"\nWeighted value ${fv:.2f} ({cagr(fv):+.1%} a year from ${PRICE}); "
           f"15% a year from ${fv / 1.15 ** 3:.2f}; 0% from ${fv:.2f}")
     vals = {n: out[n][2] for n in CASES}
-    for w in [(0.40, 0.45, 0.15), (0.25, 0.50, 0.25), (0.20, 0.50, 0.30)]:
+    for w in [(0.40, 0.45, 0.15), (0.30, 0.50, 0.20), (0.20, 0.50, 0.30)]:
         v = sum(wi * vals[n] for wi, n in zip(w, CASES))
         print(f"  weights {'/'.join(f'{x:.0%}' for x in w)}: ${v:.2f} ({cagr(v):+.1%} a year)")
     b29 = out["base"][0][-1]
