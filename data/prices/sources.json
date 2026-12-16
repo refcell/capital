@@ -324,6 +324,11 @@
     "url": "https://query1.finance.yahoo.com/v8/finance/chart/KDP",
     "last_capture": "2026-11-11T07:36:43+00:00"
   },
+  "KEY": {
+    "source": "Yahoo Finance chart API v8 (close, adjclose)",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/KEY",
+    "last_capture": "2026-12-16T03:00:52+00:00"
+  },
   "KNF": {
     "source": "Yahoo Finance chart API v8 (close, adjclose)",
     "url": "https://query1.finance.yahoo.com/v8/finance/chart/KNF",
@@ -577,7 +582,7 @@
   "SPY": {
     "source": "Yahoo Finance chart API v8 (close, adjclose)",
     "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY",
-    "last_capture": "2026-12-12T03:00:57+00:00"
+    "last_capture": "2026-12-16T03:00:53+00:00"
   },
   "SSB": {
     "source": "Yahoo Finance chart API v8 (close, adjclose)",
