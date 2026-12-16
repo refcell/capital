@@ -1,0 +1,92 @@
+Stock Price Statistics 
+The stock price has decreased by 16.02% in the last 52 weeks. The beta is 1.07, so KeyCorp's price volatility has been similar to the market average. 
+ | Beta (5Y) | 1.07
+ | 52-Week Price Change | -16.02%
+ | 50-Day Moving Average | 20.26
+ | 200-Day Moving Average | 21.30
+ | Relative Strength Index (RSI) | 22.14
+ | Average Volume (20 Days) | 17,091,419 
+Short Selling Information 
+The latest short interest is 19,189, so 0.00% of the outstanding shares have been sold short. 
+ | Short Interest | 19,189
+ | Short Previous Month | 6,617
+ | Short % of Shares Out | 0.00%
+ | Short % of Float | 0.00%
+ | Short Ratio (days to cover) | n/a 
+Income Statement 
+In the last 12 months, KeyCorp had revenue of $7.58 billion and earned $1.97 billion in profits. Earnings per share was $1.82. 
+ | Revenue | 7.58B
+ | Gross Profit | 7.58B
+ | Operating Income | 2.69B
+ | Pretax Income | 2.69B
+ | Net Income | 1.97B
+ | EBITDA | n/a
+ | EBIT | n/a
+ | Earnings Per Share (EPS) | $1.82 Full Income Statement 
+Balance Sheet 
+The company has $2.81 billion in cash and $17.99 billion in debt, with a net cash position of -$15.18 billion or -$14.37 per share. 
+ | Cash & Cash Equivalents | 2.81B
+ | Total Debt | 17.99B
+ | Net Cash | -15.18B
+ | Net Cash Per Share | -$14.37
+ | Equity (Book Value) | 17.81B
+ | Book Value Per Share | 14.96
+ | Working Capital | -157.44B Full Balance Sheet 
+Cash Flow 
+In the last 12 months, operating cash flow was $1.64 billion and capital expenditures -$121.00 million, giving a free cash flow of $1.52 billion. 
+ | Operating Cash Flow | 1.64B
+ | Capital Expenditures | -121.00M
+ | Depreciation & Amortization | n/a
+ | Net Borrowing | 4.77B
+ | Free Cash Flow | 1.52B
+ | FCF Per Share | $1.44 Full Cash Flow Statement 
+Margins 
+ | Gross Margin | n/a
+ | Operating Margin | 35.52%
+ | Pretax Margin | 35.52%
+ | Profit Margin | 27.99%
+ | EBITDA Margin | n/a
+ | EBIT Margin | n/a
+ | FCF Margin | 20.01% 
+Dividends & Yields 
+This stock pays an annual dividend of $0.82, which amounts to a dividend yield of 4.73%. 
+ | Dividend Per Share | $0.82
+ | Dividend Yield | 4.73%
+ | Dividend Growth (YoY) | n/a
+ | Years of Dividend Growth | n/a
+ | Payout Ratio | 45.02%
+ | FCF Payout Ratio | 57.12%
+ | Buyback Yield | -0.81%
+ | Shareholder Yield | 3.92%
+ | Earnings Yield | 10.50%
+ | FCF Yield | 8.27% Dividend Details 
+Analyst Forecast 
+The average price target for KeyCorp is $24.90, which is 43.52% higher than the current price. The consensus rating is "Buy". 
+ | Price Target | $24.90
+ | Price Target Difference | 43.52%
+ | Analyst Consensus | Buy
+ | Analyst Count | 21
+ | Revenue Growth Forecast (3Y) | 6.81%
+ | EPS Growth Forecast (3Y) | 17.64% Stock Forecasts 
+Fair Value 
+There are several formulas that can be used to estimate the intrinsic value of a stock. 
+ | Lynch Fair Value
+ Upgrade
+ | Lynch Upside
+ Upgrade
+ | Graham Number
+ Upgrade
+ | Graham Upside
+ Upgrade
+ | Graham Formula Value
+ Upgrade
+ | Graham Formula Upside
+ Upgrade 
+Stock Splits 
+The last stock split was on March 9, 1998. It was a forward split with a ratio of 2:1. 
+ | Last Split Date | Mar 9, 1998
+ | Split Type | Forward
+ | Split Ratio | 2:1 
+Scores 
+ | Altman Z-Score | n/a
+ | Piotroski F-Score | 3 Data Source: S&P Global Market Intelligence Last updated: Dec 16, 2026 

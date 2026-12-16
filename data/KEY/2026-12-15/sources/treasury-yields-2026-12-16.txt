@@ -1,0 +1,14 @@
+Excerpts captured 2026-12-16 from FRED DGS10 (https://fred.stlouisfed.org/data/DGS10, last updated 2026-12-11)
+and the U.S. Treasury daily par yield curve as reported by https://retailinterest.com/treasury/yield-curve (yields for Dec 14, 2026).
+
+10-year Treasury constant maturity (FRED DGS10):
+2026-06-30: not captured
+2026-09-30: 5.29
+2026-10-20: 5.12
+2026-11-13: 5.15
+2026-12-08: 5.01
+2026-12-09: 4.92
+2026-12-10: 4.93
+
+Treasury par yield curve, Dec 14, 2026: 3-month 4.39%, 1-year 4.69%, 2-year 4.72%, 5-year 4.70%, 10-year 4.86%, 30-year 5.24%.
+Dec 12, 2025: 2-year 3.52%, 5-year 3.75%, 10-year 4.19%.

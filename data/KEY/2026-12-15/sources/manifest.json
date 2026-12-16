@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "prices",
+      "kind": "repo",
+      "path": "data/prices/KEY.csv",
+      "commit": "150d759b8bdc",
+      "sha256": "c4fcd3167e96feee1ccb0c8845585b755f3da86797fb269b1bad8129670a977d",
+      "description": "Daily closes captured by capital.prices"
+    },
+    {
+      "id": "sec-facts",
+      "kind": "repo",
+      "path": "data/sec/facts/KEY.csv",
+      "commit": "150d759b8bdc",
+      "sha256": "7c43fa9d58ec3bf730858d32373c053fea041b5f0b0e53a0fdb03713dab86843",
+      "description": "Point-in-time SEC XBRL facts captured by capital.sec"
+    },
+    {
+      "id": "calendar",
+      "kind": "repo",
+      "path": "data/calendar/earnings.csv",
+      "commit": "150d759b8bdc",
+      "sha256": "232d49072783b6cbe55cb35c274dc6743ede432bb7a2324f444d8f27505c4c3d",
+      "description": "SEC 8-K Item 2.02 releases and periodic filings"
+    },
+    {
+      "id": "8k-q3-2026-release-ex991-htm",
+      "kind": "file",
+      "path": "8k-q3-2026-release-ex991.htm.gz",
+      "url": "https://www.sec.gov/Archives/edgar/data/91576/000009157626000020/a3q26earningsrelease.htm",
+      "fetched_at": "2026-12-16T03:09:00+00:00",
+      "sha256": "b4dfb6e5f28c80f32aabc54ddc1fb035b2e4fd8dcc49065975df9e6c30248e17",
+      "description": "Q3 2026 earnings release and financial supplement (8-K Exhibit 99.1, October 20, 2026, gzip), accession 0000091576-26-000020"
+    },
+    {
+      "id": "8k-q3-2026-presentation-ex992",
+      "kind": "file",
+      "path": "8k-q3-2026-presentation-ex992.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/91576/000009157626000020/a3q26earningspresentatio.htm",
+      "fetched_at": "2026-12-16T03:09:00+00:00",
+      "sha256": "2135f644ef00446a50371d2dd4f3438905f9f3047648cdc4e610d9fd163faf98",
+      "description": "Q3 2026 earnings presentation with 2026 outlook and 4Q27 targets (8-K Exhibit 99.2), accession 0000091576-26-000020"
+    },
+    {
+      "id": "10q-q3-2026-htm",
+      "kind": "file",
+      "path": "10q-q3-2026.htm.gz",
+      "url": "https://www.sec.gov/Archives/edgar/data/91576/000009157626000023/key-20260930.htm",
+      "fetched_at": "2026-12-16T03:09:00+00:00",
+      "sha256": "b5107ab8df5a80d42b4ca19a783338a2f80208b74368fd8b0a0444ab92988424",
+      "description": "Form 10-Q for the quarter ended September 30, 2026 (gzip), accession 0000091576-26-000023"
+    },
+    {
+      "id": "8k-2026-12-07-goldman-conference-ex991",
+      "kind": "file",
+      "path": "8k-2026-12-07-goldman-conference-ex991.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/91576/000009157626000026/goldmansachsconferencepr.htm",
+      "fetched_at": "2026-12-16T03:09:00+00:00",
+      "sha256": "bda371bcf14fea5560711c01a6f3cde5015977f790f4ef9b3aace8ff74f15cff",
+      "description": "Goldman Sachs conference slides raising the 4Q27 ROTCE target to 17-19% (8-K Exhibit 99.1, December 7, 2026), accession 0000091576-26-000026"
+    },
+    {
+      "id": "8k-2026-11-13-series-e-redemption-ex991",
+      "kind": "file",
+      "path": "8k-2026-11-13-series-e-redemption-ex991.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/91576/000162828026073875/exhibit991pressreleasedate.htm",
+      "fetched_at": "2026-12-16T03:09:00+00:00",
+      "sha256": "fbcd11b314fb7e29f567eaa89a85e32607240cc177c156bb706bbd923e8c7320",
+      "description": "Notice of redemption of 00M Series E preferred on December 15, 2026 (8-K Exhibit 99.1), accession 0001628280-26-073875"
+    },
+    {
+      "id": "8k-2026-08-14-series-d-redemption-ex991",
+      "kind": "file",
+      "path": "8k-2026-08-14-series-d-redemption-ex991.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/91576/000162828026057141/exhibit991pressreleasedate.htm",
+      "fetched_at": "2026-12-16T03:09:00+00:00",
+      "sha256": "9ad4a5d72a3a19524c32fb650fd86847523014d6e6149c918dbfed24b3143c98",
+      "description": "Notice of redemption of 25M Series D preferred on September 15, 2026 (8-K Exhibit 99.1), accession 0001628280-26-057141"
+    },
+    {
+      "id": "8k-2026-11-02-senior-notes",
+      "kind": "file",
+      "path": "8k-2026-11-02-senior-notes.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/91576/000119312526443714/d156521d8k.htm",
+      "fetched_at": "2026-12-16T03:09:00+00:00",
+      "sha256": "b46bb748867a7250daa591924c0f9af77367ae62054361e5129fa8f4971d180f",
+      "description": "8-K: .0B 5.889% senior notes due 2032 issued November 2, 2026, accession 0001193125-26-443714"
+    },
+    {
+      "id": "stockanalysis-forecast-2026-12-16",
+      "kind": "file",
+      "path": "stockanalysis-forecast-2026-12-16.txt",
+      "url": "https://stockanalysis.com/stocks/key/forecast/",
+      "fetched_at": "2026-12-16T03:09:01+00:00",
+      "sha256": "66221338a87ffd9e2e7985589c338999a02342cade7d4397e838e58c7cf5dfc7",
+      "description": "StockAnalysis forecast page: S&P Global consensus rating, price targets and latest analyst actions, read 2026-12-16"
+    },
+    {
+      "id": "stockanalysis-forecast-data-2026-12-16",
+      "kind": "file",
+      "path": "stockanalysis-forecast-data-2026-12-16.txt",
+      "url": "https://stockanalysis.com/stocks/key/forecast/",
+      "fetched_at": "2026-12-16T03:10:54+00:00",
+      "sha256": "8945dc8a3a9d3473357fc826ffa92ee4449bb41e932612015f44d864cf4b375b",
+      "description": "StockAnalysis forecast page embedded estimates data (FY2026-2027 EPS and revenue consensus), read 2026-12-16"
+    },
+    {
+      "id": "stockanalysis-statistics-2026-12-16",
+      "kind": "file",
+      "path": "stockanalysis-statistics-2026-12-16.txt",
+      "url": "https://stockanalysis.com/stocks/key/statistics/",
+      "fetched_at": "2026-12-16T03:10:54+00:00",
+      "sha256": "c16c4d4eeaaded0da71a05396b1458f88b5046dccfc51471e8cb43626bc3dc23",
+      "description": "StockAnalysis statistics page (beta, RSI, dividend, short interest), read 2026-12-16"
+    },
+    {
+      "id": "transcript-goldman-conference-2026-12-08",
+      "kind": "file",
+      "path": "transcript-goldman-conference-2026-12-08.txt",
+      "url": "https://stockanalysis.com/stocks/key/transcripts/823228-goldman-sachs-2026-u-s-financial-services-conference/",
+      "fetched_at": "2026-12-16T03:10:54+00:00",
+      "sha256": "e6d199e4e858824e71025ae64048fa4ff716c86848e479750e79a463aa27e641",
+      "description": "Transcript of CEO Chris Gorman at the Goldman Sachs U.S. Financial Services Conference, December 8, 2026"
+    },
+    {
+      "id": "fed-capital-final-rule-2026-12-10",
+      "kind": "file",
+      "path": "fed-capital-final-rule-2026-12-10.txt",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+      "fetched_at": "2026-12-16T03:11:24+00:00",
+      "sha256": "79a435fb9b4f75454f9563888a9073b27e0ff76154c3d3b7effa9e1560db6794",
+      "description": "Federal Reserve press release on final capital rules (AOCI recognition for banks above $100B, effective January 1, 2028), December 10, 2026"
+    },
+    {
+      "id": "treasury-yields-2026-12-16",
+      "kind": "file",
+      "path": "treasury-yields-2026-12-16.txt",
+      "url": "https://fred.stlouisfed.org/data/DGS10",
+      "fetched_at": "2026-12-16T03:11:24+00:00",
+      "sha256": "d3404afca585f7d6367722ffc0cacd96352648e81a6ea04a3563aa6da677b989",
+      "description": "10-year Treasury yields September 30 to December 14, 2026 (FRED and Treasury par curve excerpts)"
+    },
+    {
+      "id": "market-context-2026-12-14",
+      "kind": "file",
+      "path": "market-context-2026-12-14.txt",
+      "url": "https://www.ctol.digital/news/wall-street-tech-rebound-regional-banks-bear-market-2027",
+      "fetched_at": "2026-12-16T03:11:24+00:00",
+      "sha256": "5166f9592cb678ae23d46fbd4e6d66860349bd4b1e9edf59f42d60ca0b2d1246",
+      "description": "Excerpts on the December 2026 bank selloff, Fed hike, KBW multiples, KeyCorp data-center loans and the Basel AOCI phase-in"
+    }
+  ]
+}

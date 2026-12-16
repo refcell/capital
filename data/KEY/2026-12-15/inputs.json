@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "ticker": "KEY",
+  "date": "2026-12-15",
+  "currency": "USD",
+  "origin": "run",
+  "values": {
+    "price": {
+      "value": 17.59,
+      "as_of": "2026-12-14",
+      "source": "data/prices/KEY.csv (Yahoo Finance close)"
+    },
+    "ttm_revenue_m": {
+      "value": 7974.0,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:Revenues (ttm ytd), filed 2026-11-03",
+      "accession": "0001628280-26-010546"
+    },
+    "ttm_net_income_m": {
+      "value": 2120.0,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:NetIncomeLoss (ttm ytd), filed 2026-11-03",
+      "accession": "0001628280-26-010546"
+    },
+    "ttm_eps": {
+      "value": 1.82,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:EarningsPerShareDiluted (ttm ytd), filed 2026-11-03",
+      "accession": "0001628280-26-010546"
+    },
+    "ttm_ocf_m": {
+      "value": 1637.0,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:NetCashProvidedByUsedInOperatingActivities (ttm ytd), filed 2026-11-03",
+      "accession": "0001628280-26-010546"
+    },
+    "ttm_capex_m": {
+      "value": 111.0,
+      "as_of": "2013-09-30",
+      "source": "SEC XBRL us-gaap:PaymentsToAcquirePropertyPlantAndEquipment (ttm ytd), filed 2013-10-31",
+      "accession": "0001193125-13-420258"
+    },
+    "total_debt_m": {
+      "value": 11473.0,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:LongTermDebt (instant), filed 2026-11-03",
+      "accession": "0000091576-26-000023"
+    },
+    "shares_outstanding_m": {
+      "value": 1055.9798,
+      "as_of": "2026-10-30",
+      "source": "SEC XBRL dei:EntityCommonStockSharesOutstanding (instant), filed 2026-11-03",
+      "accession": "0000091576-26-000023"
+    },
+    "diluted_shares_m": {
+      "value": 1064.266,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding (latest period), filed 2026-11-03",
+      "accession": "0000091576-26-000023"
+    },
+    "market_cap_m": {
+      "value": 18574.68,
+      "as_of": "2026-12-14",
+      "source": "price x shares_outstanding_m"
+    },
+    "book_value_per_share": {
+      "value": 15.01,
+      "as_of": "2026-09-30",
+      "source": "Q3 2026 earnings release and financial supplement (8-K Ex. 99.1, October 20, 2026), sources/8k-q3-2026-release-ex991.htm.gz",
+      "accession": "0000091576-26-000020"
+    },
+    "tangible_book_value_per_share": {
+      "value": 12.35,
+      "as_of": "2026-09-30",
+      "source": "Q3 2026 earnings release and financial supplement (8-K Ex. 99.1, October 20, 2026), sources/8k-q3-2026-release-ex991.htm.gz",
+      "accession": "0000091576-26-000020"
+    },
+    "street_target_mean": {
+      "value": 24.9,
+      "as_of": "2026-12-16",
+      "source": "StockAnalysis forecast page (S&P Global Market Intelligence), sources/stockanalysis-forecast-2026-12-16.txt and stockanalysis-forecast-data-2026-12-16.txt; 21 analysts, median $24, low $22, high $43"
+    },
+    "dividend_per_share": {
+      "value": 0.82,
+      "as_of": "2026-09-30",
+      "source": "Q3 2026 earnings release and financial supplement (8-K Ex. 99.1, October 20, 2026), sources/8k-q3-2026-release-ex991.htm.gz ($0.205 a quarter)",
+      "accession": "0000091576-26-000020"
+    },
+    "fy1_eps": {
+      "value": 1.8868,
+      "as_of": "2026-12-16",
+      "source": "StockAnalysis forecast page (S&P Global Market Intelligence), sources/stockanalysis-forecast-2026-12-16.txt and stockanalysis-forecast-data-2026-12-16.txt; normalized EPS, 17 estimates ($1.86-1.92)"
+    },
+    "fy2_eps": {
+      "value": 2.1766,
+      "as_of": "2026-12-16",
+      "source": "StockAnalysis forecast page (S&P Global Market Intelligence), sources/stockanalysis-forecast-2026-12-16.txt and stockanalysis-forecast-data-2026-12-16.txt; range paywalled"
+    },
+    "fy1_revenue_m": {
+      "value": 8095.85,
+      "as_of": "2026-12-16",
+      "source": "StockAnalysis forecast page (S&P Global Market Intelligence), sources/stockanalysis-forecast-2026-12-16.txt and stockanalysis-forecast-data-2026-12-16.txt; 11 estimates"
+    },
+    "fy2_revenue_m": {
+      "value": 8694.77,
+      "as_of": "2026-12-16",
+      "source": "StockAnalysis forecast page (S&P Global Market Intelligence), sources/stockanalysis-forecast-2026-12-16.txt and stockanalysis-forecast-data-2026-12-16.txt"
+    },
+    "street_target_low": {
+      "value": 22.0,
+      "as_of": "2026-12-16",
+      "source": "StockAnalysis forecast page (S&P Global Market Intelligence), sources/stockanalysis-forecast-2026-12-16.txt and stockanalysis-forecast-data-2026-12-16.txt",
+      "note": "Raymond James Hold $12 (December 14) is below this stated low"
+    },
+    "street_target_high": {
+      "value": 43.0,
+      "as_of": "2026-12-16",
+      "source": "StockAnalysis forecast page (S&P Global Market Intelligence), sources/stockanalysis-forecast-2026-12-16.txt and stockanalysis-forecast-data-2026-12-16.txt"
+    },
+    "street_analysts": {
+      "value": 21,
+      "as_of": "2026-12-16",
+      "source": "StockAnalysis forecast page (S&P Global Market Intelligence), sources/stockanalysis-forecast-2026-12-16.txt and stockanalysis-forecast-data-2026-12-16.txt"
+    },
+    "beta": {
+      "value": 1.07,
+      "as_of": "2026-12-16",
+      "source": "StockAnalysis statistics page, sources/stockanalysis-statistics-2026-12-16.txt (5-year)"
+    },
+    "week52_high": {
+      "value": 24.07,
+      "as_of": "2026-07-17",
+      "source": "MarketWatch data news December 9, 2026, sources/market-context-2026-12-14.txt"
+    },
+    "tax_rate_pct": {
+      "value": 22.0,
+      "as_of": "2026-10-20",
+      "source": "Q3 2026 earnings presentation 2026 outlook (GAAP tax rate about 22%), sources/8k-q3-2026-presentation-ex992.htm",
+      "accession": "0000091576-26-000020"
+    }
+  },
+  "notes": [
+    "ttm_capex_m is a stale 2013 XBRL fact picked by capital.new and is not used; a bank has no meaningful capex-based free cash flow (9M 2026 purchases of premises, equipment and software were $76M).",
+    "ttm_revenue_m (us-gaap:Revenues, $7,974M) differs from the company and S&P Global revenue definition (total taxable-equivalent revenue: FY2025 $7,513M, 9M 2026 $5,969M); the model uses the latter for comparison with consensus.",
+    "market_cap_m uses dei shares at October 30, 2026 (1,055.98M); the model starts from 1,058.18M at September 30 and the estimated Q4 buyback.",
+    "Bank figures the inputs schema has no key for, used by models/_build_KEY.py:",
+    "tangible_common_equity_m = 13068.0 as of 2026-09-30 (Q3 2026 earnings release and financial supplement (8-K Ex. 99.1, October 20, 2026), sources/8k-q3-2026-release-ex991.htm.gz (GAAP to non-GAAP reconciliation), accession 0000091576-26-000020)",
+    "key_shareholders_equity_m = 17809.0 as of 2026-09-30 (Q3 2026 earnings release and financial supplement (8-K Ex. 99.1, October 20, 2026), sources/8k-q3-2026-release-ex991.htm.gz, accession 0000091576-26-000020)",
+    "aoci_m = -3865.0 as of 2026-09-30 (Q3 2026 earnings release and financial supplement (8-K Ex. 99.1, October 20, 2026), sources/8k-q3-2026-release-ex991.htm.gz, accession 0000091576-26-000020)",
+    "preferred_stock_m = 1975.0 as of 2026-09-30 (Q3 2026 earnings release and financial supplement (8-K Ex. 99.1, October 20, 2026), sources/8k-q3-2026-release-ex991.htm.gz; $500M Series E redeemed December 15, 2026 per sources/8k-2026-11-13-series-e-redemption-ex991.htm, leaving $1,475M (Series F $425M, G $450M, H $600M), accession 0000091576-26-000020)",
+    "intangible_assets_m = 2814.0 as of 2026-09-30 (Q3 2026 earnings release and financial supplement (8-K Ex. 99.1, October 20, 2026), sources/8k-q3-2026-release-ex991.htm.gz, accession 0000091576-26-000020)",
+    "common_shares_outstanding_0930_m = 1058.176 as of 2026-09-30 (Q3 2026 earnings release and financial supplement (8-K Ex. 99.1, October 20, 2026), sources/8k-q3-2026-release-ex991.htm.gz, accession 0000091576-26-000020)",
+    "total_assets_m = 193102.0 as of 2026-09-30 (Q3 2026 earnings release and financial supplement (8-K Ex. 99.1, October 20, 2026), sources/8k-q3-2026-release-ex991.htm.gz, accession 0000091576-26-000020)",
+    "loans_m = 112993.0 as of 2026-09-30 (Q3 2026 earnings release and financial supplement (8-K Ex. 99.1, October 20, 2026), sources/8k-q3-2026-release-ex991.htm.gz, accession 0000091576-26-000020)",
+    "deposits_m = 153814.0 as of 2026-09-30 (Q3 2026 earnings release and financial supplement (8-K Ex. 99.1, October 20, 2026), sources/8k-q3-2026-release-ex991.htm.gz, accession 0000091576-26-000020)",
+    "cet1_ratio = 0.111 as of 2026-09-30 (Q3 2026 earnings release and financial supplement (8-K Ex. 99.1, October 20, 2026), sources/8k-q3-2026-release-ex991.htm.gz (estimated), accession 0000091576-26-000020)",
+    "marked_cet1_ratio = 0.09 as of 2026-09-30 (Q3 2026 earnings release and financial supplement (8-K Ex. 99.1, October 20, 2026), sources/8k-q3-2026-release-ex991.htm.gz (non-GAAP, includes AFS and pension AOCI), accession 0000091576-26-000020)",
+    "risk_weighted_assets_m = 153761.0 as of 2026-09-30 (Q3 2026 earnings release and financial supplement (8-K Ex. 99.1, October 20, 2026), sources/8k-q3-2026-release-ex991.htm.gz (estimated), accession 0000091576-26-000020)",
+    "rotce_q3_2026 = 0.1511 as of 2026-09-30 (Q3 2026 earnings release and financial supplement (8-K Ex. 99.1, October 20, 2026), sources/8k-q3-2026-release-ex991.htm.gz, accession 0000091576-26-000020)",
+    "net_income_to_common_9m_2026_m = 1495.0 as of 2026-09-30 (Q3 2026 earnings release and financial supplement (8-K Ex. 99.1, October 20, 2026), sources/8k-q3-2026-release-ex991.htm.gz (continuing operations), accession 0000091576-26-000020)",
+    "diluted_eps_9m_2026 = 1.39 as of 2026-09-30 (Q3 2026 earnings release and financial supplement (8-K Ex. 99.1, October 20, 2026), sources/8k-q3-2026-release-ex991.htm.gz, accession 0000091576-26-000020)",
+    "nco_ratio_q3_2026 = 0.0032 as of 2026-09-30 (Q3 2026 earnings release and financial supplement (8-K Ex. 99.1, October 20, 2026), sources/8k-q3-2026-release-ex991.htm.gz, accession 0000091576-26-000020)",
+    "buybacks_9m_2026_m = 1047.0 as of 2026-09-30 (Form 10-Q Q3 2026 cash flow statement, sources/10q-q3-2026.htm.gz, accession 0000091576-26-000023)",
+    "buyback_authorization_remaining_m = 2457.77 as of 2026-09-30 (Form 10-Q Q3 2026 Part II Item 2 ($3.0B program authorized May 13, 2026), sources/10q-q3-2026.htm.gz, accession 0000091576-26-000023)",
+    "data_center_cre_m = 918.0 as of 2026-09-30 (Form 10-Q Q3 2026 Figure 10 (nonowner-occupied CRE; $439M construction), sources/10q-q3-2026.htm.gz, accession 0000091576-26-000023)",
+    "office_cre_m = 578.0 as of 2026-09-30 (Form 10-Q Q3 2026 Figure 10, sources/10q-q3-2026.htm.gz, accession 0000091576-26-000023)",
+    "planned_buybacks_2026_m = 1300.0 as of 2026-10-20 (Q3 2026 earnings presentation slide 11, sources/8k-q3-2026-presentation-ex992.htm, accession 0000091576-26-000020)",
+    "rotce_target_4q27 = 0.18 as of 2026-12-07 (Goldman Sachs conference slides (17-19% ROTCE by 4Q27, midpoint), sources/8k-2026-12-07-goldman-conference-ex991.htm, accession 0000091576-26-000026)",
+    "ten_year_treasury_2026_09_30 = 0.0529 as of 2026-09-30 (FRED DGS10, sources/treasury-yields-2026-12-16.txt)",
+    "ten_year_treasury_2026_12_14 = 0.0486 as of 2026-12-14 (U.S. Treasury par yield curve, sources/treasury-yields-2026-12-16.txt)"
+  ]
+}

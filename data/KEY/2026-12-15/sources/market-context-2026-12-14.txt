@@ -1,0 +1,27 @@
+Excerpts captured 2026-12-16 from news coverage of the December 2026 bank-stock selloff.
+
+1) CTOL Digital Solutions, "Regional banks enter a bear market, but KeyCorp's data-centre loans are the sharper credit signal", December 12, 2026
+   https://www.ctol.digital/news/wall-street-tech-rebound-regional-banks-bear-market-2027
+   "The KBW Nasdaq Regional Banking Index closed Friday at 119.90, approximately 20.74% below its July 16 closing peak of 151.28 ... The broader KBW Bank Index closed at 150.98, 22.1% below its 14 August record of 193.91."
+   Week to December 11, 2026: S&P 500 -3.16%, KBW Nasdaq Regional Banking -6.84%.
+   "KeyCorp's outstanding data-centre property loans reached $918 million at September 30, 1.59 times its conventional office loans, and construction accounts for three-quarters of the increase since December 2025."
+
+2) FinanceFeeds via ForexRanks, "Eight Major US Bank Stocks Fall at Least 20% From Highs", December 14, 2026
+   https://www.forexranks.com/daily-forex-news/eight-major-us-bank-stocks-fall-at-least-20-from-highs/
+   "The Federal Reserve raised its target range to 4% to 4.25% on December 9, its statement said. Officials' median projection put the 2027 midpoint at 4.75%, implying two additional quarter-point increases. The CME FedWatch tool showed an 82.7% chance of a January hike as of 04:15 CT on December 14."
+   "Payrolls fell by 6,000 in November and unemployment remained at 4.0% ... Consumer prices rose 3.7% over the year."
+   "The SPDR S&P Regional Banking exchange-traded fund (KRE) closed at $62.54 Friday, its 10th consecutive decline."
+
+3) The Edge / Bloomberg, "Plunging US bank stocks a dangerous sign for market and economy", December 12, 2026
+   https://theedgemalaysia.com/node/829493
+   "The KBW Bank Index is trading for 9.7 times profits expected over the next 12 months, its lowest multiple since the Trump tariff freakout in spring 2025 and a discount to its 10-year average of roughly 12 times projected earnings."
+
+4) MarketWatch data news, December 9-10, 2026
+   https://www.marketwatch.com/data-news/keycorp-stock-underperforms-wednesday-when-compared-to-competitors-fd773652-e2bb3a5f1142
+   "KeyCorp closed 21.13% short of its 52-week high of $24.07, which the company reached on July 17th."
+
+5) Simpson Thacher, "The Basel III Endgame Arrives", December 14, 2026
+   https://www.stblaw.com/wp-content/uploads/2026/12/baselendgameevolution_12_14_26.pdf
+   "Category III and IV banks, and any other bank that elects ERBA, would include most elements of AOCI (e.g., unrealized gains and losses on available-for-sale securities) in CET1 capital ... Five-year phase-in (2028-2032) is optional."
+   Winthrop & Weinstine (https://winthrop.com/bold-perspectives/capital-rules-reset-what-the-agencies-sweeping-final-rule-means-for-your-bank/):
+   "CET1 requirements are expected to decrease by 3.5% for Category III and IV holding companies, by 4.7% for their subsidiary depository institutions."
