@@ -22,6 +22,12 @@ and, from 2028, the capital rules use.
 
 Each year:
   net income to common = core ROTCE x average core TCE;
+  each case's core ROTCE is set so that this net income matches the case's own revenue less
+  expenses and provision (bridge(), printed below each case): 2026 PPNR of $3,154M (S&P
+  Global operating income), expenses growing 2-3% (bear), 4% (base) or 3.5% (bull) a year,
+  NCOs of 1.0% / 0.6% / 0.45% (bear, plus a $300M reserve build in 2027), 40bp (base) or
+  35bp (bull) on loans growing 2% or 5%, a 1.5% reserve on loan growth, 22% tax and $86M of
+  preferred dividends;
   core TCE(end) = core TCE(start) + net income - common dividends - buybacks x 1.01 (excise
                   tax) + share-based compensation;
   TCE(end) = core TCE(end) + AOCI(end).
@@ -34,9 +40,9 @@ about $528M (consensus Q4 EPS $0.50 on 1,055M diluted), less $216M of common div
 $253M of Q4 buybacks (the $1.3B 2026 plan less $1,047M through September) at about $20.50,
 plus $40M of share-based compensation, less about $12M of Series E redemption premium over
 carrying value, plus an AOCI recovery of $665M as the 10-year Treasury fell from 5.29% on
-September 30 to 4.86% on December 14 (Q3's -$1,511M AOCI came with a rise of about 80bp; the
-estimate takes about two-thirds of the linear sensitivity because the 2-5 year curve, where
-most of the securities and swaps sit, moved less).
+September 30 to 4.86% on December 14 (Q3's -$1,511M AOCI came as the 10-year rose from a June
+average of 4.47% to 5.29%; the estimate takes about 80% of that linear sensitivity because the
+2-5 year curve, where most of the securities and swaps sit, moved less).
 
 Rows after 2029 extrapolate: core ROTCE moves linearly to the case's 2036 level, dividends and
 buybacks keep their 2029 share of income, buybacks are priced at TBV x exit P/TBV, AOCI keeps
@@ -58,6 +64,7 @@ BB_Q4_PRICE = 20.50
 SBC_Q4 = 40.0
 PREF_PREMIUM = 12.0
 AOCI_Q4 = 665.0
+PREF_DIV = 86.0  # $M a year of preferred dividends after the Series E redemption
 SBC_YR = 150.0
 ISSUE = 4.0  # M shares a year
 DIL = 9.0
@@ -80,21 +87,21 @@ HORIZON = 2029
 CASES = {
     "bear": dict(
         weight=0.30,
-        roe=[0.070, 0.085, 0.105], aoci=[-600.0, 300.0, 300.0],
+        roe=[0.059, 0.089, 0.097], aoci=[-600.0, 300.0, 300.0],
         dps=[0.82, 0.82, 0.82], buyback=[0.0, 200.0, 500.0], bb_price=14.0,
         rev_g=[-0.02, 0.01, 0.03], ptbv=0.95,
         roe_2036=0.115, pe_2036=9.0,
     ),
     "base": dict(
         weight=0.50,
-        roe=[0.130, 0.140, 0.145], aoci=[600.0, 600.0, 500.0],
+        roe=[0.127, 0.131, 0.133], aoci=[600.0, 600.0, 500.0],
         dps=[0.84, 0.88, 0.92], buyback=[800.0, 1000.0, 1100.0], bb_price=21.0,
         rev_g=[0.065, 0.050, 0.045], ptbv=1.40,
-        roe_2036=0.140, pe_2036=10.5,
+        roe_2036=0.135, pe_2036=10.5,
     ),
     "bull": dict(
         weight=0.20,
-        roe=[0.140, 0.155, 0.165], aoci=[900.0, 800.0, 700.0],
+        roe=[0.137, 0.152, 0.163], aoci=[900.0, 800.0, 700.0],
         dps=[0.86, 0.92, 0.98], buyback=[1300.0, 1500.0, 1500.0], bb_price=24.0,
         rev_g=[0.080, 0.070, 0.060], ptbv=1.75,
         roe_2036=0.160, pe_2036=11.5,
@@ -123,7 +130,7 @@ def run(c):
         eps = ni / (sh_avg + DIL)
         ptbv = PTBV0 + (c["ptbv"] - PTBV0) * (i + 1) / 3
         tbvps = tce / sh
-        rows.append(dict(year=y, rev=rev, g=c["rev_g"][i], ni=ni, pretax=ni / (1 - TAX), eps=eps,
+        rows.append(dict(year=y, rev=rev, g=c["rev_g"][i], ni=ni, pretax=(ni + PREF_DIV) / (1 - TAX), eps=eps,
                          shares=sh_avg + DIL, sh_end=sh, core=end, aoci=aoci, tce=tce, tbvps=tbvps,
                          core_tbvps=end / sh, core_roe=c["roe"][i], rep_roe=ni / avg_tce,
                          ptbv=ptbv, price=tbvps * ptbv, div=div, bb=bb, dps=c["dps"][i]))
@@ -145,7 +152,7 @@ def run(c):
         aoci = min(0.0, aoci + 300.0)
         rev *= 1 + g_rev
         sh_avg = (sh_start + sh) / 2 + DIL
-        ext.append(dict(year=y, rev=rev, g=g_rev, ni=ni, pretax=ni / (1 - TAX), eps=ni / sh_avg,
+        ext.append(dict(year=y, rev=rev, g=g_rev, ni=ni, pretax=(ni + PREF_DIV) / (1 - TAX), eps=ni / sh_avg,
                         shares=sh_avg, tbvps=(core + aoci) / sh, core_roe=roe, dps=div_pay * ni / sh_avg))
     p29, p36 = last["price"], ext[-1]["eps"] * c["pe_2036"]
     for k, r in enumerate(ext, start=1):
@@ -155,6 +162,28 @@ def run(c):
     for r in rows:
         r["pe"] = r["price"] / r["eps"]
     return rows, ext, value
+
+
+PPNR_2026 = 3153.6  # $M S&P Global 2026 operating income (PPNR), stockanalysis-forecast-data-2026-12-16.txt
+LOANS_0930 = 112993.0  # $M period-end loans, September 30, 2026
+BRIDGE = {  # expense growth, NCO rate, extra reserve build ($M), loan growth, per year 2027-2029
+    "bear": dict(exp_g=[0.02, 0.02, 0.03], nco=[0.010, 0.006, 0.0045], build=[300.0, 0.0, 0.0], loan_g=0.02),
+    "base": dict(exp_g=[0.04, 0.04, 0.04], nco=[0.004, 0.004, 0.004], build=[0.0, 0.0, 0.0], loan_g=0.05),
+    "bull": dict(exp_g=[0.035, 0.035, 0.035], nco=[0.0035, 0.0035, 0.0035], build=[0.0, 0.0, 0.0], loan_g=0.05),
+}
+
+
+def bridge(name, rows):
+    """Net income to common implied by the case's revenue, expenses and provision, against the ROTCE path."""
+    b = BRIDGE[name]
+    exp, loans, out = REV_2026 - PPNR_2026, LOANS_0930 * 1.0125, []
+    for i, r in enumerate(rows):
+        exp *= 1 + b["exp_g"][i]
+        prev, loans = loans, loans * (1 + b["loan_g"])
+        prov = b["nco"][i] * (prev + loans) / 2 + 0.015 * (loans - prev) + b["build"][i]
+        ni = (r["rev"] - exp - prov) * (1 - TAX) - PREF_DIV
+        out.append((r["year"], r["rev"] - exp, prov, ni, r["ni"]))
+    return out
 
 
 def cagr(v, p=PRICE, yrs=3):
@@ -184,6 +213,9 @@ def main():
         print(f"  2029 TBV ${r29['tbvps']:.2f} x {c['ptbv']}x = ${r29['tbvps'] * c['ptbv']:.2f} + dividends "
               f"${sum(c['dps']):.2f} = ${value:.2f} ({cagr(value):+.1%} a year); exit P/E on 2029 EPS "
               f"{r29['tbvps'] * c['ptbv'] / r29['eps']:.1f}x; revenue CAGR {(r29['rev'] / REV_2026) ** (1 / 3) - 1:+.1%}")
+        for y, ppnr, prov, ni_b, ni_m in bridge(name, rows):
+            print(f"  bridge {y}: PPNR ${ppnr:,.0f}M - provision ${prov:,.0f}M -> NI to common ${ni_b:,.0f}M "
+                  f"vs ROTCE path ${ni_m:,.0f}M ({ni_m / ni_b - 1:+.1%})")
     fv = sum(CASES[n]["weight"] * out[n][2] for n in CASES)
     print(f"\nWeighted value ${fv:.2f} ({cagr(fv):+.1%} a year from ${PRICE}); "
           f"15% a year from ${fv / 1.15 ** 3:.2f}; 0% from ${fv:.2f}")
@@ -195,6 +227,16 @@ def main():
     for pt in (1.10, 1.20, 1.30, 1.50, 1.65):
         v = b29["tbvps"] * pt + sum(CASES["base"]["dps"])
         print(f"  base at {pt}x TBV: ${v:.2f} ({cagr(v):+.1%})")
+    slow = dict(CASES["base"], aoci=[300.0, 300.0, 300.0])
+    v = run(slow)[2]
+    print(f"  base with AOCI recovering $300M a year: ${v:.2f} ({cagr(v):+.1%}); weighted "
+          f"${sum(CASES[n]['weight'] * (v if n == 'base' else vals[n]) for n in CASES):.2f}")
+    core29 = b29["core_tbvps"]
+    print(f"  base exit on tangible book before AOCI: {b29['tbvps'] * CASES['base']['ptbv'] / core29:.2f}x "
+          f"(today {PRICE / ((TCE_0930 - AOCI_0930) / SHARES_0930):.2f}x)")
+    v = core29 * 1.20 + sum(CASES["base"]["dps"])
+    print(f"  base at 1.20x tangible book before AOCI: ${v:.2f}; weighted "
+          f"${sum(CASES[n]['weight'] * (v if n == 'base' else vals[n]) for n in CASES):.2f}")
     implied = (PRICE - sum(CASES["base"]["dps"])) / b29["tbvps"]
     print(f"  at no required return the price implies {implied:.2f}x base 2029 TBV")
     implied10 = (PRICE * 1.10 ** 3 - sum(CASES["base"]["dps"])) / b29["tbvps"]
