@@ -141,7 +141,7 @@
   },
   "notes": [
     "ttm_capex_m is a stale 2013 XBRL fact picked by capital.new and is not used; a bank has no meaningful capex-based free cash flow (9M 2026 purchases of premises, equipment and software were $76M).",
-    "ttm_revenue_m (us-gaap:Revenues, $7,974M) differs from the company and S&P Global revenue definition (total taxable-equivalent revenue: FY2025 $7,513M, 9M 2026 $5,969M); the model uses the latter for comparison with consensus.",
+    "ttm_revenue_m ($7,974M) equals total taxable-equivalent revenue for 4Q25-3Q26 ($2,005M plus $5,969M for 9M 2026), the definition the company and the S&P Global consensus use (FY2025 $7,513M).",
     "market_cap_m uses dei shares at October 30, 2026 (1,055.98M); the model starts from 1,058.18M at September 30 and the estimated Q4 buyback.",
     "Bank figures the inputs schema has no key for, used by models/_build_KEY.py:",
     "tangible_common_equity_m = 13068.0 as of 2026-09-30 (Q3 2026 earnings release and financial supplement (8-K Ex. 99.1, October 20, 2026), sources/8k-q3-2026-release-ex991.htm.gz (GAAP to non-GAAP reconciliation), accession 0000091576-26-000020)",

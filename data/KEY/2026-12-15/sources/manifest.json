@@ -150,6 +150,15 @@
       "fetched_at": "2026-12-16T03:11:24+00:00",
       "sha256": "5166f9592cb678ae23d46fbd4e6d66860349bd4b1e9edf59f42d60ca0b2d1246",
       "description": "Excerpts on the December 2026 bank selloff, Fed hike, KBW multiples, KeyCorp data-center loans and the Basel AOCI phase-in"
+    },
+    {
+      "id": "treasury-monthly-averages-2026-12-16",
+      "kind": "file",
+      "path": "treasury-monthly-averages-2026-12-16.txt",
+      "url": "https://thesignaledition.com/trackers/interest-rates",
+      "fetched_at": "2026-12-16T03:24:08+00:00",
+      "sha256": "42154bf4491e01f3f36d0bf6408c5f217cf9790da651d43490f240757e651c8b",
+      "description": "10-year Treasury monthly averages for 2026 and the Fed target range after the December 2026 hike"
     }
   ]
 }

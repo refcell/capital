@@ -8,13 +8,13 @@
   "origin": "run",
   "prior_call": null,
   "research_status": "initial",
-  "research_status_text": "Initial, written December 15, 2026 after a four-session 8.7% fall (from $19.27 on December 8 to $17.59 on December 14) that came the morning after management raised its 4Q27 ROTCE target to 17-19% and while the KBW regional bank index entered a bear market",
+  "research_status_text": "Initial, written December 15, 2026 after a four-session 8.7% fall (from $19.27 on December 8 to $17.59 on December 14) that began on December 9, the day of the Fed's hike and two sessions after management raised its 4Q27 ROTCE target to 17-19% and while the KBW regional bank index entered a bear market",
   "stance": "own",
   "bias": "neutral",
-  "stance_text": "Own, near the line; fair value $27.80 at end-2029 (16.5% a year from $17.59). At 8.1x 2027 consensus EPS, 1.42x tangible book and 1.10x tangible book before $3.9B of rate marks, the price pays for a bank that earns about 12% on its capital and has to stop buying back stock. A base case in which 2027 EPS meets the $2.18 consensus, core ROTCE reaches 14.5% and buybacks run $0.8-1.1B a year is worth $30.00 at 1.40x 2029 tangible book (9.5x EPS) plus dividends; a 2023-style credit and rate year is worth $17.21. Own below about $18.28; at 40/45/15 weights the value is $26.12 (14.1% a year), Watch, so the stance rests on the bear weight",
+  "stance_text": "Own, at the line; fair value $27.25 at end-2029 (15.7% a year from $17.59). At 8.1x 2027 consensus EPS, 1.42x tangible book and 1.10x tangible book before $3.9B of rate marks, the price pays for a bank that earns about 12% on its capital and has to stop buying back stock. A base case in which 2027 EPS is $2.12 (3% below the $2.18 consensus), core ROTCE reaches 13.3% and buybacks run $0.8-1.1B a year is worth $29.21 at 1.40x 2029 tangible book (10.2x EPS) plus dividends; a credit-cycle year with NCOs near 1% and rising rates is worth $16.92. Own below about $17.92; at 35/45/20 weights the value is $26.64 (14.8% a year), Watch, so the stance rests on the bear weight",
   "rating_override_reason": null,
   "primary_lens": "pb_roe",
-  "lens_text": "Value at December 31, 2029: year-end 2029 tangible book value per share (reported, including AOCI) times an exit P/TBV (bear 0.95x, base 1.40x, bull 1.75x, set against the ROTCE each case earns and checked against implied P/E of 7.9x / 9.5x / 10.8x, KEY's own ten-year GAAP P/E bands of p25 8.9x and median 11.5x, and peer medians of 9.2-11.8x for RF, FITB, CFG, HBAN and MTB), plus common dividends paid 2027-2029; undiscounted. Earnings run on core ROTCE (tangible common equity before AOCI); AOCI follows a separate path per case",
+  "lens_text": "Value at December 31, 2029: year-end 2029 tangible book value per share (reported, including AOCI) times an exit P/TBV (bear 0.95x, base 1.40x, bull 1.75x, set against KEY's own monthly P/TBV from March 2023 to November 2026 (min 0.95x, p25 1.36x, median 1.46x, p75 1.58x, max 1.71x) and the ROTCE each case earns, and checked against implied P/E of 8.4x / 10.2x / 10.9x, KEY's own ten-year GAAP P/E bands of p25 8.9x and median 11.5x, and peer medians of 9.2-11.8x for RF, FITB, CFG, HBAN and MTB), plus common dividends paid 2027-2029; undiscounted. Earnings run on core ROTCE (tangible common equity before AOCI), set per case so net income equals that case's revenue less expenses and provision from 2026 PPNR of $3.15B; AOCI follows a separate path per case",
   "price": {
     "value": 17.59,
     "currency": "USD",
@@ -22,30 +22,30 @@
   },
   "scenarios": {
     "bear": {
-      "value": 17.21,
+      "value": 16.92,
       "weight": 0.3,
       "revenue_cagr": 0.006,
-      "basis": "A 2023-style year in 2027: the Fed keeps hiking into falling payrolls, net charge-offs rise toward 1% as fast 2026 C&I growth (+15% year to date) and $918M of data-center CRE season, investment banking fees fall, and the 10-year rises again so AOCI worsens by $600M. Core ROTCE 7.0% / 8.5% / 10.5% (2023 reported about 8%); 2027 EPS $1.14 against $2.18 consensus. With marked CET1 near 9% against a 9.5-10% target and AOCI entering CET1 from 2028, buybacks stop in 2027 and resume at $200M and $500M at about $14; dividend held at $0.82. TBV per share reaches $15.53 at end-2029; at 0.95x, about KEY's October 2023 trough, it is worth $14.75 plus $2.46 of dividends = $17.21; 2029 EPS $1.88, so 7.9x"
+      "basis": "A credit-cycle year in 2027 (NCOs about 2.5x the 2026 guide): the Fed keeps hiking into falling payrolls, net charge-offs rise toward 1% as fast 2026 C&I growth (+15% year to date) and $918M of data-center CRE season, investment banking fees fall, and the 10-year rises again so AOCI worsens by $600M. Expenses grow 2-3% and NCOs run 1.0% / 0.6% / 0.45% with a $300M reserve build in 2027, so core ROTCE is 5.9% / 8.9% / 9.7% (reported 7.4% / 11.2% / 11.9%; 2023 reported about 9%: $824M of common income on roughly $9.3B of tangible common equity estimated from SEC equity); 2027 EPS $0.96 against $2.18 consensus. With marked CET1 near 9% against a 9.5-10% target and AOCI entering CET1 from 2028, buybacks stop in 2027 and resume at $200M and $500M at about $14; dividend held at $0.82. TBV per share reaches $15.22 at end-2029; at 0.95x, KEY's May-June 2023 low on reported tangible book, it is worth $14.46 plus $2.46 of dividends = $16.92; 2029 EPS $1.71, so 8.4x"
     },
     "base": {
-      "value": 30.0,
+      "value": 29.21,
       "weight": 0.5,
       "revenue_cagr": 0.053,
-      "basis": "Management's plan arrives, but below its target: about $20B of low-yielding fixed-rate assets reprice from about 3.5% through 2027 and $10B of forward-starting swaps at 4.0-4.1% start in 3Q27-2Q28, so NII keeps growing; fees grow mid-single digits; NCOs stay near 40bp. Core ROTCE 13.0% / 14.0% / 14.5% (reported 15.6% / 16.0% / 16.0%, below the 17-19% 4Q27 target); 2027 EPS $2.18, equal to consensus. AOCI pulls to par by $500-600M a year. Buybacks $0.8B / $1.0B / $1.1B at about $21 (2026: $1.3B), dividends $0.84 / $0.88 / $0.92. TBV per share $19.54 at end-2029 x 1.40x = $27.36 plus $2.64 of dividends = $30.00; 2029 EPS $2.89, so 9.5x, about the KBW Bank Index's forward 9.7x today and below KEY's ten-year median of 11.5x. At today's 1.42x the base is $30.39; at 1.20x it is $26.09"
+      "basis": "Management's plan arrives, but below its target: about $20B of low-yielding fixed-rate assets reprice from about 3.5% through 2027 and $10B of forward-starting swaps at 4.0-4.1% start in 3Q27-2Q28, so NII keeps growing; fees grow mid-single digits; expenses grow 4% and NCOs stay near 40bp. From 2026 PPNR of $3.15B that gives core ROTCE of 12.7% / 13.1% / 13.3% (reported 15.2% / 15.0% / 14.7%, well below the 17-19% 4Q27 target); 2027 EPS $2.12, 3% below the $2.18 consensus. AOCI pulls to par by $500-600M a year, an assumption rather than a disclosed schedule (at $300M a year the base is $28.00). Buybacks $0.8B / $1.0B / $1.1B at about $21 (2026: $1.3B), dividends $0.84 / $0.88 / $0.92. TBV per share $18.98 at end-2029 x 1.40x = $26.57 plus $2.64 of dividends = $29.21; 2029 EPS $2.60, so 10.2x, near the KBW Bank Index's forward 9.7x today and below KEY's ten-year median of 11.5x. 1.40x at a 14.7% reported ROTCE is below KEY's 2023-2026 median P/TBV of 1.46x, earned on 11-15% ROTCE. At today's 1.42x the base is $29.59; at 1.20x it is $25.42"
     },
     "bull": {
-      "value": 38.2,
+      "value": 37.83,
       "weight": 0.2,
       "revenue_cagr": 0.07,
-      "basis": "Management hits its 17-19% 4Q27 ROTCE target: deposit growth funds C&I at lower cost, investment banking recovers toward the $1B 2028 fee goal, and the Fed's hikes stop so the 10-year falls and AOCI recovers $700-900M a year. Core ROTCE 14.0% / 15.5% / 16.5% (reported 16.7% / 17.4% / 17.6%); buybacks $1.3B / $1.5B / $1.5B at about $24; dividends $0.86 / $0.92 / $0.98. TBV per share $20.25 at end-2029 x 1.75x = $35.44 plus $2.76 of dividends = $38.20; 2029 EPS $3.28, so 10.8x, close to the peer median P/E"
+      "basis": "Management nearly hits its 17-19% 4Q27 ROTCE target (about 16.5% reported in 4Q27, 17.0% for 2028): deposit growth funds C&I at lower cost, investment banking recovers toward the $1B 2028 fee goal, and the Fed's hikes stop so the 10-year falls and AOCI recovers $700-900M a year. Expenses grow 3.5% and NCOs run 35bp, so core ROTCE is 13.7% / 15.2% / 16.3% (reported 16.3% / 17.0% / 17.4%); buybacks $1.3B / $1.5B / $1.5B at about $24; dividends $0.86 / $0.92 / $0.98. TBV per share $20.04 at end-2029 x 1.75x = $35.07 plus $2.76 of dividends = $37.83; 2029 EPS $3.21, so 10.9x, close to the peer median P/E. 1.75x is above KEY's 2023-2026 P/TBV high of 1.71x; the reason is a reported ROTCE of 17.4%, against 11-15% in those years"
     }
   },
   "fair_value": {
-    "value": 27.8,
+    "value": 27.25,
     "method": "weighted"
   },
   "horizon_years": 3,
-  "horizon_text": "Value at December 31, 2029 on year-end 2029 tangible book value per share, undiscounted, plus common dividends paid 2027-2029; 3.05 years after the 2026-12-14 price, annualized over the rule's 3 years (16.5% a year)",
+  "horizon_text": "Value at December 31, 2029 on year-end 2029 tangible book value per share, undiscounted, plus common dividends paid 2027-2029; 3.05 years after the 2026-12-14 price, annualized over the rule's 3 years (15.7% a year)",
   "street": {
     "target_mean": 24.9,
     "target_median": 24.0,
@@ -57,12 +57,12 @@
     "source": "StockAnalysis forecast page (S&P Global Market Intelligence), sources/stockanalysis-forecast-2026-12-16.txt"
   },
   "deviation_from_street": {
-    "pct": 11.6,
-    "reason": "Our $27.80 is an end-2029 value including $2.40-2.80 of dividends, against the Street's 12-month mean of $24.90 from 21 analysts. On earnings we agree with the Street: our base 2027 EPS is $2.18, equal to consensus. The gap is time and capital return: three years of 13-14.5% core ROTCE with 80-90% of earnings paid out compounds tangible book per share from $13.20 to $19.54 in the base, so even at a lower P/TBV (1.40x against today's 1.42x) the end-2029 value is above a 12-month target."
+    "pct": 9.4,
+    "reason": "Our $27.25 is an end-2029 value including $2.46-2.76 of dividends, against the Street's 12-month mean of $24.90 from 21 analysts. On earnings we are close to the Street: our base 2027 EPS is $2.12 against $2.18 consensus. The gap is time and capital return: three years of 12.7-13.3% core ROTCE with about 75-80% of earnings paid out compounds tangible book per share from $13.20 to $18.98 in the base, so even at a lower P/TBV (1.40x against today's 1.42x) the end-2029 value is above a 12-month target."
   },
-  "thesis": "KeyCorp, a $193B regional bank built around middle-market commercial lending, payments and investment banking, trades at $17.59, 8.1x 2027 consensus EPS of $2.18, 1.42x tangible book and 1.10x tangible book before $3.9B of accumulated rate losses, with a 4.7% dividend yield. The stock fell 8.7% in the four sessions after management raised its 4Q27 ROTCE target to 17-19% on December 7, as the Fed hiked to 4.00-4.25% and the regional bank index entered a bear market. Its earnings are rising for reasons that do not depend on rates: about $20B of low-yielding loans, swaps and bonds roll off through 2027 at about 3.5% (management: $24B repricing about 165bp higher), deposits grew $6B in 2H26 against a $3B plan, and NCOs fell to 32bp in Q3. The call values year-end 2029 tangible book per share at 0.95-1.75x. If 2027 EPS meets consensus, core ROTCE reaches 14.5% and buybacks run $0.8-1.1B a year, tangible book compounds to $19.54 and the stock is worth $30.00 with dividends at 9.5x 2029 EPS; if 2027 brings a 2023-style credit and rate year, it is worth $17.21. $17.21 / $30.00 / $38.20 at 30/50/20 gives $27.80, 16.5% a year: Own, close to the line at $18.28, and Watch if the bear weight is 40%.",
+  "thesis": "KeyCorp, a $193B regional bank built around middle-market commercial lending, payments and investment banking, trades at $17.59, 8.1x 2027 consensus EPS of $2.18, 1.42x tangible book and 1.10x tangible book before $3.9B of accumulated rate losses, with a 4.7% dividend yield. The stock fell 8.7% in the four sessions from December 9, two sessions after management raised its 4Q27 ROTCE target to 17-19% on December 7, as the Fed hiked to 4.00-4.25% and the regional bank index entered a bear market. Its earnings are rising for reasons that do not depend on rates: about $20B of low-yielding loans, swaps and bonds roll off through 2027 at about 3.5% (management: $24B repricing about 165bp higher), deposits grew $6B in 2H26 against a $3B plan, and NCOs fell to 32bp in Q3. The call values year-end 2029 tangible book per share at 0.95-1.75x. If 2027 EPS is close to consensus ($2.12 against $2.18), core ROTCE reaches 13.3% and buybacks run $0.8-1.1B a year, tangible book compounds to $18.98 and the stock is worth $29.21 with dividends at 10.2x 2029 EPS; if 2027 brings a credit-cycle year with NCOs near 1%, it is worth $16.92. $16.92 / $29.21 / $37.83 at 30/50/20 gives $27.25, 15.7% a year: Own, at the line of $17.92, and Watch if the bear weight is 35%.",
   "consensus_view": "21 analysts cover KEY with a Buy consensus and a $24.90 mean target (median $24, range $22-43; Raymond James initiated at Hold with $12 on December 14), and S&P Global consensus has normalized EPS of $1.89 for 2026 (17 estimates, $1.86-1.92) and $2.18 for 2027. The stock is 27% below its July 17 high of $24.07 with a 14-day RSI of 22. At 8.1x 2027 EPS against the KBW Bank Index's 9.7x and its ten-year average of about 12x, the market prices KEY for an earnings estimate that will be cut by credit losses and a buyback that will stop: the Fed hiked on December 9 with payrolls down 6,000 in November, KEY's own marked CET1 (with AOCI) fell to 9.0% in Q3 from 10.4% at year-end 2025, below the 9.5-10% it says it will manage to, and the December 10 capital rule puts AOCI into regulatory capital for banks above $100B from 2028.",
-  "variant_view": "We think the capital squeeze is smaller and shorter than the price says, and the earnings path less rate-dependent. Three points are checkable. First, the 10-year fell from 5.29% at September 30 to 4.86% on December 14; at Q3's sensitivity that returns $600-800M of AOCI, about 0.4-0.5 points of marked CET1, which brings it close to 9.5% by year-end before any earnings. Second, the AOCI rule phases in over 2028-2032 and is optional to accelerate, and the same rule cuts CET1 requirements for Category III and IV holding companies by about 3.5%, which CEO Gorman put at about 100bp of relief against the marks. Third, KEY's NII simulation is rate-neutral (+0.43% for +200bp), so the hike matters through credit, not margin, and Q3 credit improved on every line (NPLs 0.55% from 0.73%, criticized loans 4.9%). We match the Street on 2027 EPS and are below management's ROTCE target; we disagree with the price, which implies about 0.76x base 2029 tangible book. Claims 2027-buybacks-750m (0.70) and fy27-eps-210 (0.57) test it.",
+  "variant_view": "We think the capital squeeze is smaller and shorter than the price says, and the earnings path less rate-dependent. Three points are checkable. First, the 10-year fell from 5.29% at September 30 to 4.86% on December 14; at Q3's sensitivity that returns roughly $550-700M of AOCI (the model uses $665M), but only AFS and pension AOCI count in marked CET1 ($1,070M of Q3's $1,511M loss), so about $470M, 0.3 points, which with Q4 retained earnings brings it to about 9.2-9.3% at year-end, close to but below the 9.5% floor. Second, the AOCI rule phases in over 2028-2032 and is optional to accelerate, and the same rule cuts CET1 requirements for Category III and IV holding companies by about 3.5%, and CEO Gorman, explaining why KEY will run at 9.5-10% marked CET1 against 9-9.5% before 2023, put the marks and the RWA relief together at 'about 100 basis points'. Third, KEY's NII simulation is rate-neutral (+0.43% for +200bp), so the hike matters through credit, not margin, and Q3 NCOs and NPAs fell (NCOs 32bp, NPAs 0.55% from 0.74%), though criticized assets rose $155M to $5,553M with the ratio flat at 4.9%. We are 3% below the Street on 2027 EPS and well below management's ROTCE target; we disagree with the price, which implies about 0.79x base 2029 tangible book. Claims 2027-buybacks-750m (0.55) and fy27-eps-210 (0.48) test it.",
   "why_opportunity": [
     "behavioral",
     "technical"
@@ -74,8 +74,8 @@
       "timing": "About January 20, 2027 (last year January 20, 2026)",
       "date": "2027-01-20",
       "kind": "hard",
-      "what_it_proves": "Whether marked CET1 recovered toward 9.5% with lower long rates, whether 2027 guidance supports $2.18 of EPS, and how large a 2027 buyback management plans",
-      "value_impact": "A 2027 buyback plan of $1B or more with NCO guidance below 45bp moves 10 points from bear to base (about +$1.3); no buyback guidance moves 10 points from base to bear (about -$1.3)"
+      "what_it_proves": "Whether marked CET1 recovered toward 9.5% with lower long rates, whether 2027 guidance supports $2.10 or more of EPS, and how large a 2027 buyback management plans",
+      "value_impact": "A 2027 buyback plan of $1B or more with NCO guidance below 45bp moves 10 points from bear to base (about +$1.2); no buyback guidance moves 10 points from base to bear (about -$1.2)"
     },
     {
       "event": "FOMC decision (CME FedWatch 82.7% odds of a January hike on December 14)",
@@ -170,19 +170,19 @@
     {
       "id": "ye26-marked-cet1-93",
       "claim": "KeyCorp's reported marked CET1 ratio (non-GAAP, including AFS and pension AOCI) is at least 9.3% at December 31, 2026.",
-      "probability": 0.65,
+      "probability": 0.5,
       "resolve_by": "2027-02-28"
     },
     {
       "id": "2027-buybacks-750m",
       "claim": "KeyCorp repurchases at least $750 million of its common shares in calendar 2027.",
-      "probability": 0.7,
+      "probability": 0.55,
       "resolve_by": "2028-03-15"
     },
     {
       "id": "fy27-eps-210",
       "claim": "KeyCorp reports FY2027 diluted EPS from continuing operations attributable to common shareholders of at least $2.10.",
-      "probability": 0.57,
+      "probability": 0.48,
       "resolve_by": "2028-02-28"
     },
     {
@@ -194,7 +194,7 @@
     {
       "id": "4q27-rotce-17",
       "claim": "KeyCorp reports 4Q27 return on average tangible common equity from continuing operations of at least 17.0%.",
-      "probability": 0.35,
+      "probability": 0.15,
       "resolve_by": "2028-02-28"
     },
     {
@@ -206,9 +206,9 @@
   ],
   "resolutions": [],
   "change_my_mind": [
-    "Toward Watch: a price above about $18.28 at these weights, or a bear weight of 40% (40/45/15 gives $26.12, 14.1% a year); a 2027 buyback plan below $500M at the January call would justify that weight",
-    "Toward Watch or Avoid: NCOs above 50bp in Q4 2026 or Q1 2027, or a reserve build tied to data-center or C&I credit; the bear's $17.21 becomes the anchor if a kill criterion fires",
-    "Toward a stronger Own: marked CET1 of 9.5% or more at year-end 2026 with a $1B+ 2027 buyback plan and NCO guidance below 45bp; 25/50/25 gives $28.85 (17.9% a year)",
+    "Toward Watch: a price above about $17.92 at these weights, or a bear weight of 35% (35/45/20 gives $26.64, 14.8% a year); a 2027 buyback plan below $500M at the January call would justify that weight",
+    "Toward Watch or Avoid: NCOs above 50bp in Q4 2026 or Q1 2027, or a reserve build tied to data-center or C&I credit; the bear's $16.92 becomes the anchor if a kill criterion fires",
+    "Toward a stronger Own: marked CET1 of 9.5% or more at year-end 2026 with a $1B+ 2027 buyback plan and NCO guidance below 45bp; 25/50/25 gives $28.30 (17.2% a year)",
     "Toward Avoid: evidence that the AOCI phase-in or a Category III designation forces KEY to hold materially more CET1 than 10% from 2028"
   ],
   "base_rate": null,
@@ -237,11 +237,31 @@
   "notes": [
     "EPS is GAAP diluted EPS from continuing operations; KeyCorp reported no selected items in 2026, so GAAP and adjusted EPS match (9M 2026 $1.39). S&P Global consensus is on a normalized basis.",
     "Core ROTCE is net income to common over average tangible common equity excluding AOCI; Q3 2026 annualized was about 12.5% (reported ROTCE 15.11%) because AOCI of -$3.9B shrinks the reported denominator. Management's 17-19% 4Q27 target is on reported ROTCE; with AOCI near -$2.6B at end-2027, 18% reported is about 15.5% core.",
-    "Year-end 2026e TCE is $13,817M ($13.20 a share on 1,046.8M shares, $16.26 before AOCI): $13,068M at September 30 plus $528M of Q4 net income (consensus Q4 EPS $0.50), less $216M of dividends, $253M of buybacks plus excise tax, about $12M of Series E redemption premium, plus $40M of share-based compensation and an estimated $665M AOCI recovery as the 10-year fell 43bp from September 30 to December 14 (Q3 AOCI fell $1,511M on a rise of about 80bp).",
-    "Exit multiples: KEY's own monthly GAAP P/E over ten years (capital.multiples): p10 6.9x, p25 8.9x, median 11.5x, p75 16.5x. Peer own-history median P/E: RF 9.2x, FITB 10.7x, CFG 11.0x, HBAN 11.3x, MTB 11.8x. KBW Bank Index forward P/E 9.7x on December 12 against a ten-year average of about 12x. Implied exit P/E: bear 7.9x, base 9.5x, bull 10.8x, all at or below the peer median. P/TBV bands are not computed: SEC facts in the repo lack intangibles and preferred; at year-end 2023 KEY traded at about 1.2x TBV and at the October 2023 low near 0.95x.",
-    "Sensitivities (printed by the build script): base exit P/TBV 1.10x $24.14, 1.20x $26.09, 1.30x $28.05, 1.50x $31.95. Weights 40/45/15 $26.12 (14.1% a year), 35/45/20 $27.16 (15.6%), 25/50/25 $28.85 (17.9%), 50/40/10 $24.43 (11.6%). The price implies 0.76x base 2029 TBV at no required return and 1.06x at 10% a year.",
+    "Year-end 2026e TCE is $13,817M ($13.20 a share on 1,046.8M shares, $16.26 before AOCI): $13,068M at September 30 plus $528M of Q4 net income (consensus Q4 EPS $0.50), less $216M of dividends, $253M of buybacks plus excise tax, about $12M of Series E redemption premium, plus $40M of share-based compensation and an estimated $665M AOCI recovery as the 10-year fell 43bp from September 30 to December 14 (Q3 AOCI fell $1,511M while the 10-year rose from a June average of 4.47% to 5.29% at September 30; the estimate takes about 80% of that linear sensitivity on the assumption that the 2-5 year curve, where most securities and swaps sit, moved less than the 10-year; 2- and 5-year yields were not captured, so the 80% is an unsourced judgment). About 70% of AOCI counts in marked CET1 (AFS and pension AOCI of -$3,224M of -$3,865M at September 30; -$1,070M of Q3's -$1,511M change).",
+    "Exit multiples: KEY's own monthly GAAP P/E over ten years (capital.multiples): p10 6.9x, p25 8.9x, median 11.5x, p75 16.5x. Peer own-history median P/E: RF 9.2x, FITB 10.7x, CFG 11.0x, HBAN 11.3x, MTB 11.8x. KBW Bank Index forward P/E 9.7x on December 12 against a ten-year average of about 12x. Implied exit P/E: bear 8.4x, base 10.2x, bull 10.9x, all at or below the peer median. Own P/TBV, March 2023 to November 2026 (45 month-ends; month-end close over SEC Key shareholders' equity less about $2.77B of intangibles and $2.45B of preferred, on dei shares): min 0.95x (May-June 2023), p10 1.23x, p25 1.36x, median 1.46x, p75 1.58x, max 1.71x. The approximation runs about 3% low for late 2026 because preferred fell to $1.93B; on actual September 30 TBV of $12.35 today's multiple is 1.42x. Bear 0.95x is the 2023 low, base 1.40x sits between p25 and median, bull 1.75x is above the max and is justified only by its 17.4% reported ROTCE.",
+    "Sensitivities (printed by the build script): base exit P/TBV 1.10x $23.52, 1.20x $25.42, 1.30x $27.32, 1.50x $31.11. Weights 40/45/15 $25.59 (13.3% a year), 35/45/20 $26.64 (14.8%), 25/50/25 $28.30 (17.2%), 50/40/10 $23.93 (10.8%). Base with AOCI recovering only $300M a year: $28.00, weighted $26.64. The price implies 0.79x base 2029 TBV at no required return and 1.09x at 10% a year. Holding tangible book before AOCI at 1.20x instead of the base's implied 1.29x gives a base of $27.37 and a weighted $26.33 (14.4% a year).",
     "Peers captured for this call: HBAN, FITB, RF, CFG and MTB monthly prices and SEC facts.",
     "Preferred stock after the December 15, 2026 Series E redemption is $1,475M (Series F 5.65% $425M, Series G 5.625% $450M, Series H 6.20% reset $600M), about $86M a year of dividends, down from about $145M; Series D ($525M) was redeemed September 15, 2026.",
-    "The stock's fall from $19.27 on December 8 to $17.59 on December 14 came with the KBW Nasdaq Regional Banking Index's -6.84% week to December 11 and the Fed's December 9 hike; no KeyCorp filing in the window explains it. The cause is sector-wide on the evidence captured, not established for KEY specifically."
-  ]
+    "The stock's fall from $19.27 on December 8 to $17.59 on December 14 came with the KBW Nasdaq Regional Banking Index's -6.84% week to December 11 and the Fed's December 9 hike; no KeyCorp filing in the window explains it. The cause is sector-wide on the evidence captured, not established for KEY specifically.",
+    "Earnings bridge (bridge() in models/_build_KEY.py): each case's core ROTCE is set so net income to common equals revenue less expenses and provision, less 22% tax and $86M of preferred dividends, starting from S&P Global's 2026 operating income (PPNR) of $3,153.6M (stockanalysis-forecast-data-2026-12-16.txt) and $112,993M of loans at September 30. Bear: expenses +2% / +2% / +3%, NCOs 1.0% / 0.6% / 0.45% plus a $300M 2027 reserve build, loans +2%. Base: expenses +4%, NCOs 0.40%, loans +5%. Bull: expenses +3.5%, NCOs 0.35%, loans +5%. A 1.5% reserve is built on loan growth in each case."
+  ],
+  "review": {
+    "reviewer": "agent:reviewing-research",
+    "date": "2026-12-17",
+    "scores": {
+      "evidence": 4,
+      "valuation": 3,
+      "variant_view": 3,
+      "risk": 4,
+      "calibration": 3
+    },
+    "low_score_reasons": [
+      "valuation: the base's 1.40x exit on reported tangible book is 1.29x tangible book before AOCI against 1.10x today, and 9.6x 2030 EPS against 8.1x 2027 EPS today, an 17-18% re-rating that the report describes as 'compounding, not re-rating', because KEY's 2023-2026 P/TBV band was earned when AOCI was -$2.1B to -$3.9B against -$1.5B in the base at end-2029; holding the before-AOCI multiple at 1.20x gives a weighted $26.33, 14.4% a year (Watch).",
+      "variant_view: the call is now below the Street on 2027 EPS and its first checkable capital point leaves marked CET1 at about 9.2-9.3% at year-end, below the 9.5% floor, so the disagreement is only with a market belief inferred from the price and its strongest piece of evidence now supports the bear's 'buybacks slow' mechanism.",
+      "calibration: claim 2027-buybacks-750m stays at 0.70 although the base's $800M is only $50M above the threshold, and the same 'spread inside the base' reasoning that cut fy27-eps-210 to 0.48 gives about 0.55; claim 4q27-rotce-17 at 0.25 is above the 20% bull weight although the model's bull reaches only 16.3% reported ROTCE for 2027 and 17.05% for 2028 (about 16.5-16.7% in 4Q27)."
+    ],
+    "grade": "B",
+    "counter_case": "The call's own numbers put the probability-weighted 2027 EPS at $1.80 (0.3 x $0.96 + 0.5 x $2.12 + 0.2 x $2.28), 17% below the $2.18 consensus, and its own capital estimate leaves marked CET1 below the 9.5% floor at year-end while the Fed is expected to hike again (82.7% January odds) into falling payrolls. The base still earns 15.7% a year only because it holds reported P/TBV at 1.40x while AOCI pulls to par at an assumed $500-600M a year, which lifts the multiple on tangible book before AOCI from 1.10x to 1.29x; at $300M a year of AOCI recovery, a 1.30x exit, or a 35% bear weight, the call is a Watch. A stance that clears the Own line by 0.7 points and needs the favorable side of four separate close calls is a Watch with upside, not an Own.",
+    "response": "Two rounds; the first graded C. Fixed after round one: each case's core ROTCE now follows from its revenue, expenses and provision via an earnings bridge from S&P Global's 2026 PPNR of $3.15B, which cut the base to $29.21 (2027 EPS $2.12, 2029 $2.60) and fair value to $27.25, 15.7% a year; marked CET1 now counts only AFS and pension AOCI (about 9.2-9.3% at year-end, claim cut to 0.50); credit wording, the 2023 ROTCE basis, the timing of the fall and the projection's pre-tax column are corrected; the AOCI pull-to-par and the 80% curve haircut are labeled as assumptions with a $300M-a-year sensitivity. Fixed after round two: the bull now says management nearly hits its target (about 16.5% in 4Q27) and claim 4q27-rotce-17 is 0.15; claim 2027-buybacks-750m is 0.55 by the same spread logic as fy27-eps-210 (0.48); the report states the before-AOCI re-rating (1.10x to 1.29x) and the build script prints the 1.20x before-AOCI sensitivity ($26.33 weighted); the bear is relabeled a credit-cycle year, since no saved source gives KEY's 2023 charge-off rate; consensus is described as about 3% above our inputs before credit stress. On the counter-case: the stance stays Own because the rule in capital/config.py gives Own at 15.7% a year, and the published text says 'at the line' and lists every single change that makes it Watch (a 35% bear weight, $300M of AOCI recovery, a 1.30x exit, 1.20x before AOCI, or a price above $17.92). We keep the 30% bear weight because the bear is a deep tail, with NCOs of 1.0% against a 37-39bp 2026 guide, and claim fy27-nco-50bp puts only 32% on NCOs above even 50bp. The probability-weighted 2027 EPS of $1.80 reflects that deep tail, not a central expectation below consensus. The base already assumes slower buybacks than 2026 ($0.8B against $1.3B) because marked CET1 is below its floor, so that evidence is priced in the base rather than only in the bear. The January 20 release, which gives year-end marked CET1 and the 2027 buyback plan, is the point at which the weights move."
+  }
 }
