@@ -2,7 +2,7 @@
 
 # Coverage library
 
-118 companies, 157 dated calls. Every number comes from `data/`, which is captured once per research run and never re-fetched. Prices are marked through 2026-12-10.
+119 companies, 158 dated calls. Every number comes from `data/`, which is captured once per research run and never re-fetched. Prices are marked through 2026-12-14.
 
 Pages: [Scorecard](SCORECARD.md) · [Calendar](CALENDAR.md) · [Base rates](BASE_RATES.md) · [Multiples](MULTIPLES.md)
 
@@ -12,7 +12,7 @@ The rule rating is derived from each call's fair value versus its price, annuali
 
 | Rating | Definition | Latest calls (rule) | Latest calls (published stance) |
 |---|---|---:|---:|
-| Own | Expected annualized return of at least 15% over 3 years; maps to Buy. | 15 | 2 |
+| Own | Expected annualized return of at least 15% over 3 years; maps to Buy. | 16 | 3 |
 | Watch | Expected annualized return from 0% to 15% over 3 years; maps to Hold. | 82 | 111 |
 | Avoid | Expected annualized return below 0% over 3 years; maps to Sell. | 18 | 4 |
 | Other | Pass, needs more work, unstated, or no fair value | 3 | 1 |
@@ -79,6 +79,7 @@ Status comes from `data/coverage.csv`: active names get an update after every ea
 | [ITUB](ITUB.md) | Itaú Unibanco Holding S.A. | Financials | active | 2026-08-11 | 1 | Watch | Watch | $7.50 | $9.05 | +6.5% | -1.4% | +1.1% |
 | [JOBY](JOBY.md) | Joby Aviation, Inc. | Industrials — Aerospace & Defense — eVTOL | active | 2026-07-20 | 1 | Watch | Avoid | $7.47 | $7.05 | -1.9% | -17.3% | -18.9% |
 | [KB](KB.md) | KB Financial Group Inc. | Financials — Korean bank holding company | active | 2026-11-12 | 1 | Watch (positive) | Watch | $114.75 | $154.74 | +10.5% | — | — |
+| [KEY](KEY.md) | KeyCorp | Financials | active | 2026-12-15 | 1 | Own | Own | $17.59 | $27.25 | +15.7% | — | — |
 | [KNF](KNF.md) | Knife River Corporation | Basic Materials | active | 2026-06-25 | 1 | Watch | Watch | $92.90 | $109.67 | +5.7% | -36.6% | -39.3% |
 | [KNTK](KNTK.md) | Kinetik Holdings Inc. | Energy | active | 2026-11-30 | 2 | Watch | Watch | $56.38 | $57.55 | +0.7% | — | — |
 | [LOPE](LOPE.md) | Grand Canyon Education, Inc. | Consumer Discretionary | active | 2026-06-18 | 1 | Watch | Watch | $142.46 | $180.00 | +8.1% | -18.2% | -19.9% |

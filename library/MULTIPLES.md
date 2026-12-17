@@ -17,12 +17,12 @@ Point in time: each month uses the as-traded close and SEC facts filed by the mo
 | [AGO](AGO.md) | Surety Insurance | 9.0x | 6.8–11.0x | 4.8x | 4.0–5.9x | — | — | SIC 63xx, 3 names: 0.5x, 23.8x |
 | [APP](APP.md) | Services-Computer Programming, Data Processing, Etc. | 27.4x | 47.5–101.2x | 17.9x | 5.2–25.8x | 23.0x | 37.3–79.3x | SIC 737x, 15 names: 5.1x, 49.4x |
 | [AVGO](AVGO.md) | Semiconductors & Related Devices | 275.2x | 59.1–207.1x | 18.2x | 7.7–17.9x | 37.8x | 28.5–55.8x | SIC 36xx, 1 names: 15.0x, — |
-| [BANC](BANC.md) | National Commercial Banks | — | 12.7–24.1x | 3.2x | 2.6–136.1x | — | — | SIC 60xx, 2 names: 4.0x, 18.3x |
+| [BANC](BANC.md) | National Commercial Banks | — | 12.7–24.1x | 3.2x | 2.6–136.1x | — | — | SIC 6021, 3 names: 3.9x, 16.0x |
 | [BE](BE.md) | Electrical Industrial Apparatus | — | — | 15.0x | 1.9–4.6x | 101.0x | 172.8–403.9x | SIC 36xx, 1 names: 18.2x, 275.2x |
 | [BIP](BIP.md) | Water Transportation | — | — | — | 2.9–4.6x | — | 12.4–14.8x | SIC 44xx, 2 names: 2.8x, 12.8x |
-| [BMA](BMA.md) | Commercial Banks, NEC | — | — | — | — | — | — | SIC 602x, 3 names: 3.6x, 18.3x |
+| [BMA](BMA.md) | Commercial Banks, NEC | — | — | — | — | — | — | SIC 602x, 4 names: 3.8x, 16.0x |
 | [BOX](BOX.md) | Services-Prepackaged Software | 44.5x | 21.5–40.3x | 4.9x | 3.7–4.5x | 51.8x | 58.3–77.7x | SIC 7372, 10 names: 5.4x, 61.2x |
-| [C](C.md) | National Commercial Banks | 16.0x | 6.3–13.3x | 4.0x | 2.4–3.7x | — | — | SIC 60xx, 2 names: 3.2x, 20.7x |
+| [C](C.md) | National Commercial Banks | 16.0x | 6.3–13.3x | 4.0x | 2.4–3.7x | — | — | SIC 6021, 3 names: 3.5x, 14.7x |
 | [CART](CART.md) | Services-Business Services, NEC | 29.9x | 23.3–26.8x | 3.1x | 2.3–2.8x | 21.7x | 16.7–21.1x | SIC 7389, 6 names: 1.8x, 16.5x |
 | [CCC](CCC.md) | Services-Prepackaged Software | 61.2x | 139.2–252.5x | 4.9x | 6.8–8.7x | 27.4x | 78.6–109.4x | SIC 7372, 10 names: 5.4x, 44.5x |
 | [CCL](CCL.md) | Water Transportation | 13.4x | 11.7–17.6x | 2.3x | 2.0–2.6x | 14.7x | 11.8–14.9x | SIC 44xx, 2 names: 3.2x, 12.1x |
@@ -43,7 +43,7 @@ Point in time: each month uses the as-traded close and SEC facts filed by the mo
 | [DNLI](DNLI.md) | Biological Products, (No Diagnostic Substances) | — | 106.2–146.7x | 128.3x | 9.1–45.1x | — | 93.0–131.9x | SIC 283x, 4 names: 4.8x, 41.9x |
 | [DRH](DRH.md) | Real Estate Investment Trusts | 18.5x | 18.6–26.6x | 3.5x | 2.6–3.6x | — | 8.7–23.7x | SIC 6798, 3 names: 3.9x, 35.0x |
 | [ELF](ELF.md) | Perfumes, Cosmetics & Other Toilet Preparations | 82.8x | 54.1–102.0x | 3.9x | 3.0–5.2x | 43.8x | 30.6–65.1x | SIC 28xx, 5 names: 8.7x, 41.9x |
-| [ESQ](ESQ.md) | Commercial Banks, NEC | — | — | — | — | — | — | SIC 602x, 3 names: 3.6x, 18.3x |
+| [ESQ](ESQ.md) | Commercial Banks, NEC | — | — | — | — | — | — | SIC 602x, 4 names: 3.8x, 16.0x |
 | [ETOR](ETOR.md) | Security Brokers, Dealers & Flotation Companies | 10.3x | — | 0.1x | — | — | — | SIC 62xx, 5 names: 8.4x, 38.3x |
 | [FCFS](FCFS.md) | Retail-Miscellaneous Retail | 19.6x | 20.4–27.3x | 2.4x | 2.0–2.5x | — | — | SIC 59xx, 1 names: 0.4x, 10.4x |
 | [FDS](FDS.md) | Services-Computer Programming, Data Processing, Etc. | 22.4x | 28.5–35.4x | 5.1x | 6.4–8.7x | 18.0x | 22.4–28.8x | SIC 737x, 15 names: 5.3x, 49.4x |
@@ -57,19 +57,20 @@ Point in time: each month uses the as-traded close and SEC facts filed by the mo
 | [HIMS](HIMS.md) | Services-Offices & Clinics of  Doctors of  Medicine | — | 56.1–84.8x | 1.3x | 2.3–4.4x | — | 77.5–167.6x | SIC 80xx, 3 names: 0.3x, — |
 | [HOOD](HOOD.md) | Security Brokers, Dealers & Flotation Companies | 38.3x | 38.3–64.6x | 14.3x | 2.0–16.0x | — | — | SIC 62xx, 5 names: 4.3x, 23.9x |
 | [ICE](ICE.md) | Security & Commodity Brokers, Dealers, Exchanges & Services | 23.9x | 22.5–31.6x | 8.4x | 7.8–9.4x | 20.7x | 19.7–25.4x | SIC 62xx, 5 names: 4.3x, 38.3x |
-| [INTR](INTR.md) | Commercial Banks, NEC | — | — | — | — | — | — | SIC 602x, 3 names: 3.6x, 18.3x |
+| [INTR](INTR.md) | Commercial Banks, NEC | — | — | — | — | — | — | SIC 602x, 4 names: 3.8x, 16.0x |
 | [IONQ](IONQ.md) | Services-Computer Integrated Systems Design | 54.3x | — | 36.9x | 61.8–185.6x | — | — | SIC 737x, 15 names: 5.1x, 42.5x |
 | [IONS](IONS.md) | Pharmaceutical Preparations | — | 25.1–252.3x | 4.8x | 5.6–10.7x | — | 46.4–183.6x | SIC 2834, 3 names: 8.0x, 41.9x |
 | [IREN](IREN.md) | Finance Services | — | 32.6–102.5x | 19.3x | 2.8–14.4x | — | — | SIC 61xx, 1 names: 39.6x, 30.8x |
-| [ITUB](ITUB.md) | State Commercial Banks | — | — | — | — | — | — | SIC 602x, 3 names: 3.6x, 18.3x |
+| [ITUB](ITUB.md) | State Commercial Banks | — | — | — | — | — | — | SIC 602x, 4 names: 3.8x, 16.0x |
 | [JOBY](JOBY.md) | Aircraft | — | — | 32.2x | 62.1–214.2x | — | — | SIC 37xx, 3 names: 3.4x, 315.1x |
-| [KB](KB.md) | Commercial Banks, NEC | — | — | — | — | — | — | SIC 602x, 3 names: 3.6x, 18.3x |
+| [KB](KB.md) | Commercial Banks, NEC | — | — | — | — | — | — | SIC 602x, 4 names: 3.8x, 16.0x |
+| [KEY](KEY.md) | National Commercial Banks | 8.8x | 8.9–16.5x | 3.8x | 4.5–5.5x | — | — | SIC 6021, 3 names: 3.6x, 18.3x |
 | [KNF](KNF.md) | Mining & Quarrying of  Nonmetallic Minerals (No Fuels) | 24.9x | 25.1–29.5x | 1.4x | 1.7–2.0x | 17.4x | 17.6–20.4x | — |
 | [KNTK](KNTK.md) | Natural Gas Transmission | 8.1x | 7.9–305.8x | 4.2x | 4.1–10.2x | 34.2x | 32.8–47.5x | SIC 49xx, 2 names: 3.8x, 16.2x |
 | [LOPE](LOPE.md) | Services-Educational Services | 85.8x | 16.8–23.4x | 2.5x | 3.8–5.0x | 9.3x | 14.1–17.4x | — |
 | [MAA](MAA.md) | Real Estate Investment Trusts | 35.6x | 29.0–40.8x | 6.2x | 7.3–9.4x | 106.9x | 116.2–146.9x | SIC 6798, 3 names: 3.5x, 23.7x |
 | [MELI](MELI.md) | Services-Business Services, NEC | 40.0x | 60.8–189.3x | 2.1x | 5.0–15.3x | 28.5x | 39.6–81.7x | SIC 7389, 6 names: 2.2x, 16.5x |
-| [MFG](MFG.md) | National Commercial Banks | — | — | — | — | — | — | SIC 6021, 3 names: 3.6x, 18.3x |
+| [MFG](MFG.md) | National Commercial Banks | — | — | — | — | — | — | SIC 6021, 4 names: 3.8x, 16.0x |
 | [MIDD](MIDD.md) | Refrigeration & Service Industry Machinery | 36.1x | 18.0–24.1x | 2.4x | 2.4–3.4x | 13.9x | 14.8–19.4x | SIC 35xx, 6 names: 2.1x, 29.2x |
 | [MSTR](MSTR.md) | Finance Services | no monthly prices captured | | | | | | |
 | [NBIS](NBIS.md) | Services-Computer Programming, Data Processing, Etc. | — | — | — | — | — | — | SIC 737x, 16 names: 5.2x, 44.5x |
@@ -80,7 +81,7 @@ Point in time: each month uses the as-traded close and SEC facts filed by the mo
 | [NU](NU.md) | Finance Services | — | 37.0–57.6x | — | 5.6–6.9x | — | — | SIC 61xx, 2 names: 29.5x, 30.8x |
 | [OLLI](OLLI.md) | Retail-Variety Stores | 20.9x | 23.7–34.6x | 2.0x | 2.1–3.1x | 16.7x | 19.6–27.3x | — |
 | [OMC](OMC.md) | Services-Advertising Agencies | 34.7x | 11.7–14.7x | 1.1x | 1.1–1.3x | 17.8x | 7.7–9.5x | SIC 73xx, 23 names: 4.6x, 34.9x |
-| [ONB](ONB.md) | National Commercial Banks | — | 10.8–14.4x | — | 19.6–23.8x | — | — | SIC 6021, 3 names: 3.6x, 18.3x |
+| [ONB](ONB.md) | National Commercial Banks | — | 10.8–14.4x | — | 19.6–23.8x | — | — | SIC 6021, 4 names: 3.8x, 16.0x |
 | [ONON](ONON.md) | Rubber & Plastics Footwear | — | — | — | — | — | — | SIC 30xx, 1 names: 1.2x, 18.6x |
 | [ORKA](ORKA.md) | Pharmaceutical Preparations | — | — | — | — | — | — | SIC 2834, 4 names: 4.8x, 41.9x |
 | [PAY](PAY.md) | Services-Business Services, NEC | 47.2x | 70.6–238.3x | 2.9x | 2.5–3.9x | 34.7x | 58.8–171.5x | SIC 7389, 6 names: 1.8x, 16.5x |
@@ -98,7 +99,7 @@ Point in time: each month uses the as-traded close and SEC facts filed by the mo
 | [RGEN](RGEN.md) | Biological Products, (No Diagnostic Substances) | — | 69.2–107.8x | — | 10.9–14.4x | — | 70.4–117.2x | SIC 283x, 5 names: 8.7x, 41.9x |
 | [RHP](RHP.md) | Real Estate Investment Trusts | 35.0x | 16.6–24.1x | 3.9x | 3.2–4.6x | 19.7x | 15.3–25.3x | SIC 6798, 3 names: 3.5x, 23.7x |
 | [RTO](RTO.md) | Services-Management Services | — | — | — | — | — | — | SIC 87xx, 1 names: 0.6x, 31.5x |
-| [SAN](SAN.md) | Commercial Banks, NEC | — | — | — | — | — | — | SIC 602x, 3 names: 3.6x, 18.3x |
+| [SAN](SAN.md) | Commercial Banks, NEC | — | — | — | — | — | — | SIC 602x, 4 names: 3.8x, 16.0x |
 | [SFM](SFM.md) | Retail-Grocery Stores | 9.4x | 12.7–17.9x | 0.5x | 0.5–0.9x | 6.7x | 9.1–14.0x | SIC 54xx, 1 names: 0.2x, — |
 | [SKT](SKT.md) | Real Estate Investment Trusts | — | — | — | — | — | — | SIC 6798, 4 names: 3.7x, 29.4x |
 | [SMR](SMR.md) | Fabricated Plate Work (Boiler Shops) | — | — | 443.1x | 23.3–115.7x | — | — | — |
@@ -106,7 +107,7 @@ Point in time: each month uses the as-traded close and SEC facts filed by the mo
 | [SOLV](SOLV.md) | Surgical & Medical Instruments & Apparatus | 98.6x | 9.2–31.8x | 2.4x | 2.1–2.4x | 42.8x | 8.1–24.4x | SIC 3841, 3 names: 3.1x, 41.7x |
 | [SPCX](SPCX.md) | Services-Computer Programming, Data Processing, Etc. | — | — | — | — | — | — | SIC 737x, 16 names: 5.2x, 44.5x |
 | [SPXC](SPXC.md) | Metalworkg Machinery & Equipment | 25.5x | 18.0–44.2x | 2.9x | 1.0–3.0x | 17.7x | 18.7–28.6x | SIC 35xx, 6 names: 1.9x, 34.5x |
-| [SSB](SSB.md) | State Commercial Banks | — | — | — | — | — | — | SIC 602x, 3 names: 3.6x, 18.3x |
+| [SSB](SSB.md) | State Commercial Banks | — | — | — | — | — | — | SIC 602x, 4 names: 3.8x, 16.0x |
 | [STEP](STEP.md) | Investment Advice | — | 11.5–56.3x | 1.8x | 1.7–4.3x | — | — | SIC 62xx, 5 names: 8.4x, 31.1x |
 | [STLA](STLA.md) | Motor Vehicles & Passenger Car Bodies | — | — | — | — | — | — | SIC 37xx, 4 names: 17.8x, 315.1x |
 | [STZ](STZ.md) | Beverages | — | — | — | — | — | — | SIC 208x, 3 names: 3.1x, 28.8x |
@@ -118,7 +119,7 @@ Point in time: each month uses the as-traded close and SEC facts filed by the mo
 | [TMUS](TMUS.md) | Radiotelephone Communications | 16.0x | 20.5–43.6x | 2.8x | 2.0–3.4x | 13.4x | 16.0–27.2x | — |
 | [TRMD](TRMD.md) | Deep Sea Foreign Transportation of  Freight | 12.1x | 3.6–10.6x | 3.2x | 1.8–2.5x | 12.2x | 5.4–23.5x | SIC 44xx, 2 names: 2.3x, 13.4x |
 | [TU](TU.md) | Radiotelephone Communications | — | — | — | — | — | — | SIC 48xx, 1 names: 2.8x, 16.0x |
-| [UBS](UBS.md) | National Commercial Banks | 20.7x | 8.1–20.2x | — | — | — | — | SIC 60xx, 2 names: 3.6x, 16.0x |
+| [UBS](UBS.md) | National Commercial Banks | 20.7x | 8.1–20.2x | — | — | — | — | SIC 6021, 3 names: 3.8x, 12.4x |
 | [VALE](VALE.md) | Metal Mining | — | — | — | — | — | — | — |
 | [VECO](VECO.md) | Special Industry Machinery, NEC | — | — | — | 1.2–2.3x | — | — | SIC 35xx, 7 names: 2.4x, 32.8x |
 | [VKTX](VKTX.md) | Pharmaceutical Preparations | — | — | — | — | — | — | SIC 2834, 3 names: 4.8x, 41.9x |

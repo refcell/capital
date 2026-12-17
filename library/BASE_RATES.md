@@ -22,7 +22,7 @@ Caveats: SEC `frames` values are the latest filed, so these are restated figures
 
 Each latest call's scenario revenue CAGR, placed in the distribution for its starting revenue (TTM revenue as filed on the call date). Percentile = share of history at or below the forecast.
 
-Across 57 calls, the median base case sits at the 67th percentile; 24 of 57 base cases are above the 75th percentile and 18 of 57 bull cases are above the 90th.
+Across 58 calls, the median base case sits at the 67th percentile; 24 of 58 base cases are above the 75th percentile and 18 of 58 bull cases are above the 90th.
 
 | Call | Starting revenue | Bucket | Bear CAGR (pct) | Base CAGR (pct) | Bull CAGR (pct) |
 |---|---:|---|---:|---:|---:|
@@ -57,6 +57,7 @@ Across 57 calls, the median base case sits at the 67th percentile; 24 of 57 base
 | [ICE/2026-06-30](ICE.md) | $13.08B | $12B–$25B | +4.0% (58) | +7.0% (76) | +10.0% (87) |
 | [IONS/2026-11-11](IONS.md) | $0.96B | $700M–$1.5B | -4.2% (12) | +12.7% (78) | +33.1% (97) |
 | [IREN/2026-11-11](IREN.md) | $0.70B | $325M–$700M | +77.4% (100) | +107.1% (100) | +126.2% (100) |
+| [KEY/2026-12-15](KEY.md) | $7.97B | $6B–$12B | +0.6% (29) | +5.3% (58) | +7.0% (67) |
 | [KNF/2026-06-25](KNF.md) | $3.20B | $3B–$6B | +3.0% (39) | +7.0% (64) | +11.0% (82) |
 | [MAA/2026-09-24](MAA.md) | $2.21B | $1.5B–$3B | +1.0% (29) | +2.5% (36) | +4.0% (45) |
 | [MELI/2026-05-24](MELI.md) | $31.80B | $25B–$50B | +14.0% (93) | +19.0% (97) | +24.0% (98) |
