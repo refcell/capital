@@ -534,6 +534,11 @@
     "url": "https://query1.finance.yahoo.com/v8/finance/chart/RHP",
     "last_capture": "2026-11-11T02:23:14+00:00"
   },
+  "RITM": {
+    "source": "Yahoo Finance chart API v8 (close, adjclose)",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/RITM",
+    "last_capture": "2026-12-18T03:03:56+00:00"
+  },
   "RTO": {
     "source": "Yahoo Finance chart API v8 (close, adjclose)",
     "url": "https://query1.finance.yahoo.com/v8/finance/chart/RTO",
@@ -582,7 +587,7 @@
   "SPY": {
     "source": "Yahoo Finance chart API v8 (close, adjclose)",
     "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY",
-    "last_capture": "2026-12-16T03:00:53+00:00"
+    "last_capture": "2026-12-18T03:03:56+00:00"
   },
   "SSB": {
     "source": "Yahoo Finance chart API v8 (close, adjclose)",
