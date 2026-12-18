@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "ticker": "RITM",
+  "exchange": "NYSE",
+  "company": "Rithm Capital Corp.",
+  "sector": "Financials / mortgage REIT and alternative asset manager: Newrez (third-largest U.S. mortgage servicer, $879B of servicing UPB, about $60B a year of originations), Genesis Capital (residential transition and multifamily loans), Sculptor and Crestline (about $61B of AUM), Elecor Properties (the former Paramount Group's New York and San Francisco office) and a residential credit portfolio",
+  "date": "2026-12-17",
+  "origin": "run",
+  "prior_call": null,
+  "research_status": "initial",
+  "research_status_text": "Initial, written December 17, 2026 with the stock at a 52-week low ($7.77 on December 16, down 29% from $10.94 at the end of January and 0.62x September book), after target cuts at Citizens (to $12), Lucid (to $10) and KBW (to $12) that cite lower peer valuations, and on the day the board held the Q4 common dividend at $0.25",
+  "stance": "watch",
+  "bias": "positive",
+  "stance_text": "Watch, positive bias; fair value $11.57 at end-2029 (14.2% a year from $7.77, just under the 15% Own line at $7.61). The price pays for book value that compounds at about 9% after all marks, which is what RITM has earned since 2022 (book per share $12.00 to $12.51 plus $3.75 of dividends), not for the 18-19% return on book that the $2.32 of consensus EAD implies. A base case in which GAAP ROE returns to 8.5-10% and the $1.00 dividend holds is worth $12.60 at 0.75x 2029 book plus $3.00 of dividends; a 2020-style year with a rate rally, credit losses and a dividend cut is worth $6.66. Own below $7.61, or at 25/55/20 weights ($11.87, 15.2% a year)",
+  "rating_override_reason": null,
+  "primary_lens": "pb_roe",
+  "lens_text": "Value at December 31, 2029: year-end 2029 common book value per share (total equity less preferred and non-controlling interests, the company's definition) times an exit P/B (bear 0.45x, base 0.75x, bull 0.95x), plus common dividends paid 2027-2029; undiscounted. Book rolls forward on an all-in GAAP ROE on average common equity that includes MSR and hedge marks, real-estate depreciation and deferred taxes: bear -6% / 3% / 5%, base 8.5% / 9.5% / 10%, bull 11% / 12% / 13%, against about 14%, 16%, 9%, 14%, 8% and 5% in 2021-2026e. Exit P/Bs are set against RITM's own month-end P/B from December 2022 to November 2026 (min 0.68x, p25 0.76x, median 0.86x, max 0.97x), peers at the December 17 close (PFSI 0.73x, STWD 0.67x, NLY 0.98x, AGNC 1.03x) and a Gordon multiple (ROE - g) / (k - g) with a 13% cost of equity and 1.5% growth (base 2029 ROE 10.0% supports 0.74x; bear 5% supports 0.30x; bull 13% supports 1.0x)",
+  "price": {
+    "value": 7.77,
+    "currency": "USD",
+    "date": "2026-12-16"
+  },
+  "scenarios": {
+    "bear": {
+      "value": 6.66,
+      "weight": 0.3,
+      "revenue_cagr": -0.028,
+      "basis": "A 2020-style year in 2027. Payrolls keep falling, the Fed reverses to cuts and mortgage rates drop about 100bp; because book has been long rates since Q3 2026 (the 10-Q's table: -$488M pre-tax for -50bp), MSR and hedge marks cost about $0.7B after tax, while RTL, non-QM and Upgrade consumer-loan losses rise and Elecor writes down San Francisco office. GAAP ROE is -6% in 2027, 3% in 2028 and 5% in 2029 (2020: a $1.46B net loss to common, -$3.52 a share). The board cuts the common dividend to $0.15 a quarter from Q2 2027 ($0.70 / $0.60 / $0.60; in 2020 it cut from $0.50 a quarter to $0.05). Book per share falls from $12.29 at year-end 2026e to $10.58 at end-2029; at 0.45x, AGNC's lowest month-end P/B since 2019 and above the 0.30x a Gordon multiple gives a 5% ROE, it is worth $4.76 plus $1.90 of dividends = $6.66; 2029 GAAP EPS $0.52, so 9.2x"
+    },
+    "base": {
+      "value": 12.6,
+      "weight": 0.5,
+      "revenue_cagr": 0.038,
+      "basis": "The mix that held book flat while paying $1.00 since 2022 continues, a little better. Origination stays weak with mortgage rates above 7% (October funded volume about 25% below September), the MSR book's run-off and $15B of escrow earn more at higher short rates, $125M of Newrez technology savings arrive in 2027-2028, AUM grows toward management's $75-80B goal for 2028 from $61B, and Elecor leases up slowly. GAAP ROE is 8.5% / 9.5% / 10.0% (2027 GAAP EPS $1.02 against $2.33 of consensus EAD, the same $1.31 gap of depreciation, deferred taxes, marks and deal costs as 2025), dividends stay $1.00 and there are no buybacks or equity issues. Book per share reaches $12.80 at end-2029; at 0.75x, just below RITM's own p25 of 0.76x and next to PFSI's 0.73x today, and what a Gordon multiple gives a 10% ROE at a 13% cost of equity, it is worth $9.60 plus $3.00 of dividends = $12.60; 2029 GAAP EPS $1.24, so 7.8x. At today's 0.632x on year-end book the base is $11.09 (12.6% a year)"
+    },
+    "bull": {
+      "value": 16.37,
+      "weight": 0.2,
+      "revenue_cagr": 0.067,
+      "basis": "Rates stay high, so the MSR keeps its value and the servicing float earns more; the savings land early; fee-related earnings scale as AUM passes $75B and management carries out the corporate-structure change it described on the Q3 call, separating asset management; San Francisco office leases up from 65%. GAAP ROE is 11% / 12% / 13%, close to 2024's 14%; the dividend rises to $1.10 in 2029 and RITM buys back $100M a year in 2028-2029 at about $11. Book per share reaches $13.96; at 0.95x, just under RITM's own 2023-2026 high of 0.97x and below the 1.0x a Gordon multiple gives a 13% ROE, it is worth $13.27 plus $3.10 of dividends = $16.37; 2029 GAAP EPS $1.73, so 7.7x"
+    }
+  },
+  "fair_value": {
+    "value": 11.57,
+    "method": "weighted"
+  },
+  "horizon_years": 3,
+  "horizon_text": "Value at December 31, 2029 on year-end 2029 common book value per share, undiscounted, plus common dividends paid 2027-2029; 3.04 years after the 2026-12-16 price, annualized over the rule's 3 years (14.2% a year)",
+  "street": {
+    "target_mean": 12.3,
+    "target_median": 12.25,
+    "target_low": 10.0,
+    "target_high": 14.0,
+    "analysts": 10,
+    "rating_text": "Strong Buy (S&P Global: 7 Strong Buy, 3 Buy, no Hold or Sell in December 2026). Citizens cut to $12 from $13.50 (Market Outperform) on November 20, about 1x book, citing lower peer valuations for mortgage originators and REITs; Lucid cut to $10 from $12.50 (Buy); KBW cut to $12 from $13 (Outperform) on December 10; Wedbush Outperform $10; BTIG Buy $12; Piper Sandler Overweight $12.50; UBS Buy $14",
+    "as_of": "2026-12-17",
+    "source": "StockAnalysis forecast page (S&P Global Market Intelligence), sources/stockanalysis-forecast-2026-12-17.txt; target changes in sources/street-actions-2026-12-17.txt"
+  },
+  "deviation_from_street": {
+    "pct": -5.9,
+    "reason": "Our $11.57 is an end-2029 value that includes $1.90-3.10 of dividends; the Street's $12.30 mean is a 12-month target. On book value we are well below the Street: its targets sit at about 1x book (Citizens says so explicitly), while our base pays 0.75x 2029 book, because RITM's all-in GAAP return on book has been about 9% (economic return December 2022 to September 2026) against the 18-19% that consensus EAD of $2.32-2.33 implies. Without the dividends our base 2029 price is $9.60, 22% below the Street's mean target."
+  },
+  "thesis": "Rithm Capital, a mortgage REIT that has become a servicer, lender, office owner and $61B alternative asset manager, trades at $7.77, 0.62x September book of $12.51 (0.69x tangible), 3.3x consensus 2026 earnings available for distribution (EAD) of $2.32 and a 12.9% dividend yield, after a 29% fall in 2026 that came with the whole sector: PFSI trades at 0.73x book and STWD at 0.67x. EAD overstates what shareholders keep. It leaves out real-estate depreciation, deferred taxes and the MSR marks that move book, and book per share has gone from $12.00 at end-2022 to $12.51 while paying $3.75 of dividends, an all-in return of about 9.5% a year, half of EAD's 18.5% on book. At a 13% cost of equity that return is worth about 0.65x book, close to the price. The stock still works on its dividend: if GAAP ROE returns to 8.5-10% and the $1.00 dividend holds, book reaches $12.80 by 2029 and the stock is worth $12.60 with dividends at 0.75x book; in a 2020-style year with a rate rally, credit losses and a dividend cut it is worth $6.66. $6.66 / $12.60 / $16.37 at 30/50/20 gives $11.57, 14.2% a year: Watch, positive bias, Own below $7.61.",
+  "consensus_view": "Ten analysts rate RITM Strong Buy or Buy with a $12.30 mean target (median $12.25, range $10-14), about 1x book, and S&P Global consensus has EAD of $2.32 for 2026 (11 estimates, $2.21-2.44) and $2.33 for 2027; management calls the shares 'extremely cheap' at '5x earnings'. The price says the market does not believe that EAD is earning power. At $7.77 the stock is at a 52-week low, 0.62x book and 3.3x EAD, after the Fed's hikes in September and December pushed mortgage rates above 7%, origination volume fell 25% from September to October, mREIT and mortgage-company valuations fell sector-wide (Citizens cut its target for 'lower peer group valuations'), and the CFO sold 100,000 shares in November. The 12.9% yield is priced as a yield on a book that does not grow.",
+  "variant_view": "We side with the market on earnings and with the Street on direction, and differ from both on size. Three points are checkable. First, EAD is not the right denominator: 2025 EAD was $2.35 against GAAP EPS of $1.04, and book per share fell $0.32 over the year to September 2026 while trailing EAD was $2.40; the all-in return on book since 2022 is about 9.5% a year, which supports roughly 0.65-0.75x book, not the Street's 1x. Second, book value is now exposed to falling rates: the Q3 10-Q shows -$488M pre-tax for a 50bp rate fall, against -$186M at end-2025, and the 10-year has fallen 43bp since September 30 to 4.86%, so we expect Q4 book per share near $12.29, below the $12.51 the Street's 1x targets anchor on (claim ye26-bvps-below-1251 at 0.72). Third, the dividend is safer than the 12.9% yield suggests in the base: a GAAP ROE of 8.5-10% covers $1.00 on about $12.30 of book, the board held it on December 17, and RITM carries $1.9B of liquidity; the yield alone returns 12.9% a year at a flat multiple. Claims 2027-div-100 (0.75) and fy27-gaap-eps-090 (0.50) test it.",
+  "why_opportunity": [
+    "behavioral",
+    "analytical"
+  ],
+  "edge": null,
+  "catalysts": [
+    {
+      "event": "Q4 and FY2026 results: year-end book value per share (first read on the rate mark), Q4 EAD against the $0.66 consensus, asset management inflows and 2027 Newrez savings",
+      "timing": "About February 2, 2027 (last year February 3, 2026)",
+      "date": "2027-02-02",
+      "kind": "hard",
+      "what_it_proves": "Whether book held near $12.29 or better after the 10-year's 43bp fall, and whether GAAP earnings before marks cover the dividend",
+      "value_impact": "Book at $12.40 or more with Q4 EAD of $0.60+ moves 5 points from bear to base (about +$0.30); book below $12.00 moves 10 points from base to bear (about -$0.60)"
+    },
+    {
+      "event": "FOMC decision",
+      "timing": "January 27, 2027",
+      "date": "2027-01-27",
+      "kind": "hard",
+      "what_it_proves": "Whether the hiking cycle continues (supports MSR values and escrow income) or turns (the bear's rate rally)",
+      "value_impact": "Indirect: through book via the rate sensitivity of about $0.30 a share after tax per 25bp"
+    },
+    {
+      "event": "Q1 2027 common dividend declaration",
+      "timing": "About March 17, 2027 (Q3 2026 declared September 17, Q4 December 17)",
+      "date": "2027-03-17",
+      "kind": "hard",
+      "what_it_proves": "Whether the board keeps $0.25 a quarter into 2027",
+      "value_impact": "A cut to $0.15 or less makes the bear the anchor (about -$2.00 on the weighted value)"
+    },
+    {
+      "event": "Q1 2027 results, the first quarter on the Valon servicing platform",
+      "timing": "About April 28, 2027",
+      "date": "2027-04-28",
+      "kind": "hard",
+      "what_it_proves": "Whether savings show up in Newrez expenses and whether origination recovered",
+      "value_impact": "Annualized GAAP ROE of 9% or more supports the base"
+    },
+    {
+      "event": "Corporate-structure change for asset management ('optimize our corporate structure') or an infrastructure-manager acquisition 'similar to Sculptor, Crestline or something that is even potentially larger'",
+      "timing": "2027-2028",
+      "date": null,
+      "kind": "soft",
+      "what_it_proves": "Whether management turns fee earnings into a separately valued business or issues stock below book to buy growth",
+      "value_impact": "A separation supports the bull's 0.95x; an equity-funded deal below 0.85x book moves weight to the bear"
+    }
+  ],
+  "premortem": [
+    {
+      "reason": "Rates rally into a recession: payrolls keep falling, the Fed cuts through 2027 and mortgage rates fall toward 6%. Book has been long rates since Q3 2026, so the MSR and its hedges lose $0.7-1.0B, recapture does not keep up, and book per share falls toward $10.50 while origination profits arrive too late.",
+      "signal": "Year-end 2026 book per share below $12.10; MSR mark net of hedges below -$200M in a quarter; the 10-year below 4.4%"
+    },
+    {
+      "reason": "Office: Elecor's San Francisco buildings stay near 65% leased, New York refinancings cost 7%+, and RITM records impairments on the $4.9B of real estate it bought at 'a 75% discount to replacement value'; the CRE segment's equity of $1.13B shrinks and the JV exits come at a loss.",
+      "signal": "San Francisco leased occupancy below 65% at year-end 2026 or Q1 2027; a commercial real estate impairment; CRE segment pre-tax loss above $50M in a quarter"
+    },
+    {
+      "reason": "Credit and funding: residential transition loans ($3.9B), non-QM loans and $0.8B of Upgrade consumer loans go bad together as unemployment rises; repo lenders raise haircuts, RITM sells assets into a weak market and cuts the dividend, as New Residential did in 2020.",
+      "signal": "Genesis delinquencies above 5% (about 3% now); a quarter with unrealized losses on consumer loans above $50M; the common dividend below $0.25"
+    },
+    {
+      "reason": "Capital allocation: management buys a large infrastructure manager with stock issued below book, as it raised equity at about 0.9x book in 2024-2025, while the $200M buyback goes unused at 0.6x book; book per share and the dividend cover shrink.",
+      "signal": "A common equity issue or stock-funded acquisition at under 0.85x book; no repurchases in 2027 at a price under 0.7x book"
+    }
+  ],
+  "kill_criteria": [
+    {
+      "condition": "Common dividend declared below $0.25 a share for any quarter of 2027",
+      "check_by": "2027-12-31",
+      "status": "open",
+      "note": null
+    },
+    {
+      "condition": "Book value per common share below $11.50 at any 2027 quarter-end",
+      "check_by": "2028-02-28",
+      "status": "open",
+      "note": null
+    },
+    {
+      "condition": "FY2027 GAAP diluted EPS attributable to common stockholders below $0.50",
+      "check_by": "2028-02-28",
+      "status": "open",
+      "note": null
+    },
+    {
+      "condition": "Common stock issued in 2027 (offering, ATM or acquisition consideration) at a price below 0.85x the latest reported book value per share",
+      "check_by": "2028-02-28",
+      "status": "open",
+      "note": null
+    }
+  ],
+  "claims": [
+    {
+      "id": "ye26-bvps-below-1251",
+      "claim": "Rithm Capital reports book value per common share at December 31, 2026 below $12.51.",
+      "probability": 0.72,
+      "resolve_by": "2027-03-01"
+    },
+    {
+      "id": "fy26-ead-225",
+      "claim": "Rithm Capital reports FY2026 earnings available for distribution of at least $2.25 per diluted common share.",
+      "probability": 0.7,
+      "resolve_by": "2027-03-01"
+    },
+    {
+      "id": "q1-27-div-025",
+      "claim": "Rithm Capital declares a common dividend of at least $0.25 a share for the first quarter of 2027.",
+      "probability": 0.9,
+      "resolve_by": "2027-04-15"
+    },
+    {
+      "id": "2027-div-100",
+      "claim": "Rithm Capital declares common dividends totaling at least $1.00 a share for the four quarters of 2027.",
+      "probability": 0.75,
+      "resolve_by": "2028-01-31"
+    },
+    {
+      "id": "fy27-gaap-eps-090",
+      "claim": "Rithm Capital reports FY2027 GAAP diluted net income per common share of at least $0.90.",
+      "probability": 0.5,
+      "resolve_by": "2028-03-01"
+    },
+    {
+      "id": "ye27-bvps-12",
+      "claim": "Rithm Capital reports book value per common share of at least $12.00 at December 31, 2027.",
+      "probability": 0.6,
+      "resolve_by": "2028-03-01"
+    },
+    {
+      "id": "2027-buyback",
+      "claim": "Rithm Capital repurchases any of its common stock in calendar 2027.",
+      "probability": 0.2,
+      "resolve_by": "2028-03-01"
+    },
+    {
+      "id": "ritm-above-777-end27",
+      "claim": "RITM closes 2027 (last trading day) above $7.77, the price of this call.",
+      "probability": 0.6,
+      "resolve_by": "2028-01-15"
+    }
+  ],
+  "resolutions": [],
+  "change_my_mind": [
+    "Toward Own: a price below about $7.61 at these weights, or year-end 2026 book of $12.40 or more with Q4 EAD covering the dividend 2x; at 25/55/20 the value is $11.87, 15.2% a year",
+    "Toward Own: a first common buyback at under 0.7x book, or a separation of the asset manager that values fee earnings apart from the mortgage book",
+    "Toward Avoid: a common dividend below $0.25, book per share below $11.50, or an equity-funded acquisition below 0.85x book; the bear's $6.66 becomes the anchor if a kill criterion fires",
+    "Toward Avoid: Elecor impairments or San Francisco occupancy falling below 60%, which would show the office bet losing book rather than adding to it"
+  ],
+  "base_rate": null,
+  "update": null,
+  "next_review": "2027-02-03",
+  "next_review_trigger": "Q4 and FY2026 results (last year's 8-K Item 2.02 was February 3, 2026; StockAnalysis estimates February 2, 2027)",
+  "artifacts": {
+    "report": {
+      "path": "research/RITM.md",
+      "commit": null
+    },
+    "model": {
+      "path": "models/RITM/2026-12-17.xlsx",
+      "commit": null
+    },
+    "build_script": {
+      "path": "models/_build_RITM.py",
+      "commit": null
+    },
+    "projection": {
+      "path": "projections/RITM.md",
+      "commit": null
+    }
+  },
+  "evidence": {},
+  "notes": [
+    "EAD (earnings available for distribution) is non-GAAP: GAAP net income to common excluding MSR valuation changes and other marks, real-estate and intangible depreciation and amortization, transaction costs and deferred taxes. Q3 2026: GAAP $217.1M ($0.38), EAD $315.3M ($0.55), with $254.7M of deferred taxes and -$269.8M of gains removed. S&P Global's 'normalized EPS' consensus on StockAnalysis tracks EAD (Q2 $0.60, Q3 $0.55 actuals).",
+    "GAAP ROE on average common equity: 2021 about 14% ($705M), 2022 about 16% ($865M), 2023 about 9% ($533M), 2024 about 14% ($835M), 2025 about 8% ($567M), 2026e about 5% ($305M for 9M plus an estimated $13M in Q4). Book per common share: $12.00 (Dec 2022), $11.90 (Dec 2023), $12.56 (Dec 2024), $12.66 (Dec 2025), $12.51 (Mar 2026), $12.33 (Jun 2026), $12.51 (Sep 2026). Dividends $1.00 a year since 2022. 2020: net loss to common $1.46B (-$3.52), dividends cut from $2.00 to $0.50.",
+    "Year-end 2026e book of $12.29 a share is an estimate: $6,987.1M at September 30 plus $227M of Q4 income before rate marks (consensus Q4 EAD $0.664 on 572.8M diluted shares, $380M, less the Q3 run rate of depreciation $86M, deal and other costs $27M and $40M of non-mark deferred taxes), less $139.6M of dividends, plus $10M of share-based compensation, less a $214M after-tax rate mark. The mark takes the 10-Q's parallel-shift table (-25bp -$234.4M, -50bp -$488.4M pre-tax) at an effective -30bp, the average of the 2-year's -16bp and the 10-year's -43bp moves to December 14, taxed at 25%. At the full -43bp the mark is -$313M and book $12.11. Management said on October 23 that book was 'roughly unchanged' quarter to date, when the 10-year was about 5.12%.",
+    "Rate exposure changed during 2026: at December 31, 2025 book moved -$185.6M for -50bp and -$41.2M for +50bp (pre-tax); at September 30, 2026, -$488.4M and +$410.2M. Book is now long rates.",
+    "Exit multiples: RITM month-end P/B on common book, December 2022 to November 2026 (48 months; month-end close over the latest quarter-end book per share from the company's tables, 2024 Q1-Q3 approximated as SEC stockholders' equity less $1,257.3M of preferred): min 0.68x, p10 0.71x, p25 0.76x, median 0.86x, p75 0.91x, max 0.97x. Peers at the December 17, 2026 close (StockAnalysis): PFSI 0.73x (ROE 5.6%), STWD 0.67x, NLY 0.98x, AGNC 1.03x, RKT 1.77x. Own-history medians since 2019 from SEC equity: NLY 0.88x, AGNC 0.84x (min 0.45x), STWD 1.02x. capital.multiples has no P/B and RITM's own GAAP P/E history is too short; GAAP P/E on 2023-2025 EPS was about 6-10x. Implied exit P/E: bear 9.2x, base 7.8x, bull 7.7x on 2029 GAAP EPS.",
+    "Gordon check, P/B = (ROE - g) / (k - g) with g = 1.5%: today's 0.632x on year-end 2026e book implies an ROE of 8.1% at k = 12%, 8.8% at 13% and 9.4% at 14%; the base's 0.75x needs 9.4%, 10.1% and 10.9%. CAPM with a 4.86% 10-year, beta 1.17 and a 5% premium gives 10.7%; the 12.9% dividend yield suggests the market uses more, and the call uses 13%.",
+    "Sensitivities (printed by the build script): weights 35/45/20 $11.27 (13.2% a year), 25/55/20 $11.87 (15.2%), 25/50/25 $12.06 (15.8%), 40/45/15 $10.79 (11.6%). Base exit P/B 0.632x (today's) $11.09, 0.70x $11.96, 0.80x $13.24, 0.86x (own median) $14.00. The price implies 0.373x base 2029 book at no required return and 0.574x at 10% a year. At the December 17 close of $8.05 the weighted value gives 12.9% a year.",
+    "Capital structure at September 30, 2026: total equity $9,141.4M, of which preferred $1,632.9M carrying ($1,689.1M liquidation) and non-controlling interests $521.3M; unsecured notes $1,907M (8.000% due April 2029 $775M, 8.000% due July 2030 $500M, 8.500% due June 2031 $500M); secured financing $14.2B, secured notes and bonds $14.0B, consolidated-entity notes $7.5B (non-recourse to RITM). Cash and restricted cash $2.45B; management cited $1.9B of cash and liquidity. No common repurchases in 9M 2026 under the $200M authorization; no ATM issuance in 9M 2026 under the $750M program. The 2023 plan's share reserve was raised by 35M shares in May 2026.",
+    "Peers captured for this call: PFSI, NLY, AGNC and STWD monthly prices and SEC facts (PFSI's SEC equity facts stop in 2018, so its P/B comes from StockAnalysis). TWO was tried and is not in the SEC ticker map."
+  ]
+}

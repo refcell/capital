@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "prices",
+      "kind": "repo",
+      "path": "data/prices/RITM.csv",
+      "commit": "578eed138679",
+      "sha256": "be4aabaa7a49a83e01909f6d53b7e95353279df93c1cec7ae9a27d646ee42bd8",
+      "description": "Daily closes captured by capital.prices"
+    },
+    {
+      "id": "sec-facts",
+      "kind": "repo",
+      "path": "data/sec/facts/RITM.csv",
+      "commit": "578eed138679",
+      "sha256": "3c90119885534631d4e47e9584789f09288ec9d760b1c6f75dff0e680aad4f67",
+      "description": "Point-in-time SEC XBRL facts captured by capital.sec"
+    },
+    {
+      "id": "calendar",
+      "kind": "repo",
+      "path": "data/calendar/earnings.csv",
+      "commit": "578eed138679",
+      "sha256": "ca336eeb34f2e8ba1649254c91752d0b14e03c617faf83fcec57120a85033c35",
+      "description": "SEC 8-K Item 2.02 releases and periodic filings"
+    },
+    {
+      "id": "8k-q3-2026-release-ex991-htm",
+      "kind": "file",
+      "path": "8k-q3-2026-release-ex991.htm.gz",
+      "url": "https://www.sec.gov/Archives/edgar/data/1556593/000155659326000033/ritm-2026930x8xkxexhibit991.htm",
+      "fetched_at": "2026-12-18T03:12:37+00:00",
+      "sha256": "1728f8d60059262805e8464a08057a1c20eedc5dfd745aab9dac0e4d1035dd13",
+      "description": "Q3 2026 earnings release, 8-K Item 2.02 exhibit 99.1, accession 0001556593-26-000033 (gzip)"
+    },
+    {
+      "id": "10q-q3-2026-htm",
+      "kind": "file",
+      "path": "10q-q3-2026.htm.gz",
+      "url": "https://www.sec.gov/Archives/edgar/data/1556593/000155659326000035/nrz-20260930.htm",
+      "fetched_at": "2026-12-18T03:12:37+00:00",
+      "sha256": "bfcef545aa3c087f3c5b17376fcbb6f29b0cfd7bd21e8421e6012b4f4a5281f4",
+      "description": "Q3 2026 Form 10-Q, accession 0001556593-26-000035 (gzip): book value table, goodwill and intangibles, rate sensitivity, buyback and ATM"
+    },
+    {
+      "id": "8k-2026-05-12-senior-notes-pricing-ex991",
+      "kind": "file",
+      "path": "8k-2026-05-12-senior-notes-pricing-ex991.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1556593/000110465926059463/tm2613828d2_ex99-1.htm",
+      "fetched_at": "2026-12-18T03:12:37+00:00",
+      "sha256": "b86930efe2a2a61a825de5566d8b6003c7bb14e705b5054aabeddbf6e923da95",
+      "description": "8-K May 12, 2026: pricing of $500M 8.500% senior unsecured notes due 2031, accession 0001104659-26-059463"
+    },
+    {
+      "id": "8k-2026-05-21-annual-meeting",
+      "kind": "file",
+      "path": "8k-2026-05-21-annual-meeting.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1556593/000110465926065154/tm2615241d1_8k.htm",
+      "fetched_at": "2026-12-18T03:12:37+00:00",
+      "sha256": "31ae46769bf65091cfd47c6c5e9a1c02e3a4b96137d5ddc46e11b1c44dd302f2",
+      "description": "8-K May 21, 2026: annual meeting votes and 35M-share increase to the 2023 Omnibus Incentive Plan, accession 0001104659-26-065154"
+    },
+    {
+      "id": "10k-2025-excerpts",
+      "kind": "file",
+      "path": "10k-2025-excerpts.txt",
+      "url": "https://www.sec.gov/Archives/edgar/data/1556593/000155659326000012/nrz-20251231.htm",
+      "fetched_at": "2026-12-18T03:12:37+00:00",
+      "sha256": "436da15325aaf3922d259d5148aa071c59ab309e0e8076265e9a671890333975",
+      "description": "FY2025 10-K excerpts: quarterly book value per share Dec 2024-Dec 2025, common and preferred issuance, senior notes, accession 0001556593-26-000012"
+    },
+    {
+      "id": "10k-2023-excerpts",
+      "kind": "file",
+      "path": "10k-2023-excerpts.txt",
+      "url": "https://www.sec.gov/Archives/edgar/data/1556593/000155659324000007/nrz-20231231.htm",
+      "fetched_at": "2026-12-18T03:12:37+00:00",
+      "sha256": "9b37dff65010cea4635c82fda762753401b33cef017b76062f2ff85fe68f1541",
+      "description": "FY2023 10-K excerpt: common equity and shares Dec 2022-Dec 2023, accession 0001556593-24-000007"
+    },
+    {
+      "id": "10k-2020-excerpts",
+      "kind": "file",
+      "path": "10k-2020-excerpts.txt",
+      "url": "https://www.sec.gov/Archives/edgar/data/1556593/000155659321000004/nrz-20201231.htm",
+      "fetched_at": "2026-12-18T03:12:37+00:00",
+      "sha256": "ced28e1c5292434bdba1792d0a928c4d83943a58624e7bf8406be14516fa3e91",
+      "description": "FY2020 10-K excerpts: 2020 net loss to common and dividend cut, preferred terms, accession 0001556593-21-000004"
+    },
+    {
+      "id": "stockanalysis-forecast-2026-12-17",
+      "kind": "file",
+      "path": "stockanalysis-forecast-2026-12-17.txt",
+      "url": "https://stockanalysis.com/stocks/ritm/forecast/",
+      "fetched_at": "2026-12-18T03:12:44+00:00",
+      "sha256": "0fb9313d0981fe377a1eff0deaee03e7be47d53238df964510fb4bdeedacd9aa",
+      "description": "StockAnalysis forecast page (S&P Global): 10 analysts, targets, ratings, Dec 17 close"
+    },
+    {
+      "id": "stockanalysis-forecast-data-2026-12-17",
+      "kind": "file",
+      "path": "stockanalysis-forecast-data-2026-12-17.txt",
+      "url": "https://stockanalysis.com/stocks/ritm/forecast/",
+      "fetched_at": "2026-12-18T03:12:44+00:00",
+      "sha256": "e1b664330dda3086e6c0bc1e99775f0c0defd53654f0883469a7cf0ce563a868",
+      "description": "StockAnalysis embedded estimates (S&P Global, normalized EPS = EAD): 2026 and 2027 EPS and revenue, quarterly"
+    },
+    {
+      "id": "stockanalysis-overview-statistics-2026-12-17",
+      "kind": "file",
+      "path": "stockanalysis-overview-statistics-2026-12-17.txt",
+      "url": "https://stockanalysis.com/stocks/ritm/statistics/",
+      "fetched_at": "2026-12-18T03:12:44+00:00",
+      "sha256": "b571403cda1ffc2c386156e069f1fb0382a3b4b5e0e2613c1904dc1c9d493b1c",
+      "description": "StockAnalysis overview and statistics: dividend, short interest, beta, news headlines"
+    },
+    {
+      "id": "stockanalysis-peer-statistics-2026-12-17",
+      "kind": "file",
+      "path": "stockanalysis-peer-statistics-2026-12-17.txt",
+      "url": "https://stockanalysis.com/stocks/pfsi/statistics/",
+      "fetched_at": "2026-12-18T03:12:44+00:00",
+      "sha256": "df77bfdd0710ae21d1225d4e8d60836b54a87b5363191b9b162dff30481db1ce",
+      "description": "StockAnalysis statistics for PFSI, NLY, AGNC, STWD and RKT: P/B, ROE, yield at the Dec 17 close"
+    },
+    {
+      "id": "transcript-q3-2026-2026-10-23",
+      "kind": "file",
+      "path": "transcript-q3-2026-2026-10-23.txt",
+      "url": "https://stockanalysis.com/stocks/ritm/transcripts/716919-q3-2026/",
+      "fetched_at": "2026-12-18T03:12:37+00:00",
+      "sha256": "5f4d305b6907e02d8012950c49227d5be44d1f105a3fede0362f68fb925f7020",
+      "description": "Q3 2026 earnings call transcript, October 23, 2026"
+    },
+    {
+      "id": "dividend-declaration-2026-12-17",
+      "kind": "file",
+      "path": "dividend-declaration-2026-12-17.txt",
+      "url": "https://businesswire.com/news/home/20261217578222/en/",
+      "fetched_at": "2026-12-18T03:13:10+00:00",
+      "sha256": "115e94c6a950e8e5a6ea3a222f3656f0f1270d53c26907b1919f4d351532c926",
+      "description": "Q4 2026 common and preferred dividend declaration, December 17, 2026 (excerpts)"
+    },
+    {
+      "id": "street-actions-2026-12-17",
+      "kind": "file",
+      "path": "street-actions-2026-12-17.txt",
+      "url": "https://www.marketbeat.com/instant-alerts/price-rithm-capital-nyse-ritm-sets-new-12-month-low-heres-what-happened-2026-12-16/",
+      "fetched_at": "2026-12-18T03:13:10+00:00",
+      "sha256": "52d841cb9194a79f4208ab61ac0360b553e56d89dcac96a17e90a3a1aae9a763",
+      "description": "Analyst target changes, EAD beat history, insider sale and 52-week lows (excerpts from MarketBeat, Investing.com, Benzinga, StockAnalysis)"
+    },
+    {
+      "id": "treasury-yields-2026-12-14",
+      "kind": "file",
+      "path": "treasury-yields-2026-12-14.txt",
+      "url": "https://fred.stlouisfed.org/data/DGS10",
+      "fetched_at": "2026-12-18T03:13:10+00:00",
+      "sha256": "bbd2c69f5890668baba0d2a9ef1553196cfea5140a9c71767b1f37e5271fa6f2",
+      "description": "10-year and curve yields Sep 30-Dec 14, 2026 and Fed path (copied from the KEY call's capture)"
+    }
+  ]
+}

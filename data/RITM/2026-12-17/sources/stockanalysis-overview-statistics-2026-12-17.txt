@@ -1,0 +1,130 @@
+StockAnalysis Rithm Capital (RITM) overview and statistics pages, captured 2026-12-17 (S&P Global Market Intelligence, last updated Dec 17, 2026)
+https://stockanalysis.com/stocks/ritm/  https://stockanalysis.com/stocks/ritm/statistics/
+
+Market Cap | 4.50B -27.5%
+Revenue (ttm) | 4.86B +25.1%
+Net Income | 358.27M -44.9%
+EPS | 0.64 -56.0%
+Shares Out | 558.41M
+PE Ratio | 12.62
+Forward PE | 3.62
+Dividend | $1.00 (12.42%)
+Ex-Dividend Date | Oct 1, 2026
+Volume | 6,635,736
+Open | 7.77
+Previous Close | 7.77
+Day's Range | 7.71 - 8.13
+52-Week Range | 7.71 - 12.15
+Beta | 1.17
+Analysts | Strong Buy
+Price Target | 12.30 (+52.8%)
+Est. Earnings | Feb 2, 2027
+About RITM
+Rithm Capital Corp. operates as an asset manager focused on real estate, credit, and financial services in the United States. It operates through Origination and Servicing, Residential Transitional Lending, and Asset Management and Investment Portfolio. The company’s investment portfolio primarily comprises of single-family rental properties, title, appraisal and property preservation and maintenance businesses; real estate securities, call rights, SFR properties, residential mortgage loans, collateralized loan obligations and consumer loans, e... [Read more]
+Industry REIT - Mortgage
+Sector Real Estate
+Founded 2011
+Employees 7,240
+Stock Exchange NYSE
+Ticker Symbol RITM
+Website https://www.rithmcap.com
+Full Company Profile
+
+Stock Price Statistics
+The stock price has decreased by 27.08% in the last 52 weeks. The beta is 1.17, so Rithm Capital's price volatility has been higher than the market average.
+Beta (5Y) | 1.17
+52-Week Price Change | -27.08%
+50-Day Moving Average | 8.72
+200-Day Moving Average | 9.34
+Relative Strength Index (RSI) | 41.09
+Average Volume (20 Days) | 7,869,261
+Short Selling Information
+The latest short interest is 33.04 million, so 5.92% of the outstanding shares have been sold short.
+Short Interest | 33.04M
+Short Previous Month | 32.57M
+Short % of Shares Out | 5.92%
+Short % of Float | 5.94%
+Short Ratio (days to cover) | 5.02
+Income Statement
+In the last 12 months, Rithm Capital had revenue of $4.86 billion and earned $358.27 million in profits. Earnings per share was $0.64.
+Revenue | 4.86B
+Gross Profit | 4.56B
+Operating Income | 980.44M
+Pretax Income | 966.54M
+Net Income | 358.27M
+EBITDA | n/a
+EBIT | n/a
+Earnings Per Share (EPS) | $0.64
+Full Income Statement
+Balance Sheet
+The company has $1.93 billion in cash and $38.37 billion in debt, with a net cash position of -$36.45 billion or -$65.27 per share.
+Cash & Cash Equivalents | 1.93B
+Total Debt | 38.37B
+Net Cash | -36.45B
+Net Cash Per Share | -$65.27
+Equity (Book Value) | 9.54B
+Book Value Per Share | 12.51
+Working Capital | 790.79M
+Full Balance Sheet
+Cash Flow
+Operating Cash Flow | -1.43B
+Capital Expenditures | n/a
+Depreciation & Amortization | 258.59M
+Net Borrowing | 3.50B
+Free Cash Flow | n/a
+FCF Per Share | n/a
+Full Cash Flow Statement
+Margins
+Gross margin is 93.91%, with operating and profit margins of 20.18% and 10.23%.
+Gross Margin | 93.91%
+Operating Margin | 20.18%
+Pretax Margin | 19.89%
+Profit Margin | 10.23%
+EBITDA Margin | n/a
+EBIT Margin | n/a
+FCF Margin | n/a
+Dividends & Yields
+This stock pays an annual dividend of $1.00, which amounts to a dividend yield of 12.42%.
+Dividend Per Share | $1.00
+Dividend Yield | 12.42%
+Dividend Growth (YoY) | n/a
+Years of Dividend Growth | n/a
+Payout Ratio | 156.75%
+FCF Payout Ratio | n/a
+Buyback Yield | -5.96%
+Shareholder Yield | 6.47%
+Earnings Yield | 7.93%
+FCF Yield | n/a
+Dividend Details
+Analyst Forecast
+The average price target for Rithm Capital is $12.30, which is 52.80% higher than the current price. The consensus rating is "Strong Buy".
+Price Target | $12.30
+Price Target Difference | 52.80%
+Analyst Consensus | Strong Buy
+Analyst Count | 10
+Revenue Growth Forecast (3Y) | 21.25%
+EPS Growth Forecast (3Y) | 1.64%
+Stock Forecasts
+Fair Value
+There are several formulas that can be used to estimate the intrinsic value of a stock.
+Lynch Fair Value
+Upgrade
+Lynch Upside
+Upgrade
+Graham Number
+Upgrade
+Graham Upside
+Upgrade
+Graham Formula Value
+Upgrade
+Graham Formula Upside
+Upgrade
+Stock Splits
+The last stock split was on October 20, 2014. It was a reverse split with a ratio of 1:2.
+Last Split Date | Oct 20, 2014
+Split Type | Reverse
+Split Ratio | 1:2
+Scores
+Altman Z-Score | n/a
+Piotroski F-Score | 4
+Data Source: S&P Global Market Intelligence Last updated: Dec 17, 2026

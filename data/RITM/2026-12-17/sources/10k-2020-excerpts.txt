@@ -1,0 +1,26 @@
+Excerpts from New Residential Investment Corp. Form 10-K for FY2020 (accession 0001556593-21-000004, filed 2021-02-16)
+https://www.sec.gov/Archives/edgar/data/1556593/000155659321000004/nrz-20201231.htm
+
+Dividends on preferred stock | 54,295 | 13,281 | —
+Net Income (Loss) Attributable to Common Stockholders | $ | (1,464,653) | $ | 550,015 | $ | 963,967
+Net Income (Loss) Per Share of Common Stock
+Basic | $ | (3.52) | $ | 1.35 | $ | 2.82
+Diluted | $ | (3.52) | $ | 1.34 | $ | 2.81
+Weighted Average Number of Shares of Common Stock Outstanding
+Basic | 415,513,187 | 408,789,642 | 341,268,923
+Diluted | 415,513,187 | 408,990,107 | 343,137,361
+Dividends Declared Per Share of Common Stock | $ | 0.50 | $ | 2.00 | $ | 2.00
+During the year ended December 31, 2020, we declared an aggregate common stock dividend of $0.50 per common share, and declared aggregate preferred dividends of $1.875 per share of Preferred Series A, $1.781 per share of Preferred Series B, and $1.598 per share of Preferred Series C, respectively.
+115
+The table below summarizes Preferred Shares:
+Number of Shares
+Liquidation Preference(A)
+Dividends Declared per Share
+December 31, | Year Ended December 31,
+Series | 2020 | 2019 | 2020 | 2019 | Issuance Discount | Carrying Value | 2020 | 2019 | 2018
+Fixed-to-floating rate cumulative redeemable preferred:
+Series A, 7.50% issued July 2019
+6,210 | 6,210 | $ | 155,250 | $ | 155,250 | 3.15 | % | $ | 150,026 | $ | 1.88 | $ | 1.16 | $ | —
+Series B, 7.125% issued August 2019
+11,300 | 11,300 | 282,500 | 282,500 | 3.15 | % | 273,418 | 1.78 | 0.89 | —
+On December 16, 2020, New Residential’s board of directors declared a fourth quarter 2020 dividend of $0.20 per common share or $82.9 million, which was paid on January 29, 2021 to stockholders of record as of December 31, 2020.

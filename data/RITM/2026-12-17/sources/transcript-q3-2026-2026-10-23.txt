@@ -1,0 +1,297 @@
+Rithm Capital Q3 2026 earnings call transcript (October 23, 2026), as published by StockAnalysis, captured 2026-12-18
+https://stockanalysis.com/stocks/ritm/transcripts/716919-q3-2026/
+
+Earnings release
+Quarterly report
+Play Audio Download Transcript
+Full Transcript Full Summary
+Summary
+Q3 EAD was $0.55 per share, with GAAP net income of $217 million, as mortgage and lending operations held up amid higher rates. Asset management inflows and property leasing advanced, while management forecast $125 million in Newrez savings and continued AUM growth.
+Operator
+Again, I will now hand the conference over to Emma Hoelke, Deputy General Counsel. Emma, please go ahead.
+Emma Hoelke
+Deputy General Counsel, Rithm Capital
+Thank you, and good morning, everyone. I would like to thank you for joining us today for Rithm Capital's third quarter 2026 earnings call. Joining me today are Michael Nierenberg, Chairman, CEO, and President of Rithm Capital, Nick Santoro, Chief Financial Officer of Rithm Capital, Baron Silverstein, President of Newrez, and Peter Brindley, Head of Real Estate at Elecor Properties. Throughout the call, we are going to reference the earnings supplement that was posted this morning to the Rithm Capital website, www.rithmcap.com. If you have not already done so, I would encourage you to download the presentation now. I would like to point out that certain statements made today will be forward-looking statements. These statements, by their nature, are uncertain and may differ materially from actual results.
+I encourage you to review the disclaimers in our press release and earnings supplement regarding forward-looking statements and to review the risk factors contained in our annual and quarterly reports filed with the SEC. In addition, we will be discussing some non-GAAP financial measures during today's call. Reconciliations of these measures to the most directly comparable GAAP measures can be found in our earnings supplement. With that, I will turn the call over to Michael.
+Michael Nierenberg
+Chairman, CEO, and President, Rithm Capital
+Thanks, Emma. Good morning, everyone. Thanks for joining our call this morning. This quarter, we demonstrated the power of the platform and the risk discipline we bring to our investors and partners despite a very challenging environment. If you take a step back and look at the quarter, all indices related to markets we invest in were wider. Interest rates rose significantly. Geopolitical concerns persist. Oil rose, and we still had a great quarter. Our operating business lines, Newrez, Genesis, performed really well. Scale matters in those businesses, and with our MSR business at approximately $880 billion of MSRs at Newrez and Genesis clicking on all cylinders, we sit in a very good position in the marketplace. AI initiatives and expense management will help us drive higher earnings in the future, and I firmly believe AI will change the archaic nature of the mortgage industry.
+Our real estate business in Rithm and our asset management business should be a very good growth area for us going forward. Our Elecor investment, which was formerly known as Paramount, where we took the company private and invest in New York City and San Francisco office, is an area we are very excited about. We are seeing significant leasing activity, growing rents, and brought in a partner on 1301 6th Avenue. As with most assets, entry point matters, and buying off a 75% discount to replacement value should reward our shareholders well. The Sculptor real estate business is world-class and with an amazing track record. They continue to see more inflows into all of their differentiated strategies, as well as their recent fundraise, which was approximately $5.5 billion. Our asset management business is seeing real inflows.
+We are launching new funds and did a first close on our new ABF fund. We now have multiple funds in the marketplace, including partnerships with the large banks on the distribution side. Investing in our clients, people, and products is essential to our success. I will say when we set out to launch our asset management business in 2022, upon our separation from Fortress, we were running around the globe making connections and developing relationships with investors everywhere. Today, we stand at $60+ billion in third-party AUM. We have well north of 200 different partners and LPs, and I feel like we have just begun. Our mantra of performance first and making sure we have the expertise in the products we offer our clients is the backbone of our business. We need to differentiate ourselves from others, and we will.
+I have never been more excited about the trajectory of our firm and the collaboration that is happening. Really exciting times for us and our partners. This quarter, we changed our presentation a bit, and we speak a little bit to the Rithm journey and where we are going. Please have a look. I will now refer to the presentation that has been posted online. I will begin on page three. So when you look at Rithm today, it is roughly $110 billion of investable assets. That includes both the balance sheet and third-party assets that we manage on behalf of others. When you look to the left side of the page, Newrez is the third-largest mortgage servicer in the United States. I pointed out earlier that we have approximately $880 billion in mortgage servicing rights. We originate roughly $60 billion in mortgages.
+Just something there, we do not need to originate a mortgage to make money. If the economics are there, we will do it. If not, the business performs extremely well and makes a lot of money. Genesis, the number two residential transition lender in the country, doing a lot more today in both RTLs as well as in multifamily, and we serve well north of 700 sponsors. Elecor Properties, as I mentioned before, was the company we took private. That was formerly known as Paramount, and Peter Brindley, who is with me here today, who runs real estate there, will speak to that in a minute. When you look to the right side of the page, our AUM north of $60 billion.
+I pointed out when we first started this journey in 2022 to raise money from third parties, we were running around everywhere, and now we have well north of $60 billion of real AUM, multiple funds in the marketplace, a great brand, and most importantly, great teams that manage the money on behalf of our partners in the marketplace. When you look across, there's north of 30 years of performance across all of our different strategies. The other thing that I think will differentiate us as we go forward in the future is we do invest our own capital along folks that invest in our funds. When you look at the quarter on page four, very strong quarter. Third quarter EAD of $0.55 per diluted share, 28 consecutive quarters where our EAD was greater than dividends paid.
+Cumulative dividends paid just a little bit south of $7 billion at $6.8 billion. Earnings available for distribution in the quarter, again, $315 million. GAAP net income, $217 million, or $0.38 per diluted share. When you look at book value for the quarter, $7 billion. We're actually a little bit higher quarter-over-quarter. A lot of that's due to, honestly, our hedging activities as well as our MSR business, which in a higher rate environment is going to perform extremely well. Our common stock dividend, 11.2%, $0.25 per diluted share, and cash and liquidity, we ended the quarter at $1.9 billion. Page five, if you look at the Rithm story, and then certain slides I'll take you through, but I'll take you through real quick on this one.
+We started this company in 2013, to take advantage of opportunistic investing in, at that time, mortgage servicing rights because the banks needed to sell them due to Basel III capital rules as it related to the amount of capital that they needed to hold on balance sheet. Over the years, we focused on broadening our internal capabilities through acquisitions while working with our private equity business at Fortress, which owned, at that time, Mr. Cooper, and we also had built OneMain Financial at that time. In 2018, when it was clear that we were going to sell these portfolio companies because they sat in our private equity business, we decided to build our own. So we acquired a company called New Penn Financial, and that was the beginning of Newrez. Today, again, Newrez is one of the top mortgage companies in the United States.
+2022, we buy back the management contract from Fortress, and we rebrand the company as Rithm Capital. It was formerly known as New Residential. Over the years, we said, "Okay, let's go broaden our asset management business." 2023, we buy Sculptor, 2025, we buy Crestline, and again, we take Paramount private in 2025 as well. So that's really the beginning as far as how we got to the place that we did on the asset management side. When you look at our origination businesses at both Newrez and at Genesis, it truly differentiates our product offerings in the ABF space.
+We not only have the ability to underwrite a borrower, we have the ability to service that borrower and whether those underlying loans go into funds or whether they sit on balance sheets, it is a factor that will differentiate us from others in the marketplace because we don't have to just go out and bid in competition against everybody else to buy a certain asset class. As I pointed out before, we have north of 200 institutional investors globally and well north of $61 billion in AUM. So where are we going on a forward basis? Our origination businesses will continue to be the core of our earnings at the public company level. We're going to continue to try to scale our asset management business, which we're really excited about.
+As asset management earnings scale, we have the potential to optimize our corporate structure, and actually have that as its own segment. But we need to continue to grow our so-called FRE or fee-related earnings in order to do that. When you look at page six, the quarter in review. Asset management, I pointed out, we're starting to see real momentum in some of the new funds we have in the marketplace. During the quarter, we raised $569 million of new capital, and we're starting to see real commitment as we look to the fourth quarter, for fund inflows. Year-to-date gross inflows are a little bit south of $3 billion. Fee paid AUM is about 76% of our total AUM, and that is a key to developing the platform into a more durable earnings stream.
+Crestline held their final close on a European Capital Solutions Fund and bringing total commitments there to $625 million. Again, we continue to see healthy inflows into our business post the end of the quarter. When we look at our core areas, Elecor expanded its third-party capital base to a JV with a strategic partner for 1301 6th Avenue, while also signing 320,000 sq ft of new leases in the quarter. Genesis originated $1.5 billion in RTL originations in the quarter, bringing year-to-date originations to $5 billion and exceeding all of what we did in 2025. Also Newrez originated, when you look from a year-to-date perspective, $5.1 billion of non-agency loans, mostly in the non-QM space. It's a new record for Newrez in the product class.
+I bring that up as I pointed out in my opening remarks, we don't need to originate a loan to be competitive with someone else for the sake of doing it. This is an area where we're using our origination business, we use our funds business, we use our balance sheet to originate products where we're going to make more money for both our shareholders and our clients. When you look at it from a leverage perspective, we continue to leverage technology, and investments in AI to achieve additional efficiencies. We expect to drive going forward $125 million in savings for Newrez. I pointed out in prior quarters, we own roughly 9.9% of a software company called Valon. Valon is going to be our new servicing technology. That should come online at the end of Q1 in 2027.
+Our continued focus on expense discipline will help drive consistent, sustainable earnings growth. When we look in the quarter, Newrez delivered a 24% operating ROE, showcasing the strong performance in a challenging environment. When you look about our resilience across markets, Newrez' $879 billion or $880 billion of servicing will continue to reward shareholders extremely well as we go forward with a very strong earnings stream, strong credit at Genesis compared to the rest of the industry, then we remain extremely vigilant on our interest rate management across the board. Page seven really just talks again to the sum of the parts valuation. I am not going to take you through this. The bottom line here is we think our equity is extremely cheap. We trade at a discount to book.
+When we look at our book value of give or take $12.50, the stock will likely open up higher this morning, but we still trade way too cheap on a relative basis, and we continue to evaluate ways to get our share price up. On the asset management segment, have a look at page nine, 200 institutional investors, 16 global offices. The products that we offer, and I pointed this out again in my opening remarks, we must have expertise in any fund or product that we offer to the market. The way that I think about our business, we are everything in credit, we are everything in real estate, we are everything in the multi-strat business. Our ABF franchise should be significantly bigger.
+Sometimes we always think about what is next, and it is likely going to be something in infrastructure as we go forward because it is extremely scalable and the TAM in that marketplace is massive. Page 10, the asset management business. I am not going to hit the same bullets that I did. If you look to the bottom part of the page, the performance numbers, I think, they stand out relative to the pack. You look at some of the Crestline numbers. You look at Sculptor on the multi-strat side, which has been around forever. Again, very excited about where we are going in that business. Page 11, the asset management business as we continue to scale. Again, a lot of these numbers are repeat. A couple of things I do want to point out. Where I think we go organically.
+When you look at our organic growth initiatives, we expect to deliver AUM of about $75 billion-$80 billion by the end of 2028. We continue to look at opportunities to grow our asset management business in the M&A world. Again, like I say always, we need to lead with performance. On the commercial real estate side, I will hit one bullet here. Just talking about opportunistic investing. We had bought two years ago an office building just outside Washington, D.C., that we monetized in the third quarter. Again, these are examples how we think about buying assets at the right times. This asset was located in Ballston, Virginia. I think we paid $26 million or $27 million for it. We sold it with a $50 million something handle, 30% IRR, 1.6x MOIC.
+When you look across the Rithm side on the balance sheet, third quarter realizations from an IRR perspective, 43%, and 1.6x MOIC across three different transactions. The other thing is when you look at capital markets and our financing business, we closed on 31 West 52nd Street on a $500+ million transaction, and we continue to focus on selective refinancing. With that, I will turn it over to Peter, who will take you through Elecor.
+Peter Brindley
+Head of Real Estate, Elecor Properties
+Thanks, Michael, and good morning. Turning to page 14. We had a great quarter at Elecor Properties, and we continue to execute on our business plan. The third quarter was largely defined by strong leasing results, the refinancing of 31 West 52nd Street, the new joint venture agreement at 1301 Avenue of the Americas, the advancement of our significant amenity plans, and continued operational excellence across the portfolio. Year to date, we have executed leases and have leases pending on approximately 1 million sq ft across our New York and San Francisco core portfolio, with a weighted average initial rent of approximately $100 per sq ft, 22% higher at share than the weighted average initial rent for our 2025 transactions.
+Year to date, approximately 77% of our leasing activity in New York and San Francisco has occurred on vacant space and space scheduled to expire in 2026, and the balance has served to de-risk lease roll in 2027 and beyond. Our pipeline remains robust and our lease expiration profile is manageable with approximately 2% at share expiring per annum in 2027 and 2028, paving the way for occupancy gains in our portfolio going forward. Turning to page 15, our markets and our portfolio. In New York, Midtown's leasing fundamentals continue to strengthen, particularly in well located, well amenitized Class A buildings. Looking at the broader Midtown market, the third quarter marked the 12th consecutive quarter leasing activity outpaced the five year quarterly average.
+Net absorption in Midtown remained positive for the ninth consecutive quarter, the longest run on record, resulting in the ongoing reduction of availability, particularly in Midtown's core submarkets. We continue to gain momentum and expect robust demand coupled with the ongoing absorption of quality space in Midtown to support significantly improved deal economics moving forward. We believe we are well positioned to capitalize on current tenant demand in Midtown as we execute on our growth focused business plan. At quarter end, our New York core portfolio's leased occupancy was 88.6% at share. Year to date, initial rents in our New York portfolio of approximately $110 per sq ft on leases signed and leases pending are approximately 36% higher as compared to our 2025 transactions.
+Our third quarter was highlighted by the 113,000 sq ft renewal and expansion of a financial institution at 1301 Avenue of the Americas, a building that is currently 100% leased. Turning to San Francisco, market wide leasing activity in the third quarter was 2.7 million sq ft, bringing the year to date total to approximately 9.7 million sq ft, on pace to be the strongest year end total since 2018. San Francisco based companies have raised a historic $270 billion of venture capital this year, mainly benefiting AI companies, which have contributed 36.5% of the leasing velocity year to date. This is further reinforcing San Francisco as the world's leading hub for AI innovation and has powered San Francisco to its fifth consecutive quarter of positive absorption. At quarter end, our San Francisco core portfolio leased occupancy was 65% at share, up 590 basis points since Q1 2026.
+Approximately 65% of the 1 million sq ft of leasing year to date has occurred in San Francisco, 96% of which has occurred with companies that are new to our portfolio. Our third quarter was largely defined by a 76,000 sq ft lease with a Fortune 100 entertainment company and a 119,000 sq ft lease with an AI-powered healthcare company, two of San Francisco's top 10 deals during the third quarter. As previously mentioned, planning is underway to deliver exceptional amenities at both One Market Plaza and One Front Street, which has already begun to generate buzz in the market and will support our growth-focused strategy in San Francisco going forward. We remain focused on further developing our tenant relationships, delivering market-leading hospitality, securing renewals for upcoming lease expirations, and filling our vacant spaces.
+Finally, we believe our capital improvement strategy will drive significant rent growth and occupancy gains in 2026 and beyond. We are moving quickly to execute our key objectives and look forward to updating you on our progress.
+Michael Nierenberg
+Chairman, CEO, and President, Rithm Capital
+Thanks, Peter. I am going to take the Genesis section, which begins on page 17, and then Baron will wrap up and talk about Newrez. As I mentioned on the Genesis business, truly scaled, great reputation with high-quality sponsors. When you look at this business and you look at delinquency trends across some of the other, what I would call peer originators in the business, we truly stand out. Our delinquency percentages are about 3%. As I mentioned again in earlier comments, we do not need to originate something for the sake of doing it. We need to do it with high-quality sponsors. The $1.5 billion in the quarter, which takes us now to $5 billion, it is not a so-called race to get to $5 billion or $10 billion or whatever the number is.
+It's just creating high-quality loans that are going to generate mid-teens returns for both our third-party partners as well as our balance sheet. When you look to the left side of the page, pre-tax income for the quarter, $33 million, 14% growth year-over-year. And the annualized ROE on that business right now is about 13%. I do think, again, with AI and technology, those numbers will likely go up over time. When you look at page 18, it's just a snapshot of the portfolio. You can have a look at that at your own leisure. Finally, if you look at page 19, we continue to outpace the broader market. We continue to establish more relationships. We are investing in our people. We are investing in our sales force. When you look at the overall growth, that'll continue over time.
+With that, I'll turn it over to Baron, who will take you through the Newrez section.
+Baron Silverstein
+President, Newrez
+Thank you, Michael, and good morning to everybody. Starting on slide 21, and just kind of continuing with Michael's comments as well, Newrez had another great quarter with third quarter pre-tax income, excluding mark-to-market of approximately $330 million, which is up 7% quarter-over-quarter, and delivering a 24% annualized operating ROE for the quarter. The results driven by origination strategy, growth in sub-servicing, higher servicing fees, and lower amortization. The performance continues to show the power of the platform, delivering on our results-first ethos by achieving 15 consecutive quarters of high teens to low 20s annualized operating ROEs. Moving to slide 22. Our edge is simple. We stay disciplined and nimble to optimize returns while maintaining operational excellence and client trust. We execute through a dynamic channel strategy coupled with a robust product ecosystem with a focus on our homeowners and clients.
+We invest in game-changing technologies to redefine workflows, raising the bar on customer experience, driving our efficiency throughout our platform. Turning to slide 23, we estimate annualized savings from our technology and AI investments of approximately $125 million, which will further drive our cost leadership. Our co-development with HomeVision is ahead of schedule, with straight-through processing of eligible loans expected to launch in the fourth quarter. Our partnership with Valon is on track, with phased migration of loans to ValonOS in the first quarter of 2027. Once these platform investments are completed, they're a key driver in us growing market share without sacrificing any shareholder returns. Turning to slide 24 in our originations business. Funded volume came in at $12.9 billion, down 19% quarter-over-quarter, mainly due to interest rate environment lowering overall origination volumes.
+However, we remain focused on non-agency growth and increased overall non-agency volumes up 8% quarter-over-quarter and 30% year-over-year, despite the market conditions. While market competition continues to pressure gain on sale margins, we maintain pricing discipline, we do not chase market share, and we stay focused on maximizing returns. We also remain opportunistic on co-issue MSR acquisitions with $5 billion in notional volume as we continue to diversify our investment strategy. New products this quarter include our EasyClick home equity solution, expansion of VantageScore utilization, and we are excited about our new joint venture with eXp Realty, the second largest real estate platform in the U.S. We are working through our due diligence and more to come in the next few weeks.
+Moving to slide 25, in our market leading servicing platform, our focus remains in growing our capital light fee-based third party business with 15 new clients and approximately $80 billion in new loan boardings this year. Sub-servicing remains a foundational capability of our platform and our operational performance is evidenced by our client retention rate. Our owned MSR portfolio continues to perform well across products. While agency and Ginnie delinquencies increase slightly quarter-over-quarter, we attribute this to seasonal factors. While delinquencies remain low from a historical context, our special servicing business has significant opportunities to deliver superior outcomes for both homeowners and clients across market cycles. Our business has never been better positioned and I look forward to continuing to share the next chapter of the Newrez growth story. Back to you, Michael.
+Michael Nierenberg
+Chairman, CEO, and President, Rithm Capital
+Thanks, Baron. Finally, just on the investment portfolio, continue to look for opportunities in this marketplace where we see certain dislocations. I would say while spreads are a little bit wider, again, as I pointed out earlier, the balance sheet has really been there to support our origination businesses, as well as our asset management business. I think you will see a lot more of that as we go forward. Again, exciting times for us. We look forward to answering any questions that you may have. We will now turn it back to the operator, and that is it so far.
+Operator
+We will now begin the question- and- answer session. Please limit yourself to one question and one follow-up. If you would like to ask a question, please press star one to raise your hand. To withdraw your question, press star one again. We ask that you pick up your handset when asking a question to allow for optimum sound quality. If you are muted locally, please remember to unmute your device. Please stand by while we compile the Q&A roster. Your first question comes from the line of Doug Harter with BTIG. Your line is open, Doug. Please go ahead.
+Doug Harter
+Analyst, BTIG
+Thanks, and good morning.
+Michael Nierenberg
+Chairman, CEO, and President, Rithm Capital
+Hey, Doug.
+Doug Harter
+Analyst, BTIG
+Michael, I was hoping you could talk a little bit more about the plans to grow the AUM and asset management. Which products do you see the most momentum in right now to deliver that growth?
+Michael Nierenberg
+Chairman, CEO, and President, Rithm Capital
+Sure. One is continue to establish more relationships with what I would call the big wirehouse banks who are distributing products through the wealth divisions. When you look where we are across, whether it be the Sculptor platform. We launched something called R-HOME , which is a Rithm fund through one of the large banks. We will continue to do more of that. So that will help with growth. The product areas around what I would say the wealth side are things such as capital solutions, which take advantage of dislocations in markets. We are looking at '40 Act funds on the Sculptor side through some of the large banks. That is more of a liquidity vehicle around a hedge fund type product. The real estate business, as I mentioned earlier, will continue to grow. So when you look at the wirehouses, that is an area of focus for us as well.
+What I would really say, I pointed out we had our first close on our ABF fund this past quarter from a large pension fund here in the U.S. The amount of demand that we are seeing today for products that we either manufacture or that we have expertise in is probably the highest I have seen quite frankly in my career. I am old and I have been doing this for a long time. When you look, for example, on the resi side, we have a ton of interest in whether it be SMAs on, Baron pointed out, doing all this non-agency product. We make the products that our clients want. Right now we are seeing extreme demand, what I would say in ABF and ABF type products, again, whether it be through our funds business or through specific SMAs. You take the Genesis business.
+When you look at some of this stuff on a levered basis, you are talking about mid-teens returns. We put our money where our mouth is. We take equity positions. You are going to see a lot more growth in those businesses. When we look at the broader platform, one thing that I think is extremely different today than where we have been in the past is we have real collaboration across the house. We are working on branding. When you look at, we have three brands. We have Rithm, Sculptor, Crestline. We sit down with a client and we are not changing any of the investment teams. We are not changing any of the investment processes, but it takes us 10 minutes to talk through the three different brands. We need to get to a place where we have a common brand. It is a much easier story.
+Quite frankly, LPs want to allocate to fewer managers that have more products that are available. We are going to lead with our expertise. We are going to lead with our performance first. Credit is going to grow. Our multi-strat business is going to grow. Our real estate business is going to grow, and our ABF business is going to grow. We will continue to look at opportunities to acquire other managers. The other area I pointed out that we need to be in at some point is infrastructure. It is not hiring one or two people to build around that. We need to actually have a real infrastructure business. I think you are going to see some significant growth as we go forward, and we are really excited about it.
+Doug Harter
+Analyst, BTIG
+Great. I appreciate that, Michael. Thank you.
+Operator
+Your next question comes from the line of Bose George with KBW. Your line is open. Please go ahead.
+Bose George
+Analyst, KBW
+Hey, everyone. Good morning. Actually, wanted to ask from the mortgage banking side, looks like your gain on sale margin was up in the consumer direct and the wholesale. Is that just a mix of product or was there actual improvement? Then just on gain on sale trends that you're seeing for locks in September, October after rates have gone up. Thanks.
+Baron Silverstein
+President, Newrez
+Good morning. I would tell you on the direct-to-consumer channel, it definitely is a little bit of a product mix, right? You're seeing less refinances, and you'll start to see more of our home equity products and more of our non-QM products. You're basically driving a little bit of a higher return overall. On the wholesale side, obviously, it's a very competitive market and we're continuing to basically test that product and not chase. But I do think that coming into the fourth quarter, you're going to continue to see that. There's definitely going to be more pressure on the wholesale side on margins overall. Bose, not surprisingly, the interest rate environment is going to drive overall origination volumes.
+We've seen a pretty material, I would say, decline in production coming from September to October, and you're likely going to see something close to about 25%.
+Michael Nierenberg
+Chairman, CEO, and President, Rithm Capital
+Bose, part of that is the market. The other part is when we think about having one investment dollar, what is going to be the best return for our shareholders? So that is the other way we think about the origination business. Again, this echoes the earlier comments in that we do not need to originate a loan for the sake of originating a loan. With prepayment speeds at very low levels, our MSR book will continue to manufacture and produce a lot of great results for the company. So I think that is the other thing to point out here.
+Bose George
+Analyst, KBW
+Okay, great. Then just on the book value quarter to date, is that relatively stable?
+Michael Nierenberg
+Chairman, CEO, and President, Rithm Capital
+Yeah. You should assume it is roughly unchanged.
+Bose George
+Analyst, KBW
+Yeah. Okay, great. Thanks.
+Michael Nierenberg
+Chairman, CEO, and President, Rithm Capital
+Thanks, Bose.
+Operator
+Your next question comes from the line of Crispin Love with Piper Sandler. Your line is open. Please go ahead.
+Crispin Love
+Analyst, Piper Sandler
+Thanks. Good morning. Just in the asset manager on further growth, you have called out infrastructure a couple of times. Just made me think about a potential inorganic opportunity there. Do you think it would follow a similar playbook to Sculptor, Crestline? Is it a capability that you need to buy fully with scale, or can you do it on a smaller scale and then build within the current platform? And then just relatedly, is there any interest in adding digital infrastructure or data center investing to the platform?
+Michael Nierenberg
+Chairman, CEO, and President, Rithm Capital
+Yeah. So I think it is more likely to be similar to the Sculptor, Crestline or something that is even potentially larger. Yeah, we need to be in the space. We do invest in that space when you look at the credit business, and you look at the teams at Sculptor. Sculptor has give or take 350 professionals there, give or take 100 investment professionals. You think that we are everything in credit, we are everything in ABF. So there is investing that goes on there. Same thing at the Crestline side. We are not putting these kind of investments today on our balance sheet at the Rithm level. So it has got to be something of scale. We do not want to start with something that is a couple folks, and then it is going to take us five years to scale it up and miss that opportunity.
+It is something that we have our eyes and ears out, and hopefully there is something that is attractive to us and a potential partner that will help us scale.
+Crispin Love
+Analyst, Piper Sandler
+Great. Thanks, Michael. Then just a second question on mortgage. You called out $125 million of potential cost savings. Just kind of first timing of those and then also just the ROE impact. ROEs and Newrez have been strong in a tough environment, I think 24% or so this quarter. When you look out over the intermediate term, kind of what is possible for the operating ROEs in that segment? Could you see expansion from levels today just given the AI savings and eventual normalizing of the mortgage environment?
+Michael Nierenberg
+Chairman, CEO, and President, Rithm Capital
+Yeah. I will just start with top-line stuff. If you think about our mortgage company, which does give or take about $4.5 billion of revenue, and you look at what we bring to the bottom line, I think there is a lot of room for higher earnings there. AI has got to help that. I mentioned in my opening remarks, you talk about anybody that has ever taken out a mortgage, which most folks have, the archaic nature of that with providing paperwork, and you think about underwriting guidelines, what have you. That will change, and I think AI is going to help significantly. Couple that with the investment and this company, Valon, that we are working with, which is really a tech company. I referred to it earlier as a software company, but we are going to be using their software platform for our servicing business.
+That is going to make us highly efficient. As far as the timing of, and I will talk to this for one sec. The timing of really seeing the earnings, I think is going to be most likely you will start to see them kick in in 2027, but they will go on for 2027, 2028. When you look at product, the one thing, and I look across the board at obviously a lot of other peer companies that are in, whether they be in the buy now, pay later business. I look at the valuations on some of those companies versus us, where we trade at 5x earnings, and we actually make more money than most of these other companies out there. Or I look at some of the digital banks that are valued higher.
+We got to figure out a way, one, to roll out more products, but two, to change our valuation. I think the couple things here, and it'll catch on. Everybody wants to be in a growth equity-type stock. I look at us relative to our peers across the board, and there's just no reason for us to be trading where we do. That's one. I do think you're going to see these savings come in in 2027, 2028. I'd like to see us launch more products, but they got to be credit-worthy products because I do think at some point the credit markets will turn and you start to see delinquencies trend higher. Right now we're not seeing that, but I do think you'll see that at some point.
+That's where our special servicer, which is second to none, should kick in and generate even more earnings for the house.
+Operator
+Your next question comes from the line of Kenneth Lee with RBC Capital Markets. Your line is open. Please go ahead.
+Kenneth Lee
+Analyst, RBC Capital Markets
+Hey, good morning. Thanks for taking my question. Just on the Genesis Capital side, wondering if you could just give us a sort of updated outlook or thoughts around potential originations volume, just given the current rate outlook there. Thanks.
+Michael Nierenberg
+Chairman, CEO, and President, Rithm Capital
+Good morning. Our goal there, when you look at the business, if we are going to do, I think the production numbers we will probably do are something between $6 billion and $6.5 billion of production. Credit really matters, as we all know, in all this stuff. While saying that, I think the opportunity for us to grow our multifamily business on the lending side is significant. The way to think about that business, as we roll out, whether it be SMAs or funds around the Genesis product, a good chunk of production could go into those funds. But what we want to do is really grow the amount of origination we have so you continue to grow earnings at the public company level.
+It is a combination where I think that the multifamily business from the origination side will grow significantly over time, and it has grown significantly over time. The RTL business, we all know things get challenged when interest rates, you have mortgage rates of 7.25%, 7.5% or something in and around there. Things could be challenged. But when you look at this paper, we make loans to high-quality sponsors. That is really the bottom line. High-quality sponsors, the velocity or the turnover of this product, the duration here is give or take a couple of years. The real growth, I think, is going to be more on the multifamily side as we go forward.
+Kenneth Lee
+Analyst, RBC Capital Markets
+Great. Very helpful there. Just one follow-up, if I may. On the Elecor Properties side, just looking at the San Francisco leased occupancy rates. Just curious, looking for what factors do you see that could potentially help drive higher occupancy rates going forward? Thanks.
+Peter Brindley
+Head of Real Estate, Elecor Properties
+Yeah, Kenneth, thank you for the question. I would say two things, really. One is we have very manageable lease rollover the next couple of years, so we have firm ground by which to really, I think, achieve significant occupancy gains going forward. We also know that in San Francisco, tenants are pursuing the best product, and we have a very fine portfolio in San Francisco. Tenant demand is currently in the neighborhood of 10 million sq ft of tenants out looking for space, and we are incredibly active. We are as active in San Francisco currently as we have been in a very long time with leading companies across a variety of industry, including tech, AI, legal, financial services.
+We are really firing on all cylinders, and the market has certainly been very receptive to the capital improvements that we are making, specifically at One Market and One Front, which we have now mentioned a few times. The team is hyper-focused on getting that occupancy up back to levels that San Francisco and these three buildings in particular are more accustomed to. But we feel really good about the progress and the execution currently.
+Kenneth Lee
+Analyst, RBC Capital Markets
+Got you. Thank you very much.
+Michael Nierenberg
+Chairman, CEO, and President, Rithm Capital
+Thanks, Ken. Have a good weekend.
+Operator
+Your next question comes from the line of Trevor Cranston with Citizens JMP. Your line is open. Please go ahead.
+Trevor Cranston
+Analyst, Citizens JMP
+Great. Thanks. Another question on Newrez. I am looking at slide 36, particularly the prepay speeds and amortization on the MSR. I was curious if you could just give an outlook for how much room you think there is for MSR or prepay speeds to come down in 4Q and going forward if mortgage rates kind of stick above 7%. More broadly, if that benefit plus the expense savings you guys have talked about is kind of enough to offset the pressure on the origination side. Thanks.
+Baron Silverstein
+President, Newrez
+Yeah, I think you are kind of getting to the floor on speeds. You just have a certain amount of turnover for just life events that are going to continue to drive. Plus also, when you think about some of the seasoning on our portfolio, you are just going to really be at that floor. I do not really think that speeds are going to come in very much lower than what you saw in, say, September speeds overall.
+In the offset, I will tell you, in between amortization and originations is pretty linear from the balanced business model on how we look at it. Also you have to think about it as Michael's comments and my comments. We are not driving just growth for growth's sake. We want to make sure that we are focused on margins and if the market really gets very competitive, I think that we are going to look at it in that manner as opposed to just chasing volumes. I will tell you overall, we do think that we have a balanced business model. We want to stay in front of our customer base and our 4 million customers and making sure that we are delivering products for them as our core focus.
+If there is opportunity outside of that, we will look to basically enter into those markets and that our multi-channel strategy helps us take advantage of those opportunities when they become available.
+Michael Nierenberg
+Chairman, CEO, and President, Rithm Capital
+Trevor, the other thing I would say is if you look at the business and to your question about how the servicing book will offset the origination volumes. We look at the entire company. When you look at the servicing book today, I think there is roughly $15 billion of escrow deposits. Fed raises rates 25 basis points. It is a huge lift to the firm from a net interest income standpoint. So the balanced nature, I think of everything that we do across our entire business, and that could include anything from the mortgage company to Genesis to Elecor to our asset management business, is something that I think it is going to reward shareholders as we go forward.
+That is why when you look at our business model this quarter versus some of the other folks in the marketplace, that is one of the other reasons why I think we had a good quarter.
+Trevor Cranston
+Analyst, Citizens JMP
+Yeah, that makes sense. Okay, appreciate it.
+Michael Nierenberg
+Chairman, CEO, and President, Rithm Capital
+Thank you.
+Operator
+Your next question comes from the line of Marissa Lobo with UBS. Your line is open. Please go ahead.
+Marissa Lobo
+Analyst, UBS
+Thanks, and good morning. I wanted to ask about the investment portfolio and how you're thinking about the opportunity here. Are the new deployment levels attractive enough to grow the portfolio, or is the focus more on securitizing and recycling capital?
+Michael Nierenberg
+Chairman, CEO, and President, Rithm Capital
+I think it's both. It's also the investment portfolio. We will continue to recycle that. I'm going to give you the example where if we don't originate a mortgage loan, but we could take a dollar of capital and reinvest that back in our asset management business, along with a third-party LP who's paying us a management fee. Those earnings are recurring, and they trade at a much higher multiple than the so-called mortgage loan that's going to sit on the balance sheet. I think it's a combination where we'll use our balance sheet to continue to support our origination businesses. We're going to be opportunistic and look for areas where we could deploy significant amounts of capital. Baron pointed out the non-agency business at Newrez year to date, I think it's $6+ billion .
+When you look at that, a good chunk of that is non-QM that actually sits on balance sheet, and then we do securitizations. So there'll continue to be significant earnings as we support our origination businesses. Look for opportunities where we have market dislocations. As I pointed out, this office building, for example, that we sold in Ballston, Virginia, some of the Elecor stuff where we're entering that business at a 75% discount to replacement value. We'll continue to look at other things, and there's always something that comes up.
+The beauty, I think, where we sit as an organization is that between myself and some of my partners, Charles Sorrentino and others, we've been doing this for a long time, and we have very good relationships with our bank partners, but also we know a lot of folks in the marketplace, and we should continue to see opportunities across the board. It's a little bit of everything, and the investment portfolio will grow over time, but it's going to be opportunistic.
+Marissa Lobo
+Analyst, UBS
+That's helpful, thank you. There's been a lot of movement on housing policy recently, particularly around LLPAs, Vantage Score, and now mortgage insurance. Can you talk about how you're thinking about the potential impact on Newrez?
+Baron Silverstein
+President, Newrez
+Look, obviously, we have good relationships with our partners in D.C. I do think that the policies that the Director of the FHFA are putting out there, we support them. We were on the pilot program with Freddie Mac on the Vantage Score. Certainly, from our perspective, we do think that that will continue to drive benefits for homeowners. If there are changes on any of the insurance premiums, obviously, we'll incorporate that and deliver those savings directly to homeowners. We certainly support the initiatives that the Director continues to drive.
+Marissa Lobo
+Analyst, UBS
+Okay. Appreciate the answers.
+Michael Nierenberg
+Chairman, CEO, and President, Rithm Capital
+Thank you.
+Operator
+Your next question comes from the line of Jason Stewart with Compass Point. Your line is open. Please go ahead.
+Michael Nierenberg
+Chairman, CEO, and President, Rithm Capital
+Hey, Jason.
+Jason Stewart
+Analyst, Compass Point
+Hey. Good morning. Thanks. Hey, Mike. Just to follow up on Marissa's question, in terms of the Newrez platform, how important is the technology aspect of the platform? This is a very dynamic mortgage market, and implementing these changes seems like it is probably tougher today than it has been in the past. Could you just talk about where you are positioned in terms of technology versus some of the other peers?
+Michael Nierenberg
+Chairman, CEO, and President, Rithm Capital
+I will give you from a high level, and then I will turn it to Baron. Our technology budget, when we look at expense overall, is pretty significant. The amount of personnel we have around the house related to the technology so-called business is very significant. I am a believer that on technology, you are better outsourcing to so-called experts in the industry, who are going to be there to either build you models or build you software that is going to make your business run better. While saying that, we have a ton of people there, and we have a ton of investment. The partnership with Valon should be extremely significant across our entire business as we go forward. It is not only Valon, but there are others as well. Baron, maybe you want to share your thoughts.
+Baron Silverstein
+President, Newrez
+Yeah. Michael is right. I would tell you that we look at our technology dollars to try to focus on prioritizing the initiatives that have the biggest impact. Michael talks about Valon. If you think about Valon overall, there is nothing like it in the market, and we are really excited to basically incorporate that technology into our business. The investments that Rithm made in Valon back in 2019, we have had that front row seat. We have talked about this before, really kind of seeing how it just drives overall operational efficiency, improvement in workflows. Our entire servicing organization has been working with Valon for the last year plus. Everybody is definitely excited about what is ahead. Obviously, there is a lot of work for us to basically go from, I will just say today, throughout the end of 2027, and basically in doing that overall conversion.
+If you just even look at all of the AI initiatives and you just continue to see how and what AI does, it is pretty remarkable about how we think about different initiatives, and how that can impact our business. Our focus really is just making sure that we are prioritizing our technology dollars and our technology focus on the items that really move the needle, that drive our efficiency and drive our ROE. It sounds easy. I know we focus on it a lot, the management team here, and we work through it, obviously with Michael, on what we try to prioritize every day. That is what I would tell you on how we focus. You asked the question in the beginning, and how will this impact how we perform in the industry and how we compete?
+We think this is one of the top components of how we can continue to drive performance from an ROE perspective and differentiate Newrez throughout the market. No question.
+Jason Stewart
+Analyst, Compass Point
+Great.
+Thanks, Baron. Michael, a follow-up to Marissa's question on the investment portfolio. There seems to be, I call it episodic opportunities to buy things like non-QM and secondary. If you could just elaborate a little bit on how you're thinking about liquidity relative to opportunities, if there's sort of a metric that we can look at as a minimum liquidity measure, or how you're thinking about funding markets in relation to the opportunity. Thanks.
+Michael Nierenberg
+Chairman, CEO, and President, Rithm Capital
+The one thing that's really different, I think, today about our business versus where we were, again, going back to when we left Fortress, 200+ different LPs, great teams at Sculptor and Crestline. So working together across the platform, I mean, my comment about collaborating. We're not here to just grow the balance sheet, quite frankly. We need to use it strategically. I think any large-scale situations, we just saw a large consumer portfolio trade will likely bring in third-party capital alongside the bigger family of company or investment strategies. So, the goal is to continue to manufacture cash, I mean, have more cash. But it's not just to grow leverage here, particularly in this market. Is there something specific? I think ideally when you look at our balance sheet today, it's really MSRs, things that we do to hedge out the broader ecosystem of business lines that we have.
+It's extremely clean. I mean, the MSR business is massive right now based on where we are with rates and overall valuations. So it's not to get bigger, Jason, it's just more just to maintain and bring in more third-party capital along some of the bigger situations that we'll see. No different than what you'll see from the biggest money managers out there.
+Jason Stewart
+Analyst, Compass Point
+Thank you.
+Michael Nierenberg
+Chairman, CEO, and President, Rithm Capital
+Thank you.
+Operator
+Your last question comes from the line of Henry Coffey with Wedbush. Your line is open. Please go ahead.
+Henry Coffey
+Analyst, Wedbush
+Good morning, and thank you for taking my questions. Great quarter. Two related subjects. First, talking about investment. The mortgage REIT sector, particularly the commercial REIT sector, has just gotten absolutely clobbered. I know you're frustrated with your own valuation, but it's really ugly out there. Is that an opportunity? There are companies that are big originators in certain sectors that you aren't. I won't put out the names, but is that an opportunity or is that more just of a warning to kind of step away and don't touch?
+Michael Nierenberg
+Chairman, CEO, and President, Rithm Capital
+I think on the commercial REIT side, I don't know that there's a lot of sellers, quite frankly. There are some companies out there that it could be where some of the credit's actually challenged. We have RPT that we manage. Quite frankly, it's a very clean portfolio. We cleaned it up. We took over the management contract a couple of years ago. We can't get that off the ground because nobody cares. It's tiny, and at some point, we're evaluating our options what to do with that. We're always looking for opportunities. If we are going to grow our real estate presence, whether it be Elecor, we continue to look at more office opportunities, but we don't need to be just an office. I brought up the Sculptor folks.
+They have an unbelievable track record, and they do things that are very different from the rest of the pack. Across the board, you are going to see us grow pretty significantly, I think, on the real estate space. If there is an opportunity to acquire another commercial REIT, we will do it as long as from a credit standpoint, it underwrites. We do not want to take over someone else's issues right now. I think that is part of the issue with a lot of these REITs that are stuck out there.
+Henry Coffey
+Analyst, Wedbush
+In the correspondent business, what are the real economics of originating in a 7%+ market in terms of do you own the customer? How do you think about that?
+Michael Nierenberg
+Chairman, CEO, and President, Rithm Capital
+I am sorry. Can you repeat the question?
+Henry Coffey
+Analyst, Wedbush
+In the correspondent residential mortgage business
+Michael Nierenberg
+Chairman, CEO, and President, Rithm Capital
+Correspondent.
+Henry Coffey
+Analyst, Wedbush
+the Newrez.
+Michael Nierenberg
+Chairman, CEO, and President, Rithm Capital
+Yeah. I think if you want to buy cheap MSRs, if MSRs are cheap, you do it. If not, and Baron and I are on the same page on this, we do not need to originate a loan just to have more correspondent value unless we love the valuation of the underlying MSR, and there is real gain on sale. If there is real gain on sale and there is margin, we will do it, and you love your MSR valuation. If not, I would rather take the dollar and support our asset management business or put it into Genesis or something else where we think we are going to earn a mid-teens return.
+Henry Coffey
+Analyst, Wedbush
+Great. Thank you.
+Michael Nierenberg
+Chairman, CEO, and President, Rithm Capital
+Thank you, Henry.
+Operator
+There are no further questions at this time. I will now turn the call back to Michael Nierenberg for closing remarks.
+Michael Nierenberg
+Chairman, CEO, and President, Rithm Capital
+Folks, thanks for all the questions. We look forward to updating you during the quarter, next quarter. Thanks for the support always. Have a beautiful weekend.
+Operator
+This concludes today's call. Thank you for attending. You may now disconnect.
+Data Source: Quartr Last updated: Oct 23, 2026
+Earnings call transcripts are provided by Quartr and are published within hours after each earnings call.
+Update frequency: Quarterly
+Data Sources Report a data error
+Play Audio Download Transcript
+Speakers (13)
+Slides
+Earnings release
+Quarterly report
+Install The App
+4.9
+8.3K
+4.9
+9.4K
+Sections
+Stocks
+IPOs
+ETFs
+Private Companies
+Services
+Stock Analysis Pro
+Free Newsletter
+Get Support
+Install The App
+Website
+Login
+Create Account
+Changelog
+Data Sources
+Advertise
+Help Center
+RSS Feeds
+Company
+About
+Contact Us
+Terms of Use
+Privacy Policy
+Affiliate Program
+Market Newsletter
+Daily market news in bullet point format.
+Subscribe
+Site Theme
+Light Dark
+© 2026 StockAnalysis. All rights reserved.

@@ -1,0 +1,18 @@
+Excerpts from New Residential (Rithm Capital) Form 10-K for FY2023 (accession 0001556593-24-000007, filed 2024-02-20)
+https://www.sec.gov/Archives/edgar/data/1556593/000155659324000007/nrz-20231231.htm
+
+BOOK VALUE PER COMMON SHARE
+The following table summarizes the calculation of book value per common share:
+$ in thousands except per share amounts | December 31,
+2023 | September 30,
+2023 | June 30,
+2023 | March 31,
+2023 | December 31,
+2022
+Total equity | $ | 7,101,038 | $ | 7,267,963 | $ | 7,194,684 | $ | 6,954,543 | $ | 7,010,068
+Less: Preferred Stock Series A, B, C and D | 1,257,254 | 1,257,254 | 1,257,254 | 1,257,254 | 1,257,254
+Less: Noncontrolling interests of consolidated subsidiaries | 94,096 | 59,907 | 60,251 | 60,337 | 67,067
+Total equity attributable to common stock | $ | 5,749,688 | $ | 5,950,802 | $ | 5,877,179 | $ | 5,636,952 | $ | 5,685,747
+Common stock outstanding | 483,226,239 | 483,214,061 | 483,320,606 | 483,017,747 | 473,715,100
+Book value per common share | $ | 11.90 | $ | 12.32 | $ | 12.16 | $ | 11.67 | $ | 12.00
+Refer to Item 7A. “Quantitative and Qualitative Disclosures About Market Risk” for interest rate risk and its impact on fair value.

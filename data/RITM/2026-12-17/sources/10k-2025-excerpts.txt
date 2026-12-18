@@ -1,0 +1,29 @@
+Excerpts from Rithm Capital Form 10-K for FY2025 (accession 0001556593-26-000012, filed 2026-02-19)
+https://www.sec.gov/Archives/edgar/data/1556593/000155659326000012/nrz-20251231.htm
+
+76
+BOOK VALUE PER COMMON SHARE
+The following table summarizes the calculation of book value per common share:
+($ in thousands, except per share amounts) | December 31,
+2025 | September 30,
+2025
+June 30,
+2025
+March 31, 2025
+December 31,
+2024
+Total equity | $ | 8,940,407 | $ | 8,612,685 | $ | 8,059,209 | $ | 7,884,840 | $ | 7,886,310
+Less: Preferred Stock Series A, B, C, D and E | 1,390,790 | 1,390,790 | 1,207,254 | 1,207,254 | 1,257,254
+Less: Non-controlling interests of consolidated subsidiaries | 509,920 | 114,168 | 110,826 | 108,716 | 91,336
+Total equity attributable to common stock | $ | 7,039,697 | $ | 7,107,727 | $ | 6,741,129 | $ | 6,568,870 | $ | 6,537,720
+Common stock outstanding | 555,880,947 | 554,196,670 | 530,292,171 | 530,122,477 | 520,656,256
+Book Value per Common Share | $ | 12.66 | $ | 12.83 | $ | 12.71 | $ | 12.39 | $ | 12.56
+Refer to Item 7A. “Quantitative and Qualitative Disclosures About Market Risk” for a discussion of interest rate risk and its impact on fair value.
+
+Additionally, on January 21, 2026, Rithm Capital issued 10.0 million shares of its 8.750% Series F, with a liquidation preference of $25.00 per share for net proceeds of approximately $242.1 million. In connection with the offering, the Company granted the underwriters an option for a period of 30 days to purchase up to an additional 1,500,000 shares of Series F Preferred Stock. From and including the date of original issue (January 21, 2026) but excluding February 15, 2031, holders of shares of our Series F are entitled to receive cumulative cash dividends at a rate of 8.750% per annum of the $25.00 liquidation preference per share (equivalent to $2.1875 per annum per share). Holders of shares of our Series F, from and including February 15, 2031, are entitled to receive cumulative cash dividends based on the five-year Treasury rate plus a spread of 5.009%. Dividends for the Series F are payable quarterly in arrears on or about the 15th day of each February, May, August and November.
+On August 5, 2022, we entered into a Distribution Agreement (as amended by that Amendment No. 1 to the Distribution Agreement, dated August 1, 2025) to sell shares of our common stock, par value $0.01 per share, having an aggregate offering price of up to $500.0 million, from time to time, through an “at-the-market” equity offering program (the “2022 ATM Program”). On September 22, 2025, to replace the 2022 ATM Program, Rithm Capital entered into a Distribution Agreement to sell shares of its common stock, par value $0.01 per share, having an aggregate offering price of up to $750.0 million, from time to time, through an “at-the-market” equity offering program (the “2025 ATM Program” and, together with the 2022 ATM Program, the “ATM Program”). During the year ended December 31, 2025, 32.9 million shares of common stock were issued under the ATM Program.
+Additionally, Rithm Capital’s stock repurchase program provides flexibility to return capital when deemed accretive to shareholders. During the year ended December 31, 2025, we did not repurchase any shares of our common stock and redeemed 2.0 million shares of our Series A for $50.0 million.
+On September 24, 2024, Rithm Capital issued in a public offering 30.0 million shares of its common stock at a par value of $0.01 per share for gross proceeds of $340.2 million, before deducting estimated offering costs.
+Net cash provided by (used in) financing activities was approximately $(0.5) billion and $4.8 billion for the years ended December 31, 2025 and 2024, respectively. The net cash used in financing activities in 2025 was driven primarily by a net payment of $3.0 billion on borrowings and repayments of secured financing and warehouse facilities and a $275.0 million paydown of the 2025 Senior Notes. The net cash used in financing activities was partially offset by $0.6 billion of equity raised from common stock issued through the ATM program and issuance of our Series E preferred shares, $0.5 billion from the issuance of the 2030 Senior Notes, and a net $0.9 billion of borrowings under secured notes, bonds, and notes payable of consolidated entities.
+On March 19, 2024, the Company issued $775.0 million aggregate principal amount of senior unsecured notes due on April 1, 2029 (the “2029 Senior Notes”) in a private offering at an issue price of 98.981% for net proceeds of approximately $759.0 million, net of commissions and initial offering expenses. Interest on the 2029 Senior Notes accrues at the rate of 8.000% per annum with interest payable semi-annually in arrears on each of April 1st and October 1st, commencing on October 1, 2024.
+On September 18, 2025, Rithm Capital priced its underwritten public offering of 7,600,000 of its 8.750% Series E Fixed-Rate Cumulative Redeemable Preferred Stock, par value $0.01 per share, with a liquidation preference of $25.00 per share for net proceeds of approximately $183.5 million. The offering closed on September 25, 2025. In connection with the offering, the Company granted the underwriters an option for a period of 30 days to purchase up to an additional 1,140,000 shares of Series E Preferred Stock, which was not exercised.

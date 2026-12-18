@@ -1,0 +1,50 @@
+StockAnalysis statistics pages for mortgage peers, captured 2026-12-17 (prices at the December 17, 2026 close; S&P Global data)
+
+== pfsi https://stockanalysis.com/stocks/pfsi/statistics/
+Market Cap | 3.18B
+PE Ratio | 13.73
+Forward PE | 10.26
+PB Ratio | 0.73
+Return on Equity (ROE) | 5.59%
+Book Value Per Share | 83.85
+Dividend Yield | 1.96%
+
+== nly https://stockanalysis.com/stocks/nly/statistics/
+17.45
+Market Cap | 13.75B
+PE Ratio | 13.38
+Forward PE | 5.59
+PB Ratio | 0.98
+Return on Equity (ROE) | 7.35%
+Book Value Per Share | 17.86
+Dividend Yield | 17.19%
+
+== agnc https://stockanalysis.com/stocks/agnc/statistics/
+7.84
+Market Cap | 9.99B
+PE Ratio | n/a
+Forward PE | 5.43
+PB Ratio | 1.03
+Return on Equity (ROE) | 0.90%
+Book Value Per Share | 7.60
+Dividend Yield | 18.37%
+
+== stwd https://stockanalysis.com/stocks/stwd/statistics/
+10.74
+Market Cap | 3.91B
+PE Ratio | n/a
+Forward PE | 6.68
+PB Ratio | 0.67
+Return on Equity (ROE) | -2.79%
+Book Value Per Share | 16.03
+Dividend Yield | 17.88%
+
+== rkt https://stockanalysis.com/stocks/rkt/statistics/
+15.19
+Market Cap | 43.11B
+PE Ratio | 33.34
+Forward PE | 26.27
+PB Ratio | 1.77
+Return on Equity (ROE) | 7.86%
+Book Value Per Share | 8.57
+Dividend Yield | n/a

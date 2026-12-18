@@ -1,0 +1,31 @@
+Analyst actions and market coverage of Rithm Capital (RITM), excerpts captured 2026-12-17 from search results.
+
+1) MarketBeat, "Rithm Capital (NYSE:RITM) Sets New 12-Month Low", December 16, 2026
+   https://www.marketbeat.com/instant-alerts/price-rithm-capital-nyse-ritm-sets-new-12-month-low-heres-what-happened-2026-12-16/
+   "Rithm Capital hit a new 52-week low, falling to $7.905 during Wednesday trading, below its prior close of $8.09."
+   "Keefe, Bruyette & Woods decreased their price objective on shares of Rithm Capital from $13.00 to $12.00 and set an 'outperform' rating for the company in a research note on Thursday, December 10th. BTIG Research lowered their target price on Rithm Capital from $13.00 to $12.00 and set a 'buy' rating for the company in a research note on Monday, October 12th. Finally, Citizens Jmp dropped their price target on shares of Rithm Capital from $13.50 to $12.00 ... on Friday, November 20th." Piper Sandler reissued Overweight on November 16; Weiss Ratings cut to sell (d+) on October 3.
+   "As a group, equities analysts expect that Rithm Capital Corp. will post 2.32 EPS for the current year."
+
+2) Investing.com, "Citizens cuts Rithm Capital stock price target on lower peer valuations", November 20, 2026
+   https://www.investing.com/news/analyst-ratings/citizens-cuts-rithm-capital-stock-price-target-on-lower-peer-valuations-93CH-5041280
+   "The firm reduced its target largely to account for lower peer group valuations for mortgage origination companies and REITs in its sum-of-the-parts valuation. The new price target represents approximately 1x current book value, down from 1.1x prior book value. The stock currently trades at $8.24 ... with a price-to-book ratio of 0.66."
+   "The company's total economic return for the quarter, which includes the change in book value plus dividend paid, was 3.4%."
+   Piper Sandler Overweight, $12.50 target; "The company aims to achieve $75 billion to $80 billion in assets under management by 2028."
+   (The article's "$12.41 ... from $12.23" book value figures do not match the company's reported $12.51 and $12.33; the company figures are used.)
+
+3) StockAnalysis / TheFly headlines (https://stockanalysis.com/stocks/ritm/, captured 2026-12-17)
+   "Rithm Capital price target lowered to $12 from $13.50 at Citizens" (27 days ago)
+   "Rithm Capital price target lowered to $10 from $12.50 at Lucid Capital ... Buy rating ... The firm cites the 25% decline in..." (4 weeks ago; the rest of the sentence was not visible)
+   "Rithm Capital price target raised to $13 from $12.50 at Keefe Bruyette" (7 weeks ago)
+   "Crestline Investors Raises $1.25 Billion for Latest NAV Lending Fund" (1 day ago)
+
+4) Benzinga, RITM chart and analyst pages, data to December 10, 2026
+   https://www.benzinga.com/quote/RITM/charts  https://www.benzinga.com/quote/RITM/analyst-ratings
+   Q4 2025 EAD $0.74 (est. $0.57), reported February 3, 2026; Q1 2026 $0.51 (est. $0.53), April 28; Q2 2026 $0.60 (est. $0.50), July 28; Q3 2026 $0.55 (est. $0.50), October 23.
+   "Up next: Q4 2026 earnings on Feb 2, 2027 (EPS est. $0.66, revenue est. $1.7B)."
+   Wedbush assumed coverage at Outperform, $10 target, October 22, 2026. UBS cut to $14 from $15 (Buy), August 21, 2026.
+   Short interest 5.95% of float, 4.3 days to cover, as of December 9.
+
+5) MarketBeat, "Rithm Capital (NYSE:RITM) Reaches New 12-Month Low", November 24, 2026
+   https://www.marketbeat.com/instant-alerts/price-rithm-capital-nyse-ritm-reaches-new-12-month-low-heres-why-2026-11-24/
+   "its CFO sold 100,000 shares, reducing his position by 55.16%."

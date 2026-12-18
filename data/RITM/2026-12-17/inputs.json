@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "ticker": "RITM",
+  "date": "2026-12-17",
+  "currency": "USD",
+  "origin": "run",
+  "values": {
+    "price": {
+      "value": 7.77,
+      "as_of": "2026-12-16",
+      "source": "data/prices/RITM.csv (Yahoo Finance close)"
+    },
+    "ttm_revenue_m": {
+      "value": 5709.6,
+      "as_of": "2026-09-30",
+      "source": "Q4 2025 $1,290.7M (SEC us-gaap:Revenues FY2025 $4,590.2M less 9M 2025 $3,299.5M) + Q1 2026 $1,380.2M (10-Q) + Q2 $1,282.3M + Q3 $1,756.4M (sources/8k-q3-2026-release-ex991.htm.gz)",
+      "accession": "0001556593-26-000033"
+    },
+    "ttm_net_income_m": {
+      "value": 367.388,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:NetIncomeLoss (ttm ytd), filed 2026-11-02",
+      "accession": "0001556593-26-000035"
+    },
+    "ttm_eps": {
+      "value": 0.63,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:EarningsPerShareDiluted (ttm ytd), filed 2026-11-02",
+      "accession": "0001556593-26-000035"
+    },
+    "ttm_ocf_m": {
+      "value": -1428.432,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:NetCashProvidedByUsedInOperatingActivities (ttm ytd), filed 2026-11-02",
+      "accession": "0001556593-26-000035"
+    },
+    "cash_m": {
+      "value": 1708.75,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:CashAndCashEquivalentsAtCarryingValue (instant), filed 2026-11-02",
+      "accession": "0001556593-26-000035"
+    },
+    "total_debt_m": {
+      "value": 37877.221,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:LongTermDebt (instant), filed 2026-11-02",
+      "accession": "0001556593-26-000035"
+    },
+    "shares_outstanding_m": {
+      "value": 558.407,
+      "as_of": "2026-10-28",
+      "source": "SEC XBRL dei:EntityCommonStockSharesOutstanding (instant), filed 2026-11-02",
+      "accession": "0001556593-26-000035"
+    },
+    "diluted_shares_m": {
+      "value": 572.8176,
+      "as_of": "2026-09-30",
+      "source": "SEC XBRL us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding (latest period), filed 2026-11-02",
+      "accession": "0001556593-26-000035"
+    },
+    "market_cap_m": {
+      "value": 4338.82,
+      "as_of": "2026-12-16",
+      "source": "price x shares_outstanding_m"
+    },
+    "book_value_per_share": {
+      "value": 12.51,
+      "as_of": "2026-09-30",
+      "source": "Q3 2026 10-Q book value table: equity attributable to common stock $6,987.1M / 558,407,031 shares (sources/10q-q3-2026.htm.gz)",
+      "accession": "0001556593-26-000035"
+    },
+    "tangible_book_value_per_share": {
+      "value": 11.33,
+      "as_of": "2026-09-30",
+      "source": "Common equity $6,987.1M less goodwill $316.6M and intangible assets $344.2M (10-Q Note 14) / 558.4M shares",
+      "accession": "0001556593-26-000035"
+    },
+    "dividend_per_share": {
+      "value": 1.0,
+      "as_of": "2026-12-17",
+      "source": "$0.25 a quarter; Q4 2026 declared December 17, 2026, payable January 29, 2027 (sources/dividend-declaration-2026-12-17.txt)"
+    },
+    "fy1_eps": {
+      "value": 2.3233,
+      "as_of": "2026-12-17",
+      "source": "FY2026 consensus EAD per share, 11 estimates ($2.21-2.44), sources/stockanalysis-forecast-data-2026-12-17.txt (S&P Global; normalized EPS = earnings available for distribution, non-GAAP)"
+    },
+    "fy2_eps": {
+      "value": 2.3299,
+      "as_of": "2026-12-17",
+      "source": "FY2027 consensus EAD per share, sources/stockanalysis-forecast-data-2026-12-17.txt (S&P Global; normalized EPS = earnings available for distribution, non-GAAP)"
+    },
+    "fy1_revenue_m": {
+      "value": 6147.99,
+      "as_of": "2026-12-17",
+      "source": "FY2026 consensus revenue, S&P Global definition, 5 estimates ($5,999-6,324M), sources/stockanalysis-forecast-data-2026-12-17.txt (S&P Global; normalized EPS = earnings available for distribution, non-GAAP)"
+    },
+    "fy2_revenue_m": {
+      "value": 6360.12,
+      "as_of": "2026-12-17",
+      "source": "FY2027 consensus revenue, S&P Global definition, sources/stockanalysis-forecast-data-2026-12-17.txt (S&P Global; normalized EPS = earnings available for distribution, non-GAAP)"
+    },
+    "street_target_mean": {
+      "value": 12.3,
+      "as_of": "2026-12-17",
+      "source": "Mean 12-month target, median $12.25, sources/stockanalysis-forecast-2026-12-17.txt (S&P Global)"
+    },
+    "street_target_low": {
+      "value": 10.0,
+      "as_of": "2026-12-17",
+      "source": "sources/stockanalysis-forecast-2026-12-17.txt (S&P Global)"
+    },
+    "street_target_high": {
+      "value": 14.0,
+      "as_of": "2026-12-17",
+      "source": "sources/stockanalysis-forecast-2026-12-17.txt (S&P Global)"
+    },
+    "street_analysts": {
+      "value": 10,
+      "as_of": "2026-12-17",
+      "source": "7 Strong Buy, 3 Buy, sources/stockanalysis-forecast-2026-12-17.txt (S&P Global)"
+    },
+    "beta": {
+      "value": 1.17,
+      "as_of": "2026-12-17",
+      "source": "5-year beta, sources/stockanalysis-overview-statistics-2026-12-17.txt"
+    },
+    "week52_low": {
+      "value": 7.71,
+      "as_of": "2026-12-17",
+      "source": "52-week range $7.71-12.15, sources/stockanalysis-overview-statistics-2026-12-17.txt"
+    },
+    "week52_high": {
+      "value": 12.15,
+      "as_of": "2026-12-17",
+      "source": "sources/stockanalysis-overview-statistics-2026-12-17.txt"
+    },
+    "risk_free_rate_pct": {
+      "value": 4.86,
+      "as_of": "2026-12-14",
+      "source": "10-year Treasury par yield, sources/treasury-yields-2026-12-14.txt"
+    }
+  },
+  "notes": [
+    "ttm_net_income_m ($367.4M) and ttm_eps ($0.63) are SEC XBRL net income and diluted EPS; net income attributable to common stockholders for Q4 2025-Q3 2026 was $67.8M + $20.2M + $217.1M (9M 2026 $305.2M) plus Q4 2025's $53.1M ($567.2M FY2025 less $514.1M 9M 2025).",
+    "ttm_ocf_m (-$1,428M) reflects loans originated for sale and is not a measure of earning power; FCF is not meaningful for a mortgage REIT. total_debt_m is SEC LongTermDebt and includes secured financing, securitization notes and consolidated-entity notes; recourse unsecured notes are $1,907M (8.000% 2029 $775M, 8.000% 2030 $500M, 8.500% 2031 $500M).",
+    "Preferred stock: $1,689.1M liquidation preference, $1,632.9M carrying value; Q4 2026 dividends declared total about $41.8M ($167M annualized) after the Series D reset to 10.903% on November 15, 2026.",
+    "The December 17, 2026 close was $8.05 (+3.6%); the call uses the committed December 16 close of $7.77. At $8.05 the weighted value gives 12.9% a year."
+  ]
+}
