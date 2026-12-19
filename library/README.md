@@ -2,7 +2,7 @@
 
 # Coverage library
 
-119 companies, 158 dated calls. Every number comes from `data/`, which is captured once per research run and never re-fetched. Prices are marked through 2026-12-14.
+120 companies, 159 dated calls. Every number comes from `data/`, which is captured once per research run and never re-fetched. Prices are marked through 2026-12-16.
 
 Pages: [Scorecard](SCORECARD.md) · [Calendar](CALENDAR.md) · [Base rates](BASE_RATES.md) · [Multiples](MULTIPLES.md)
 
@@ -15,7 +15,7 @@ The rule rating is derived from each call's fair value versus its price, annuali
 | Own | Expected annualized return of at least 15% over 3 years; maps to Buy. | 16 | 3 |
 | Watch | Expected annualized return from 0% to 15% over 3 years; maps to Hold. | 82 | 111 |
 | Avoid | Expected annualized return below 0% over 3 years; maps to Sell. | 18 | 4 |
-| Other | Pass, needs more work, unstated, or no fair value | 3 | 1 |
+| Other | Pass, needs more work, unstated, or no fair value | 4 | 2 |
 
 ## Companies
 
@@ -113,6 +113,7 @@ Status comes from `data/coverage.csv`: active names get an update after every ea
 | [QURE](QURE.md) | uniQure N.V. | Healthcare - Biotechnology - Gene Therapy | active | 2026-06-18 | 1 | Watch | — | $48.16 | — | — | -52.7% | -54.8% |
 | [RGEN](RGEN.md) | Repligen Corporation | Healthcare | active | 2026-08-19 | 1 | Watch | Watch | $176.36 | $212.07 | +6.3% | -1.3% | +0.9% |
 | [RHP](RHP.md) | Ryman Hospitality Properties, Inc. | Real estate | active | 2026-06-14 | 1 | Watch | Watch | $122.81 | $136.00 | +3.5% | +15.0% | +13.4% |
+| [RITM](RITM.md) | RITM | — | active | 2026-12-17 | 1 | unstated | — | $7.77 | — | — | — | — |
 | [RTO](RTO.md) | Rentokil Initial plc | Industrials | active | 2026-09-11 | 1 | Watch | Watch | $22.42 | $29.33 | +9.4% | +5.9% | +6.7% |
 | [SAN](SAN.md) | Banco Santander, S.A. | Financials | active | 2026-06-21 | 1 | Watch | Watch | $13.50 | $14.97 | +3.5% | -5.8% | -6.5% |
 | [SFM](SFM.md) | Sprouts Farmers Market, Inc. | Consumer Staples | active | 2026-11-05 | 1 | Watch | Watch | $54.40 | $55.69 | +0.8% | -8.9% | -7.0% |

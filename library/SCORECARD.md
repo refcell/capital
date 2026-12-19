@@ -2,9 +2,9 @@
 
 # Scorecard
 
-Every dated call marked against committed prices through 2026-12-14. Returns use the adjusted close, so dividends, splits, and spin-offs do not move them; "vs SPY" is the excess over SPY from the same start date. Most calls are months old against a 3-year rating horizon, so these are interim marks, not verdicts.
+Every dated call marked against committed prices through 2026-12-16. Returns use the adjusted close, so dividends, splits, and spin-offs do not move them; "vs SPY" is the excess over SPY from the same start date. Most calls are months old against a 3-year rating horizon, so these are interim marks, not verdicts.
 
-125 of 158 calls have a mark.
+125 of 159 calls have a mark.
 
 ## By published stance
 
@@ -42,9 +42,9 @@ Calibration context: published 12-month price targets are met at the horizon onl
 
 ## Probability claims
 
-176 claims made, 0 resolved, 2 past their resolve-by date without a resolution.
+176 claims made, 0 resolved, 6 past their resolve-by date without a resolution.
 
-Overdue: KB/2026-11-12#egm-lee-elected, PSNL/2026-11-25#vote-approves
+Overdue: CNM/2026-11-11#q3-sales-in-range, KB/2026-11-12#egm-lee-elected, PSNL/2026-11-25#cash-fraction-unchanged, PSNL/2026-11-25#closes-by-dec-11, PSNL/2026-11-25#ratio-0p24-0p27, PSNL/2026-11-25#vote-approves
 
 ## Where marks sit in the scenario range
 

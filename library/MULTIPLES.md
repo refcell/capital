@@ -37,11 +37,11 @@ Point in time: each month uses the as-traded close and SEC facts filed by the mo
 | [CRS](CRS.md) | Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens) | 23.7x | 15.0–51.7x | 4.4x | 1.2–2.0x | 18.6x | 15.6–29.8x | — |
 | [CVE](CVE.md) | Crude Petroleum & Natural Gas | — | — | — | — | — | — | SIC 13xx, 1 names: 1.2x, 8.4x |
 | [CVS](CVS.md) | Retail-Drug Stores and Proprietary Stores | 10.4x | 11.9–22.6x | 0.4x | 0.4–0.6x | 10.8x | 10.6–18.4x | SIC 59xx, 1 names: 2.4x, 19.6x |
-| [CXW](CXW.md) | Real Estate Investment Trusts | 23.7x | 9.4–16.5x | 1.1x | 1.3–1.7x | 25.4x | 15.8–25.0x | SIC 6798, 3 names: 3.9x, 35.0x |
+| [CXW](CXW.md) | Real Estate Investment Trusts | 23.7x | 9.4–16.5x | 1.1x | 1.3–1.7x | 25.4x | 15.8–25.0x | SIC 6798, 4 names: 5.0x, 26.8x |
 | [DCBO](DCBO.md) | Services-Prepackaged Software | 24.4x | 29.8–195.2x | 3.4x | 3.7–7.9x | 35.4x | 28.9–98.2x | SIC 7372, 10 names: 5.4x, 61.2x |
 | [DLO](DLO.md) | Services-Business Services, NEC | 22.1x | 21.4–50.7x | 3.3x | 3.3–11.4x | 16.4x | 15.3–37.3x | SIC 7389, 6 names: 1.8x, 20.4x |
 | [DNLI](DNLI.md) | Biological Products, (No Diagnostic Substances) | — | 106.2–146.7x | 128.3x | 9.1–45.1x | — | 93.0–131.9x | SIC 283x, 4 names: 4.8x, 41.9x |
-| [DRH](DRH.md) | Real Estate Investment Trusts | 18.5x | 18.6–26.6x | 3.5x | 2.6–3.6x | — | 8.7–23.7x | SIC 6798, 3 names: 3.9x, 35.0x |
+| [DRH](DRH.md) | Real Estate Investment Trusts | 18.5x | 18.6–26.6x | 3.5x | 2.6–3.6x | — | 8.7–23.7x | SIC 6798, 4 names: 5.0x, 29.4x |
 | [ELF](ELF.md) | Perfumes, Cosmetics & Other Toilet Preparations | 82.8x | 54.1–102.0x | 3.9x | 3.0–5.2x | 43.8x | 30.6–65.1x | SIC 28xx, 5 names: 8.7x, 41.9x |
 | [ESQ](ESQ.md) | Commercial Banks, NEC | — | — | — | — | — | — | SIC 602x, 4 names: 3.8x, 16.0x |
 | [ETOR](ETOR.md) | Security Brokers, Dealers & Flotation Companies | 10.3x | — | 0.1x | — | — | — | SIC 62xx, 5 names: 8.4x, 38.3x |
@@ -68,7 +68,7 @@ Point in time: each month uses the as-traded close and SEC facts filed by the mo
 | [KNF](KNF.md) | Mining & Quarrying of  Nonmetallic Minerals (No Fuels) | 24.9x | 25.1–29.5x | 1.4x | 1.7–2.0x | 17.4x | 17.6–20.4x | — |
 | [KNTK](KNTK.md) | Natural Gas Transmission | 8.1x | 7.9–305.8x | 4.2x | 4.1–10.2x | 34.2x | 32.8–47.5x | SIC 49xx, 2 names: 3.8x, 16.2x |
 | [LOPE](LOPE.md) | Services-Educational Services | 85.8x | 16.8–23.4x | 2.5x | 3.8–5.0x | 9.3x | 14.1–17.4x | — |
-| [MAA](MAA.md) | Real Estate Investment Trusts | 35.6x | 29.0–40.8x | 6.2x | 7.3–9.4x | 106.9x | 116.2–146.9x | SIC 6798, 3 names: 3.5x, 23.7x |
+| [MAA](MAA.md) | Real Estate Investment Trusts | 35.6x | 29.0–40.8x | 6.2x | 7.3–9.4x | 106.9x | 116.2–146.9x | SIC 6798, 4 names: 3.7x, 21.1x |
 | [MELI](MELI.md) | Services-Business Services, NEC | 40.0x | 60.8–189.3x | 2.1x | 5.0–15.3x | 28.5x | 39.6–81.7x | SIC 7389, 6 names: 2.2x, 16.5x |
 | [MFG](MFG.md) | National Commercial Banks | — | — | — | — | — | — | SIC 6021, 4 names: 3.8x, 16.0x |
 | [MIDD](MIDD.md) | Refrigeration & Service Industry Machinery | 36.1x | 18.0–24.1x | 2.4x | 2.4–3.4x | 13.9x | 14.8–19.4x | SIC 35xx, 6 names: 2.1x, 29.2x |
@@ -97,11 +97,12 @@ Point in time: each month uses the as-traded close and SEC facts filed by the mo
 | [QS](QS.md) | Miscellaneous Electrical Machinery, Equipment & Supplies | — | — | — | — | — | — | SIC 36xx, 2 names: 16.6x, 275.2x |
 | [QURE](QURE.md) | Pharmaceutical Preparations | — | — | — | 21.2–149.9x | — | — | SIC 2834, 4 names: 4.8x, 41.9x |
 | [RGEN](RGEN.md) | Biological Products, (No Diagnostic Substances) | — | 69.2–107.8x | — | 10.9–14.4x | — | 70.4–117.2x | SIC 283x, 5 names: 8.7x, 41.9x |
-| [RHP](RHP.md) | Real Estate Investment Trusts | 35.0x | 16.6–24.1x | 3.9x | 3.2–4.6x | 19.7x | 15.3–25.3x | SIC 6798, 3 names: 3.5x, 23.7x |
+| [RHP](RHP.md) | Real Estate Investment Trusts | 35.0x | 16.6–24.1x | 3.9x | 3.2–4.6x | 19.7x | 15.3–25.3x | SIC 6798, 4 names: 4.8x, 21.1x |
+| [RITM](RITM.md) | Real Estate Investment Trusts | 12.1x | — | 8.1x | 7.1–8.8x | — | — | SIC 6798, 4 names: 3.7x, 29.4x |
 | [RTO](RTO.md) | Services-Management Services | — | — | — | — | — | — | SIC 87xx, 1 names: 0.6x, 31.5x |
 | [SAN](SAN.md) | Commercial Banks, NEC | — | — | — | — | — | — | SIC 602x, 4 names: 3.8x, 16.0x |
 | [SFM](SFM.md) | Retail-Grocery Stores | 9.4x | 12.7–17.9x | 0.5x | 0.5–0.9x | 6.7x | 9.1–14.0x | SIC 54xx, 1 names: 0.2x, — |
-| [SKT](SKT.md) | Real Estate Investment Trusts | — | — | — | — | — | — | SIC 6798, 4 names: 3.7x, 29.4x |
+| [SKT](SKT.md) | Real Estate Investment Trusts | — | — | — | — | — | — | SIC 6798, 5 names: 3.9x, 23.7x |
 | [SMR](SMR.md) | Fabricated Plate Work (Boiler Shops) | — | — | 443.1x | 23.3–115.7x | — | — | — |
 | [SOFI](SOFI.md) | Finance Services | 30.8x | 37.4–55.6x | 39.6x | 25.4–41.1x | — | — | SIC 61xx, 1 names: 19.3x, — |
 | [SOLV](SOLV.md) | Surgical & Medical Instruments & Apparatus | 98.6x | 9.2–31.8x | 2.4x | 2.1–2.4x | 42.8x | 8.1–24.4x | SIC 3841, 3 names: 3.1x, 41.7x |
